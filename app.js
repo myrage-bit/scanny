@@ -79,10 +79,18 @@ async function chercheWiki() {
 /* ---------- Fil ---------- */
 const lienPhoto = i => { const m = i.match(/wikipedia\/(\w+)\/(?:thumb\/)?\w\/\w\w\/([^/]+)/); return m ? `https://${m[1] === 'commons' ? 'commons.wikimedia' : m[1] + '.wikipedia'}.org/wiki/File:${m[2]}` : i; };
 const lien = c => /^https:\/\//.test(c.s || '') ? c.s : 'https://fr.wikipedia.org/wiki/' + encodeURIComponent(c.w.replace(/ /g, '_'));
+const ico = d => `<svg viewBox="0 0 24 24" aria-hidden="true">${d}</svg>`;
+const COEUR = '<path d="M12 20.5C5.5 16 3 12.6 3 9a4.8 4.8 0 0 1 9-2.3A4.8 4.8 0 0 1 21 9c0 3.6-2.5 7-9 11.5z"/>';
+const ICONES = {
+  plus: ico(COEUR), moins: ico(COEUR + '<path class="f" d="m12.5 6.5-2.5 4 4 2.5-2.5 4"/>'),
+  garde: ico('<path d="M6 3.5h12v17l-6-4.5-6 4.5z"/>'),
+  lire: ico('<path d="M12 6.5C10 4.8 7 4.3 3 4.5v13.5c4-.2 7 .3 9 2 2-1.7 5-2.2 9-2V4.5c-4-.2-7 .3-9 2z"/><path class="f" d="M12 6.5V20"/>'),
+};
 function dessine(c) {
   const e = document.createElement('article');
   e.className = 'c'; e.dataset.id = c.id;
-  e.innerHTML = `<img alt="" loading="lazy" class="${/\.svg|\.gif/i.test(c.i) ? 's' : ''}" src="${esc(c.i)}"><div class="t"><p class="k">${esc(c.t)} · ${esc(c.d)}</p><h2>${esc(c.h)}</h2><p>${esc(c.x)}</p><div class="a"><a class="b p" target="_blank" rel="noopener" href="${esc(lien(c))}">En savoir plus</a><button data-k aria-pressed="${!!M.lu[c.id]?.k}">Garder</button></div><div class="a m"><button data-g="1">Plus comme ça</button><button data-g="-1">Moins comme ça</button></div><p class="o">Texte d’après ${c.s ? 'la source liée' : 'Wikipédia, CC BY-SA'} · <a target="_blank" rel="noopener" href="${esc(lienPhoto(c.i))}">Crédit photo</a></p></div>`;
+  const b = (attr, ic, nom, aide) => `<button ${attr} aria-label="${aide}">${ICONES[ic]}<span>${nom}</span></button>`;
+  e.innerHTML = `<img alt="" loading="lazy" class="${/\.svg|\.gif/i.test(c.i) ? 's' : ''}" src="${esc(c.i)}"><div class="t"><p class="k">${esc(c.t)} · ${esc(c.d)}</p><h2>${esc(c.h)}</h2><p>${esc(c.x)}</p><p class="o">Texte d’après ${c.s ? 'la source liée' : 'Wikipédia, CC BY-SA'} · <a target="_blank" rel="noopener" href="${esc(lienPhoto(c.i))}">Crédit photo</a></p></div><div class="cote">${b('data-g="1"', 'plus', 'Plus', 'Plus comme ça')}${b('data-g="-1"', 'moins', 'Moins', 'Moins comme ça')}${b(`data-k aria-pressed="${!!M.lu[c.id]?.k}"`, 'garde', 'Garder', 'Garder')}<a target="_blank" rel="noopener" href="${esc(lien(c))}" aria-label="En savoir plus">${ICONES.lire}<span>Lire</span></a></div>`;
   e.querySelector('[data-k]').onclick = ev => { marque(c); const l = M.lu[c.id]; l.k = l.k ? 0 : 1; ev.currentTarget.setAttribute('aria-pressed', !!l.k); range(); };
   const gs = [...e.querySelectorAll('[data-g]')], etat = () => gs.forEach(b => b.setAttribute('aria-pressed', M.lu[c.id]?.g === +b.dataset.g));
   gs.forEach(b => b.onclick = () => { marque(c); const l = M.lu[c.id]; l.g = l.g === +b.dataset.g ? 0 : +b.dataset.g; etat(); range(); rejoue(e); }); etat();
