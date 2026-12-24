@@ -1,0 +1,896 @@
+{
+"maj": "2026-12-24",
+"cartes": [
+{
+"id": "parker",
+"t": "Espace",
+"h": "Au plus près du Soleil",
+"d": "24 décembre 2024",
+"x": "La sonde Parker frôle le Soleil comme jamais auparavant. Lancée par la NASA en 2018, elle cherche ce qui chauffe la couronne, la partie extérieure de son atmosphère.",
+"w": "Parker (sonde spatiale)",
+"i": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/61/Solar_Probe_Plus_spacecraft_on_approach_to_the_sun.jpg/960px-Solar_Probe_Plus_spacecraft_on_approach_to_the_sun.jpg",
+"q": "Que cherche à comprendre la sonde Parker ?",
+"r": [
+"Ce qui chauffe la couronne solaire",
+"L’âge du Soleil",
+"L’origine des comètes"
+]
+},
+{
+"id": "ariane",
+"t": "Innovation",
+"h": "Ariane décolle enfin",
+"d": "24 décembre 1979",
+"x": "Après deux tentatives ratées, la première Ariane part de Kourou, en direct à la télé. Le but : lancer nos satellites sans dépendre des autres puissances.",
+"w": "Ariane (fusée)",
+"i": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2c/Fus%C3%A9es-Ariane_Mus%C3%A9e_du_Bourget_P1010730.jpg/960px-Fus%C3%A9es-Ariane_Mus%C3%A9e_du_Bourget_P1010730.jpg",
+"q": "D’où la première Ariane a-t-elle décollé ?",
+"r": [
+"Kourou, en Guyane",
+"Toulouse",
+"Cap Canaveral"
+]
+},
+{
+"id": "nicaise",
+"t": "Histoire",
+"h": "Une bombe pour Bonaparte",
+"d": "24 décembre 1800",
+"x": "Rue Saint-Nicaise, à Paris, des royalistes tentent de tuer le Premier consul. L’affaire est restée connue sous le nom de « machine infernale ».",
+"w": "Attentat de la rue Saint-Nicaise",
+"i": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bb/PlotRueSaint-Nicaise.jpg/960px-PlotRueSaint-Nicaise.jpg",
+"q": "Qui a organisé l’attentat de la « machine infernale » ?",
+"r": [
+"Des royalistes",
+"Des espions prussiens",
+"Des soldats mutinés"
+]
+},
+{
+"id": "levertere",
+"t": "Espace",
+"h": "La Terre se lève",
+"d": "24 décembre 1968",
+"x": "En orbite autour de la Lune, l’astronaute William Anders voit la Terre apparaître au-dessus de l’horizon lunaire. Sa photo, « Lever de Terre », est prise pendant Apollo 8, qui ne s’est jamais posée.",
+"w": "Lever de Terre",
+"i": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a8/NASA-Apollo8-Dec24-Earthrise.jpg/960px-NASA-Apollo8-Dec24-Earthrise.jpg",
+"q": "Pendant quelle mission « Lever de Terre » a-t-elle été prise ?",
+"r": [
+"Apollo 8",
+"Apollo 11",
+"Apollo 13"
+]
+},
+{
+"id": "rosette",
+"t": "Histoire",
+"h": "Un texte, trois écritures",
+"d": "1799",
+"x": "Un officier de Bonaparte trouve près de Rosette une pierre gravée du même décret en trois versions. Elle a joué un grand rôle dans le déchiffrement des hiéroglyphes. Elle est aujourd’hui à Londres.",
+"w": "Pierre de Rosette",
+"i": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/23/Rosetta_Stone.JPG/960px-Rosetta_Stone.JPG",
+"q": "Où se trouve aujourd’hui la pierre de Rosette ?",
+"r": [
+"Au British Museum",
+"Au Louvre",
+"Au musée du Caire"
+]
+},
+{
+"id": "turing",
+"t": "Innovation",
+"h": "L’homme qui a cassé Enigma",
+"d": "Seconde Guerre mondiale",
+"x": "Alan Turing imagine des machines, les « bombes », qui permettent de décrypter des milliers de messages allemands par jour. Le public ne l’apprendra que dans les années 1970.",
+"w": "Alan Turing",
+"i": "https://upload.wikimedia.org/wikipedia/commons/1/17/Alan_Turing_%281912-1954%29_in_1936_at_Princeton_University.jpg",
+"q": "Quand le public a-t-il découvert le rôle de Turing contre Enigma ?",
+"r": [
+"Dans les années 1970",
+"Dès 1945",
+"En 2001"
+]
+},
+{
+"id": "berlin",
+"t": "Histoire",
+"h": "Un mur en une nuit",
+"d": "12 au 13 août 1961",
+"x": "La RDA coupe Berlin en deux avec du fil barbelé. Le béton et les briques viendront à partir d’octobre. Objectif : stopper la fuite de ses habitants vers l’Ouest.",
+"w": "Mur de Berlin",
+"i": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5d/Berlinermauer.jpg/960px-Berlinermauer.jpg",
+"q": "De quoi était fait le mur de Berlin au tout début ?",
+"r": [
+"De fil barbelé",
+"De béton armé",
+"De briques"
+]
+},
+{
+"id": "concorde",
+"t": "Innovation",
+"h": "Deux fois la vitesse du son",
+"d": "1976 à 2003",
+"x": "Le Concorde filait à Mach 2,04, soit environ 2 172 km/h, entre 16 000 et 18 000 mètres d’altitude. Ce fut le premier avion civil avec des commandes de vol électriques analogiques.",
+"w": "Concorde (avion)",
+"i": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/11/Concorde_1_94-9-5_kix_%28cropped%29.jpg/960px-Concorde_1_94-9-5_kix_%28cropped%29.jpg",
+"q": "Quelle était la vitesse de croisière du Concorde ?",
+"r": [
+"Environ Mach 2",
+"Environ Mach 1",
+"Environ Mach 3"
+]
+},
+{
+"id": "voyager",
+"t": "Espace",
+"h": "La sonde qui a quitté la maison",
+"d": "Lancée en 1977",
+"x": "Voyager 1 est sortie de l’héliosphère en août 2012 et avance depuis entre les étoiles. En 2026, certains de ses instruments envoient encore des données.",
+"w": "Voyager 1",
+"i": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/29/Voyager_spacecraft.jpg/960px-Voyager_spacecraft.jpg",
+"q": "Qu’a fait Voyager 1 en août 2012 ?",
+"r": [
+"Elle a quitté l’héliosphère",
+"Elle s’est posée sur Titan",
+"Elle a cessé d’émettre"
+]
+},
+{
+"id": "suez",
+"t": "Histoire",
+"h": "Le raccourci qui évite l’Afrique",
+"d": "1859 à 1869",
+"x": "Dirigé par Ferdinand de Lesseps, le canal de Suez relie la Méditerranée à la mer Rouge. Long de 193 km, il évite aux navires de contourner tout le continent.",
+"w": "Canal de Suez",
+"i": "https://upload.wikimedia.org/wikipedia/commons/b/b6/Canal_de_Suez.jpg",
+"q": "Quelles mers le canal de Suez relie-t-il ?",
+"r": [
+"La Méditerranée et la mer Rouge",
+"La mer Noire et la Méditerranée",
+"La mer Rouge et la Caspienne"
+]
+},
+{
+"id": "lovelace",
+"t": "Innovation",
+"h": "Programmeuse avant l’ordinateur",
+"d": "1815 à 1852",
+"x": "Ada Lovelace, fille du poète Lord Byron, a publié le premier programme informatique. Il était destiné à la machine analytique de Charles Babbage, un ancêtre de l’ordinateur.",
+"w": "Ada Lovelace",
+"i": "https://upload.wikimedia.org/wikipedia/commons/4/4c/Ada_Lovelace_daguerreotype_by_Antoine_Claudet_1843_-_cropped.png",
+"q": "De qui Ada Lovelace était-elle la fille ?",
+"r": [
+"Du poète Lord Byron",
+"De Charles Babbage",
+"De Charles Darwin"
+]
+},
+{
+"id": "titanic",
+"t": "Histoire",
+"h": "Le premier voyage fut le dernier",
+"d": "Avril 1912",
+"x": "Le Titanic heurte un iceberg pendant son voyage inaugural entre Southampton et New York. Entre 1 490 et 1 520 personnes meurent dans la nuit du 14 au 15 avril.",
+"w": "Titanic",
+"i": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fd/RMS_Titanic_3.jpg/960px-RMS_Titanic_3.jpg",
+"q": "De quel port le Titanic est-il parti ?",
+"r": [
+"Southampton",
+"Liverpool",
+"Le Havre"
+]
+},
+{
+"id": "picchu",
+"t": "Histoire",
+"h": "La cité perchée des Incas",
+"d": "XVe siècle",
+"x": "Bâtie sur une crête des Andes, Machu Picchu s’est vidée après la chute de l’Empire inca. Son nom veut dire « vieille montagne » en quechua.",
+"w": "Machu Picchu",
+"i": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/13/Before_Machu_Picchu.jpg/960px-Before_Machu_Picchu.jpg",
+"q": "Que veut dire « Machu Picchu » ?",
+"r": [
+"Vieille montagne",
+"Cité perdue",
+"Temple du Soleil"
+]
+},
+{
+"id": "anticythere",
+"t": "Innovation",
+"h": "Un calculateur vieux de 2 000 ans",
+"d": "Trouvé en 1901",
+"x": "Dans une épave grecque, on a remonté un mécanisme de bronze à dizaines de roues dentées. Il calculait la position des astres. C’est le plus vieux mécanisme à engrenages connu.",
+"w": "Machine d'Anticythère",
+"i": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/66/NAMA_Machine_d%27Anticyth%C3%A8re_1.jpg/960px-NAMA_Machine_d%27Anticyth%C3%A8re_1.jpg",
+"q": "À quoi servait la machine d’Anticythère ?",
+"r": [
+"À calculer la position des astres",
+"À moudre le grain",
+"À mesurer la profondeur de l’eau"
+]
+},
+{
+"id": "lamarr",
+"t": "Innovation",
+"h": "L’actrice derrière le sans-fil",
+"d": "Seconde Guerre mondiale",
+"x": "Star d’Hollywood, Hedy Lamarr a inventé avec le compositeur George Antheil un moyen de coder des transmissions par saut de fréquence. Le principe sert encore aux téléphones et aux réseaux sans fil.",
+"w": "Hedy Lamarr",
+"i": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d8/Hedy_Lamarr_in_The_Heavenly_Body_1944.jpg/960px-Hedy_Lamarr_in_The_Heavenly_Body_1944.jpg",
+"q": "Avec qui Hedy Lamarr a-t-elle inventé son système ?",
+"r": [
+"Un compositeur",
+"Un général",
+"Un ingénieur de la NASA"
+]
+},
+{
+"id": "endurance",
+"t": "Histoire",
+"h": "22 mois piégés dans le froid",
+"d": "1914 à 1917",
+"x": "Shackleton voulait traverser l’Antarctique, mais il a perdu son bateau, l’Endurance. Ses 28 hommes ont survécu 22 mois, par des froids allant jusqu’à −45 °C. Tous sont rentrés.",
+"w": "Expédition Endurance",
+"i": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a6/Endurance_under_full_sail_Frank_Hurley_State_Library_NSW_a090012h.jpg/960px-Endurance_under_full_sail_Frank_Hurley_State_Library_NSW_a090012h.jpg",
+"q": "Combien des 28 naufragés de l’Endurance ont survécu ?",
+"r": [
+"Tous",
+"La moitié",
+"Trois"
+]
+},
+{
+"id": "eiffel",
+"t": "Culture",
+"h": "La tour aux 300 mètres",
+"d": "1889",
+"x": "Construite en deux ans pour l’Exposition universelle, la tour Eiffel s’appelait d’abord « tour de 300 mètres ». Avec ses antennes, elle atteint aujourd’hui 330 mètres.",
+"w": "Tour Eiffel",
+"i": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a8/Tour_Eiffel_Wikimedia_Commons.jpg/960px-Tour_Eiffel_Wikimedia_Commons.jpg",
+"q": "Pour quelle occasion la tour Eiffel a-t-elle été construite ?",
+"r": [
+"L’Exposition universelle de 1889",
+"Les Jeux olympiques de 1900",
+"Le sacre de Napoléon III"
+]
+},
+{
+"id": "pompei",
+"t": "Histoire",
+"h": "Une ville figée par le Vésuve",
+"d": "Automne 79",
+"x": "L’éruption du Vésuve ensevelit Pompéi, à 9 km de là. La ville romaine avait déjà plusieurs siècles : elle avait connu les Osques, les Grecs et les Étrusques.",
+"w": "Pompéi",
+"i": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5f/Pompeii_%284873744179%29.jpg/960px-Pompeii_%284873744179%29.jpg",
+"q": "En quelle année Pompéi a-t-elle été ensevelie ?",
+"r": [
+"En 79",
+"En 410",
+"En 1631"
+]
+},
+{
+"id": "curie",
+"t": "Histoire",
+"h": "Deux Nobel, deux sciences",
+"d": "1867 à 1934",
+"x": "Marie Curie est la première femme à recevoir le prix Nobel. Elle reste la seule personne récompensée dans deux domaines scientifiques différents.",
+"w": "Marie Curie",
+"i": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7e/Marie_Curie_c1920.jpg/960px-Marie_Curie_c1920.jpg",
+"q": "Qu’est-ce qui rend Marie Curie unique parmi les Nobel ?",
+"r": [
+"Deux prix dans deux sciences",
+"Trois prix de physique",
+"Le prix reçu à 20 ans"
+]
+},
+{
+"id": "johnson",
+"t": "Espace",
+"h": "Une calculatrice humaine à la NASA",
+"d": "Programmes Mercury et Apollo",
+"x": "Katherine Johnson calculait et vérifiait à la main des trajectoires de vol. Elle a travaillé sur les premières missions de John Glenn et sur le rendez-vous spatial d’Apollo 11.",
+"w": "Katherine Johnson",
+"i": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d3/Katherine_Johnson_in_2008.jpg/960px-Katherine_Johnson_in_2008.jpg",
+"q": "Quel était le métier de Katherine Johnson ?",
+"r": [
+"Mathématicienne à la NASA",
+"Astronaute",
+"Pilote d’essai"
+]
+},
+{
+"id": "iss",
+"t": "Espace",
+"h": "Une maison en orbite",
+"d": "Depuis 2000",
+"x": "La Station spatiale internationale est occupée sans interruption depuis 2000. États-Unis, Russie, Europe, Japon et Canada y participent. Elle doit rester en service jusqu’en 2030.",
+"w": "Station spatiale internationale",
+"i": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/59/The_station_pictured_from_the_SpaceX_Crew_Dragon_5.jpg/960px-The_station_pictured_from_the_SpaceX_Crew_Dragon_5.jpg",
+"q": "Depuis quand l’ISS est-elle habitée sans interruption ?",
+"r": [
+"2000",
+"1984",
+"2011"
+]
+},
+{
+"id": "postit",
+"t": "Innovation",
+"h": "La colle qui ne colle pas trop",
+"d": "1968 et 1974",
+"x": "Deux chimistes de 3M, Spencer Silver et Arthur Fry, ont inventé le Post-it en deux temps. Il a fallu attendre 1980 pour le voir arriver en masse dans les magasins américains.",
+"w": "Post-it",
+"i": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dc/Post-it-2020.svg/960px-Post-it-2020.svg.png",
+"q": "Quelle entreprise a créé le Post-it ?",
+"r": [
+"3M",
+"Bic",
+"IBM"
+]
+},
+{
+"id": "pieuvre",
+"t": "Nature",
+"h": "Changer de couleur en un éclair",
+"d": "Céphalopode",
+"x": "La pieuvre peut changer de couleur en un millième de seconde pour se fondre dans le décor ou selon ses émotions. Tout son corps est souple, sauf son bec.",
+"w": "Pieuvre",
+"i": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/00/Eledone_cirrhosa_Merculiano.jpg/960px-Eledone_cirrhosa_Merculiano.jpg",
+"q": "Quelle est la seule partie dure de la pieuvre ?",
+"r": [
+"Son bec",
+"Son crâne",
+"Ses ventouses"
+]
+},
+{
+"id": "baleine",
+"t": "Nature",
+"h": "Le plus gros animal de l’histoire",
+"d": "25 à 27 mètres",
+"x": "La baleine bleue pèse en moyenne 130 tonnes. C’est, d’après ce que l’on sait, le plus gros animal ayant jamais vécu sur Terre, devant les dinosaures.",
+"w": "Baleine bleue",
+"i": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1c/Anim1754_-_Flickr_-_NOAA_Photo_Library.jpg/960px-Anim1754_-_Flickr_-_NOAA_Photo_Library.jpg",
+"q": "Combien pèse en moyenne une baleine bleue ?",
+"r": [
+"130 tonnes",
+"30 tonnes",
+"500 tonnes"
+]
+},
+{
+"id": "everest",
+"t": "Nature",
+"h": "Le sommet au nom d’un arpenteur",
+"d": "8 849 mètres",
+"x": "L’Everest porte le nom de George Everest, arpenteur général des Indes. Les Occidentaux l’ont baptisé ainsi en 1865.",
+"w": "Everest",
+"i": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f0/Everest_North_Face_toward_Base_Camp_Tibet_Luca_Galuzzi_2006_edit_1.jpg/960px-Everest_North_Face_toward_Base_Camp_Tibet_Luca_Galuzzi_2006_edit_1.jpg",
+"q": "Qui était George Everest ?",
+"r": [
+"Un arpenteur",
+"Le premier alpiniste au sommet",
+"Un roi"
+]
+},
+{
+"id": "tardigrade",
+"t": "Nature",
+"h": "L’animal presque indestructible",
+"d": "Moins de 2 mm",
+"x": "Le tardigrade résiste de −272 à +150 °C et même au vide spatial. Privé d’eau, il se met en pause : son corps tourne presque à l’arrêt, puis redémarre.",
+"w": "Tardigrada",
+"i": "https://upload.wikimedia.org/wikipedia/commons/6/65/Hypsibiusdujardini.jpg",
+"q": "Que fait un tardigrade privé d’eau ?",
+"r": [
+"Il met son corps en pause",
+"Il change d’espèce",
+"Il migre"
+]
+},
+{
+"id": "mariannes",
+"t": "Nature",
+"h": "Presque 11 km sous la mer",
+"d": "10 984 mètres",
+"x": "Challenger Deep, dans la fosse des Mariannes, est le point le plus profond connu de la croûte terrestre. Il se trouve dans le Pacifique, près de l’île de Guam.",
+"w": "Fosse des Mariannes",
+"i": "https://upload.wikimedia.org/wikipedia/commons/1/1b/Marianatrenchmap.png",
+"q": "Dans quel océan est la fosse des Mariannes ?",
+"r": [
+"Le Pacifique",
+"L’Atlantique",
+"L’océan Indien"
+]
+},
+{
+"id": "webb",
+"t": "Espace",
+"h": "Un œil dans l’infrarouge",
+"d": "25 décembre 2021",
+"x": "Le télescope James-Webb a décollé de Kourou un jour de Noël. Il observe surtout l’infrarouge et prolonge le travail de Hubble. Première image scientifique : juillet 2022.",
+"w": "James Webb (télescope spatial)",
+"i": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/50/James_Webb_Space_Telescope.jpg/960px-James_Webb_Space_Telescope.jpg",
+"q": "Quelle lumière James-Webb observe-t-il surtout ?",
+"r": [
+"L’infrarouge",
+"Les ultraviolets",
+"Les rayons X"
+]
+},
+{
+"id": "impression",
+"t": "Innovation",
+"h": "Fabriquer couche par couche",
+"d": "Années 1980",
+"x": "L’impression 3D ajoute de la matière au lieu d’en enlever. Elle visait d’abord le prototypage rapide, car son coût ne dépend presque pas du nombre de pièces.",
+"w": "Impression 3D",
+"i": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/93/Ultimaker_3D_Printer_%2816656068207%29.jpg/960px-Ultimaker_3D_Printer_%2816656068207%29.jpg",
+"q": "Quel était le but premier de l’impression 3D ?",
+"r": [
+"Le prototypage rapide",
+"La cuisine",
+"La production de masse"
+]
+},
+{
+"id": "natron",
+"t": "Nature",
+"h": "Le lac que presque rien n’habite",
+"d": "Tanzanie",
+"x": "Les eaux du lac Natron sont si chargées en sels que seuls des organismes très adaptés y vivent. Les flamants nains, eux, s’y nourrissent d’algues et y font leurs nids.",
+"w": "Lac Natron",
+"i": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6d/NatronGelai2.jpg/960px-NatronGelai2.jpg",
+"q": "Quel oiseau se reproduit au lac Natron ?",
+"r": [
+"Le flamant nain",
+"Le pélican",
+"L’ibis"
+]
+},
+{
+"id": "philae",
+"t": "Espace",
+"h": "Atterrir sur une comète",
+"d": "12 novembre 2014",
+"x": "Le robot Philae réussit le premier atterrissage contrôlé sur une comète. Ses harpons ne se déclenchent pas : il rebondit deux fois et s’arrête à environ un kilomètre du site prévu.",
+"w": "Philae (atterrisseur)",
+"i": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5a/Model_of_Philae_on_Comet_67P.jpg/960px-Model_of_Philae_on_Comet_67P.jpg",
+"q": "Que s’est-il passé quand Philae a touché la comète ?",
+"r": [
+"Il a rebondi deux fois",
+"Il a explosé",
+"Il s’est enfoncé"
+]
+},
+{
+"id": "petra",
+"t": "Culture",
+"h": "La cité cachée dans la roche",
+"d": "Jordanie",
+"x": "Pétra se dissimule entre des parois abruptes. Capitale des Nabatéens, elle a prospéré grâce à l’eau et au commerce des caravanes.",
+"w": "Pétra",
+"i": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/23/View_of_Petra.jpg/960px-View_of_Petra.jpg",
+"q": "Quel peuple a fait la prospérité de Pétra ?",
+"r": [
+"Les Nabatéens",
+"Les Phéniciens",
+"Les Ottomans"
+]
+},
+{
+"id": "joconde",
+"t": "Culture",
+"h": "Peinte sur du bois",
+"d": "Vers 1503",
+"x": "La Joconde n’est pas une toile : Léonard de Vinci l’a peinte sur un panneau de peuplier de 79 sur 53 cm. François Ier l’a très probablement achetée.",
+"w": "La Joconde",
+"i": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f9/Mona_Lisa%2C_by_Leonardo_da_Vinci%2C_from_C2RMF_natural_color.jpg/960px-Mona_Lisa%2C_by_Leonardo_da_Vinci%2C_from_C2RMF_natural_color.jpg",
+"q": "Sur quoi la Joconde est-elle peinte ?",
+"r": [
+"Un panneau de peuplier",
+"Une toile de lin",
+"Un mur"
+]
+},
+{
+"id": "taj",
+"t": "Culture",
+"h": "Un palais pour un deuil",
+"d": "1631",
+"x": "L’empereur Shâh Jahân fait bâtir le Taj Mahal en mémoire de son épouse, morte en donnant naissance à leur quatorzième enfant. Il repose aujourd’hui à côté d’elle.",
+"w": "Taj Mahal",
+"i": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bd/Taj_Mahal%2C_Agra%2C_India_edit3.jpg/960px-Taj_Mahal%2C_Agra%2C_India_edit3.jpg",
+"q": "Pourquoi le Taj Mahal a-t-il été construit ?",
+"r": [
+"En mémoire d’une épouse",
+"Pour fêter une victoire",
+"Comme palais d’été"
+]
+},
+{
+"id": "bayeux",
+"t": "Culture",
+"h": "Une tapisserie qui n’en est pas une",
+"d": "XIe siècle",
+"x": "La tapisserie de Bayeux est en fait une broderie de laine sur du lin. On y compte 623 personnages, 994 animaux et 41 bateaux, jusqu’à la bataille d’Hastings en 1066.",
+"w": "Tapisserie de Bayeux",
+"i": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9c/Odo_bayeux_tapestry.png/500px-Odo_bayeux_tapestry.png",
+"q": "Qu’est vraiment la tapisserie de Bayeux ?",
+"r": [
+"Une broderie",
+"Une peinture",
+"Une mosaïque"
+]
+},
+{
+"id": "appert",
+"t": "Innovation",
+"h": "Le Français qui inventa la conserve",
+"d": "1749 à 1841",
+"x": "Nicolas Appert a compris qu’un aliment chauffé dans un récipient hermétique se garde. Il a commencé avec des bouteilles en verre, puis ouvert la première usine de conserves au monde.",
+"w": "Nicolas Appert",
+"i": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/75/Nicolas_Appert_inventeur.png/500px-Nicolas_Appert_inventeur.png",
+"q": "Quel récipient Appert a-t-il utilisé en premier ?",
+"r": [
+"La bouteille en verre",
+"La boîte en fer-blanc",
+"Le pot en grès"
+]
+},
+{
+"id": "sagrada",
+"t": "Culture",
+"h": "Commencée en 1882",
+"d": "Barcelone",
+"x": "La Sagrada Família est l’œuvre d’Antoni Gaudí, qui n’en a vu finir que des morceaux. En 2024, plus de 4,8 millions de personnes l’ont visitée.",
+"w": "Sagrada Família",
+"i": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/SF_maig_2026.jpg/960px-SF_maig_2026.jpg",
+"q": "Quel architecte a signé la Sagrada Família ?",
+"r": [
+"Antoni Gaudí",
+"Le Corbusier",
+"Santiago Calatrava"
+]
+},
+{
+"id": "angkor",
+"t": "Culture",
+"h": "Le temple géant du Cambodge",
+"d": "Début du XIIe siècle",
+"x": "Angkor Vat s’étend sur plus de 162 hectares. Le roi Suryavarman II en a fait un temple hindou, devenu ensuite bouddhiste.",
+"w": "Angkor Vat",
+"i": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3b/Angkor_wat_2025_reflet.jpg/960px-Angkor_wat_2025_reflet.jpg",
+"q": "Dans quel pays se trouve Angkor Vat ?",
+"r": [
+"Le Cambodge",
+"La Thaïlande",
+"L’Inde"
+]
+},
+{
+"id": "armee",
+"t": "Histoire",
+"h": "8 000 soldats pour l’au-delà",
+"d": "210 av. J.-C.",
+"x": "Près de Xi’an, l’empereur Qin s’est fait enterrer avec une armée de statues en terre cuite. Presque toutes ont un visage différent.",
+"w": "Armée de terre cuite",
+"i": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b5/A_rank_of_terracotta_soldiers.jpg/960px-A_rank_of_terracotta_soldiers.jpg",
+"q": "Quel empereur est veillé par l’armée de terre cuite ?",
+"r": [
+"Qin Shi Huang",
+"Gengis Khan",
+"Kubilai Khan"
+]
+},
+{
+"id": "guernica",
+"t": "Culture",
+"h": "Un tableau en réponse aux bombes",
+"d": "Mai et juin 1937",
+"x": "Picasso peint Guernica en un peu plus d’un mois, juste après le bombardement de la ville basque pendant la guerre d’Espagne.",
+"w": "Guernica (Picasso)",
+"i": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6f/Mural_del_Gernika.jpg/960px-Mural_del_Gernika.jpg",
+"q": "Dans quelle ville Picasso a-t-il peint Guernica ?",
+"r": [
+"Paris",
+"Madrid",
+"Barcelone"
+]
+},
+{
+"id": "vague",
+"t": "Culture",
+"h": "La vague la plus connue du monde",
+"d": "1830 ou 1831",
+"x": "L’estampe d’Hokusai ouvre sa série des « Trente-six vues du mont Fuji ». Elle mêle estampe japonaise et perspective occidentale, et a inspiré les impressionnistes.",
+"w": "La Grande Vague de Kanagawa",
+"i": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a5/Tsunami_by_hokusai_19th_century.jpg/960px-Tsunami_by_hokusai_19th_century.jpg",
+"q": "De quelle série La Grande Vague fait-elle partie ?",
+"r": [
+"Trente-six vues du mont Fuji",
+"Cent vues d’Edo",
+"Les quatre saisons"
+]
+},
+{
+"id": "lascaux",
+"t": "Culture",
+"h": "La grotte fermée pour la sauver",
+"d": "Redécouverte en 1940",
+"x": "Lascaux a ouvert au public en 1948, mais les visites ont dégradé les peintures. Depuis 1963, seuls des scientifiques peuvent y entrer.",
+"w": "Grotte de Lascaux",
+"i": "https://upload.wikimedia.org/wikipedia/commons/1/1e/Lascaux_painting.jpg",
+"q": "Pourquoi Lascaux est-elle fermée au public ?",
+"r": [
+"Ses peintures se dégradaient",
+"Elle risquait de s’effondrer",
+"Elle a été vendue"
+]
+},
+{
+"id": "havre",
+"t": "Histoire",
+"h": "Le port voulu par François Ier",
+"d": "1517",
+"x": "Le Havre a été fondé officiellement par François Ier. C’est aujourd’hui le premier port français pour les conteneurs, et le deuxième derrière Marseille au total.",
+"w": "Le Havre",
+"i": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/85/Cath%C3%A9drale_Notre-Dame_du_Havre%2C_10_August_2021.jpg/960px-Cath%C3%A9drale_Notre-Dame_du_Havre%2C_10_August_2021.jpg",
+"q": "Qui a fondé Le Havre ?",
+"r": [
+"François Ier",
+"Louis XIV",
+"Napoléon Ier"
+]
+},
+{
+"id": "notredame",
+"t": "Culture",
+"h": "Presque deux siècles de chantier",
+"d": "1163 à 1345",
+"x": "L’évêque Maurice de Sully lance Notre-Dame de Paris en 1163. Au XIXe siècle, Viollet-le-Duc mène une grande restauration, parfois contestée.",
+"w": "Cathédrale Notre-Dame de Paris",
+"i": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/af/Notre-Dame_de_Paris_2013-07-24.jpg/960px-Notre-Dame_de_Paris_2013-07-24.jpg",
+"q": "Qui a restauré Notre-Dame au XIXe siècle ?",
+"r": [
+"Eugène Viollet-le-Duc",
+"Gustave Eiffel",
+"Georges Haussmann"
+]
+},
+{
+"id": "manche",
+"t": "Innovation",
+"h": "38 km sous la mer",
+"d": "France et Royaume-Uni",
+"x": "Le tunnel sous la Manche mesure 50,5 km, dont 38 sous la mer. Il compte trois tubes : deux pour les trains et un, plus petit, pour le service.",
+"w": "Tunnel sous la Manche",
+"i": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fd/Course_Channeltunnel_fr.svg/960px-Course_Channeltunnel_fr.svg.png",
+"q": "À quoi sert le troisième tube du tunnel sous la Manche ?",
+"r": [
+"Au service",
+"Aux voitures",
+"À l’eau de mer"
+]
+},
+{
+"id": "apollo8",
+"t": "Espace",
+"h": "Les premiers autour de la Lune",
+"d": "Décembre 1968",
+"x": "Frank Borman, James Lovell et William Anders sont les premiers humains à tourner autour de la Lune. C’est aussi le premier vol habité de la fusée Saturn V.",
+"w": "Apollo 8",
+"i": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8b/Apollo-8-patch.png/500px-Apollo-8-patch.png",
+"q": "Quelle fusée a emporté Apollo 8 ?",
+"r": [
+"Saturn V",
+"Ariane 1",
+"Titan II"
+]
+},
+{
+"id": "hachiko",
+"t": "Culture",
+"h": "Dix ans d’attente à la gare",
+"d": "1923 à 1935",
+"x": "Au Japon, le chien Hachikō a attendu chaque jour, pendant près de dix ans, son maître mort. Une statue lui rend hommage devant la gare de Shibuya, à Tokyo.",
+"w": "Hachikō",
+"i": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/47/Faithful_Dog_Hachiko_Photo.png/500px-Faithful_Dog_Hachiko_Photo.png",
+"q": "Où Hachikō attendait-il son maître ?",
+"r": [
+"À la gare de Shibuya",
+"Devant un temple de Kyoto",
+"Au port d’Osaka"
+]
+},
+{
+"id": "millau",
+"t": "Innovation",
+"h": "Un pont plus haut que la tour Eiffel",
+"d": "14 décembre 2004",
+"x": "Le viaduc de Millau franchit le Tarn sur près de 2,5 km, au-dessus d’une brèche de 343 mètres. Il a demandé treize ans d’études. Les vents y dépassent parfois 200 km/h.",
+"w": "Viaduc de Millau",
+"i": "https://thumb.wikimedia.org/wikipedia/fr/thumb/a/a6/ViaducdeMillau.jpg/960px-ViaducdeMillau.jpg",
+"q": "Quelle vallée le viaduc de Millau franchit-il ?",
+"r": [
+"Celle du Tarn",
+"Celle du Rhône",
+"Celle du Lot"
+]
+},
+{
+"id": "nintendo",
+"t": "Culture",
+"h": "Des cartes avant Mario",
+"d": "1889",
+"x": "Nintendo a commencé à Kyoto en fabriquant des cartes à jouer japonaises, les hanafuda. Sa première console, la Color TV-Game, n’arrive qu’en 1977.",
+"w": "Nintendo",
+"i": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1e/Headquarters_of_Nintendo_Co.%2C_Ltd.jpg/960px-Headquarters_of_Nintendo_Co.%2C_Ltd.jpg",
+"q": "Que fabriquait Nintendo à ses débuts ?",
+"r": [
+"Des cartes à jouer",
+"Des montres",
+"Des radios"
+]
+},
+{
+"id": "chaplin",
+"t": "Culture",
+"h": "Charlot, 65 ans de carrière",
+"d": "1889 à 1977",
+"x": "Charlie Chaplin jouait, écrivait, réalisait, produisait et composait. Il a joué dans plus de 80 films et il est mort un 25 décembre, en Suisse.",
+"w": "Charlie Chaplin",
+"i": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/82/Charlie_Chaplin_portrait_Getty_1739411952.jpg/960px-Charlie_Chaplin_portrait_Getty_1739411952.jpg",
+"q": "Dans quel pays Chaplin est-il mort ?",
+"r": [
+"En Suisse",
+"Aux États-Unis",
+"Au Royaume-Uni"
+]
+},
+{
+"id": "gobekli",
+"t": "Histoire",
+"h": "Plus vieux que les pyramides",
+"d": "Vers 9300 av. J.-C.",
+"x": "En Turquie, Göbekli Tepe aligne des piliers en T sculptés, qui représentent des humains stylisés. Le site a été occupé il y a plus de 9 000 ans.",
+"w": "Göbekli Tepe",
+"i": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d5/G%C3%B6bekli_Tepe%2C_Urfa.jpg/960px-G%C3%B6bekli_Tepe%2C_Urfa.jpg",
+"q": "Dans quel pays se trouve Göbekli Tepe ?",
+"r": [
+"En Turquie",
+"En Égypte",
+"En Grèce"
+]
+},
+{
+"id": "versailles",
+"t": "Histoire",
+"h": "La cour s’installe",
+"d": "6 mai 1682",
+"x": "Louis XIV fixe le roi, la cour et le gouvernement à Versailles. Sauf entre 1715 et 1723, ils y restent jusqu’au 6 octobre 1789.",
+"w": "Château de Versailles",
+"i": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/04/Vue_a%C3%A9rienne_du_domaine_de_Versailles_par_ToucanWings_-_Creative_Commons_By_Sa_3.0_-_083.jpg/960px-Vue_a%C3%A9rienne_du_domaine_de_Versailles_par_ToucanWings_-_Creative_Commons_By_Sa_3.0_-_083.jpg",
+"q": "Quand la cour a-t-elle quitté Versailles pour de bon ?",
+"r": [
+"En 1789",
+"En 1715",
+"En 1815"
+]
+},
+{
+"id": "victoria",
+"t": "Nature",
+"h": "Le tonnerre de fumée",
+"d": "Zambie et Zimbabwe",
+"x": "Sur le Zambèze, les chutes Victoria s’étalent sur 1 700 mètres et tombent jusqu’à 108 mètres. Leur nom local, Mosi-Oa-Tunya, veut dire « le tonnerre de fumée ».",
+"w": "Chutes Victoria",
+"i": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/27/VictoriaFalls3.JPG/960px-VictoriaFalls3.JPG",
+"q": "Quel fleuve alimente les chutes Victoria ?",
+"r": [
+"Le Zambèze",
+"Le Nil",
+"Le Congo"
+]
+},
+{
+"id": "gard",
+"t": "Histoire",
+"h": "L’aqueduc à trois étages",
+"d": "Ier siècle",
+"x": "Le pont du Gard portait l’eau d’Uzès jusqu’à Nîmes. L’aqueduc aurait cessé de servir au début du VIe siècle, et le pont est devenu routier au Moyen Âge.",
+"w": "Pont du Gard",
+"i": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/42/Pont_du_Gard_BLS.jpg/960px-Pont_du_Gard_BLS.jpg",
+"q": "Quelle ville le pont du Gard alimentait-il en eau ?",
+"r": [
+"Nîmes",
+"Marseille",
+"Lyon"
+]
+},
+{
+"id": "lunefilm",
+"t": "Culture",
+"h": "La science-fiction arrive au cinéma",
+"d": "1902",
+"x": "Georges Méliès écrit, produit et réalise « Le Voyage dans la Lune ». Il s’inspire de Jules Verne et de H. G. Wells.",
+"w": "Le Voyage dans la Lune",
+"i": "https://upload.wikimedia.org/wikipedia/commons/2/2b/Voyage_dans_la_lune_title_card.png",
+"q": "Qui a réalisé « Le Voyage dans la Lune » ?",
+"r": [
+"Georges Méliès",
+"Louis Lumière",
+"Fritz Lang"
+]
+},
+{
+"id": "saturne",
+"t": "Espace",
+"h": "Des anneaux de glace",
+"d": "Sixième planète",
+"x": "Les anneaux de Saturne sont surtout faits de glace et de poussière. Un jour y dure environ 10 h 33, mais une année y vaut près de 30 des nôtres.",
+"w": "Saturne (planète)",
+"i": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c7/Saturn_during_Equinox.jpg/960px-Saturn_during_Equinox.jpg",
+"q": "De quoi sont surtout faits les anneaux de Saturne ?",
+"r": [
+"De glace",
+"De gaz",
+"De lave"
+]
+},
+{
+"id": "superlune",
+"t": "Actu",
+"h": "Une super lune pour Noël",
+"d": "24 décembre 2026",
+"x": "La pleine lune de cette nuit tombe tout près du périgée, le point où la Lune est la plus proche de nous. Elle paraît un peu plus grande et plus lumineuse que d’habitude.",
+"w": "Super lune",
+"i": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/10/Supermoon_Nov-14-2016-minneapolis.jpg/960px-Supermoon_Nov-14-2016-minneapolis.jpg",
+"q": "Qu’est-ce que le périgée ?",
+"r": [
+"Le point où la Lune est la plus proche",
+"Une éclipse partielle",
+"La face cachée de la Lune"
+],
+"s": "https://www.lejma.fr/2026/12/18/sciences-les-rendez-vous-a-suivre-du-21-au-27-decembre-entre-solstice-dhiver-espace-et-nouvelles-decouvertes/",
+"fin": "2026-12-29"
+},
+{
+"id": "gaia",
+"t": "Actu",
+"h": "2,8 milliards d’astres sur une carte",
+"d": "Décembre 2026",
+"x": "Le quatrième catalogue de la mission européenne Gaia vient de paraître. Il s’appuie sur 66 mois d’observations du ciel par le satellite.",
+"w": "Gaia (satellite)",
+"i": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8b/Maquette_de_Gaia_salon_du_Bourget_2013_DSC_0191.JPG/960px-Maquette_de_Gaia_salon_du_Bourget_2013_DSC_0191.JPG",
+"q": "Que mesure la mission Gaia ?",
+"r": [
+"La position et le mouvement des étoiles",
+"La météo de Mars",
+"Les séismes lunaires"
+],
+"s": "https://www.cosmos.esa.int/en/web/gaia/dr4",
+"fin": "2027-01-20"
+},
+{
+"id": "artemis",
+"t": "Actu",
+"h": "Un trophée pour l’équipage lunaire",
+"d": "17 décembre 2026",
+"x": "L’équipe d’Artemis II recevra en 2027 le trophée Goddard. En avril, ses quatre astronautes ont survolé la Lune, une première avec équipage depuis Apollo 17, en 1972.",
+"w": "Artemis II",
+"i": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/Artemis_II_patch.svg/960px-Artemis_II_patch.svg.png",
+"q": "Quelle était la dernière mission habitée vers la Lune avant Artemis II ?",
+"r": [
+"Apollo 17",
+"Apollo 11",
+"Apollo 13"
+],
+"s": "https://starlust.org/space-weekly-recap-december-12-december-18-2026-key-stories-you-may-have-missed/",
+"fin": "2027-01-20"
+}
+]
+}
