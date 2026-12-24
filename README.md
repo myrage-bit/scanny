@@ -9,3 +9,5 @@ Un fil de culture à la place du scroll : grandes images, textes courts, pause t
 - Aucune donnée n'est envoyée : lectures et scores restent dans le navigateur.
 
 Textes adaptés de Wikipédia (CC BY-SA 4.0). Photos : Wikimedia Commons, crédit lié sur chaque carte.
+
+Musique (`musique/`) : Kevin MacLeod, incompetech.com, licence CC BY 4.0. Volume ajusté et fichiers compressés.

@@ -147,7 +147,7 @@ setInterval(() => {
   if (M.sess >= PAUSE) pause();
 }, 1000);
 function avance() { const p = Math.min(100, M.sess / PAUSE * 100); $('scan').firstChild.style.width = p + '%'; $('scan').setAttribute('aria-valuenow', Math.round(p)); }
-function ouvre(html, cl = '') { dessus.className = 'page ' + cl; dessus.innerHTML = html; dessus.hidden = false; dessus.scrollTop = 0; }
+function ouvre(html, cl = '') { if (cl !== 'd') son.pause(); dessus.className = 'page ' + cl; dessus.innerHTML = html; dessus.hidden = false; dessus.scrollTop = 0; }
 const ferme = () => { dessus.hidden = true; dessus.replaceChildren(); };
 function pause() {
   const h = new Date().getHours(), nb = M.nb;
@@ -237,7 +237,8 @@ function vueAcquis() {
   <div class="f">${Object.entries(F).map(([k, [n]]) => `<button data-f="${k}" aria-pressed="${k === filtre}">${n}</button>`).join('')}</div>
   <div class="g">${liste.slice(0, max).map(i => { const c = carte(i), a = M.lu[i].a && !due(i); return `<button data-i="${esc(i)}" aria-label="${esc(c.h)}, ${a ? 'acquise' : 'à revoir'}"><img alt="" loading="lazy" src="${esc(c.i.replace(/\/\d+px-/, '/330px-'))}"><span class="${a ? 'ok' : ''}">${a ? '✓' : '?'}</span></button>`; }).join('')}</div>
   ${liste.length ? '' : '<p class="sub" style="margin-top:14px">Rien ici pour l’instant.</p>'}
-  <div class="col">${liste.length > max ? '<button id="plus">En voir plus</button>' : ''}<button id="sauve">Sauvegarder ou restaurer</button></div>`;
+  <div class="col">${liste.length > max ? '<button id="plus">En voir plus</button>' : ''}<button id="sauve">Sauvegarder ou restaurer</button></div>
+  <p class="o">Musique : ${PISTES.map(p => p[1]).join(', ')}, par Kevin MacLeod (<a href="https://incompetech.com" target="_blank" rel="noopener">incompetech.com</a>), licence <a href="https://creativecommons.org/licenses/by/4.0/deed.fr" target="_blank" rel="noopener">CC BY 4.0</a>. Volume ajusté et fichiers compressés.</p>`;
   $('acquis').querySelectorAll('[data-f]').forEach(b => b.onclick = () => { filtre = b.dataset.f; max = 60; vueAcquis(); });
   $('acquis').querySelectorAll('[data-i]').forEach(b => b.onclick = () => { ouvre('<button class="x">Fermer</button>', 'd'); dessus.append(dessine(carte(b.dataset.i))); dessus.querySelector('.x').onclick = () => { ferme(); vueAcquis(); }; });
   if ($('plus')) $('plus').onclick = () => { max += 60; vueAcquis(); };
@@ -251,9 +252,39 @@ function sauvegarde(retour = () => { ferme(); vueAcquis(); }) {
   $('b3').onclick = retour;
 }
 
+/* ---------- Musique ---------- */
+const PISTES = [['radio', 'Late Night Radio'], ['study', 'Study And Relax'], ['space', 'Space 1990'], ['dream', 'Dream Culture'], ['chill', 'Chill Wave'], ['gymno', 'Gymnopedie No. 1 (Satie)']];
+const son = new Audio(); son.preload = 'none';
+// iOS : se mêle à une musique déjà en cours et respecte le mode silencieux
+try { navigator.audioSession.type = 'ambient'; } catch {}
+let piles = [], titreMs;
+function piste() {
+  if (!piles.length) piles = melange(PISTES);
+  const [f, t] = piles.pop();
+  son.src = `musique/${f}.m4a`; son.dataset.t = t;
+}
+const montreSon = () => $('son').setAttribute('aria-pressed', !son.paused);
+function joue(annonce) {
+  if (!son.src) piste();
+  son.play().then(() => {
+    if (!annonce) return;
+    $('titre').firstElementChild.textContent = son.dataset.t; $('titre').hidden = false;
+    clearTimeout(titreMs); titreMs = setTimeout(() => $('titre').hidden = true, 5000);
+  }).catch(() => {});
+}
+function reprendSon() { if (M.son && son.paused && vue === 'fil' && dessus.hidden && !document.hidden) joue(); }
+son.onplay = son.onpause = montreSon;
+son.onended = () => { piste(); joue(true); };
+$('son').onclick = () => { M.son = son.paused ? 1 : 0; M.son ? joue(true) : son.pause(); if (!M.son) $('titre').hidden = true; range(); };
+$('suivant').onclick = () => { piste(); joue(true); };
+// iOS n'autorise le son qu'après un geste : il repart au premier toucher
+document.addEventListener('click', e => { if (!e.target.closest('#son,#suivant')) reprendSon(); });
+document.addEventListener('touchend', e => { if (!e.target.closest('#son,#suivant')) reprendSon(); }, { passive: true });
+document.addEventListener('visibilitychange', () => document.hidden ? son.pause() : reprendSon());
+
 /* ---------- Navigation et départ ---------- */
 function va(v) {
-  vue = v;
+  vue = v; $('son').hidden = v !== 'fil'; if (v !== 'fil') $('titre').hidden = true;
   for (const n of ['fil', 'acquis', 'test']) $(n).hidden = n !== v;
   document.querySelectorAll('nav button').forEach(b => b.dataset.v === v ? b.setAttribute('aria-current', 'page') : b.removeAttribute('aria-current'));
   if (v === 'acquis') vueAcquis(); if (v === 'test') vueTest();
