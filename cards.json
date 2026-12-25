@@ -1,5 +1,5 @@
 {
-"maj": "2026-12-24",
+"maj": "2026-12-25",
 "cartes": [
 {
 "id": "parker",
@@ -14,7 +14,8 @@
 "Ce qui chauffe la couronne solaire",
 "L’âge du Soleil",
 "L’origine des comètes"
-]
+],
+"vieux": 1
 },
 {
 "id": "ariane",
@@ -29,7 +30,8 @@
 "Kourou, en Guyane",
 "Toulouse",
 "Cap Canaveral"
-]
+],
+"vieux": 1
 },
 {
 "id": "nicaise",
@@ -44,7 +46,8 @@
 "Des royalistes",
 "Des espions prussiens",
 "Des soldats mutinés"
-]
+],
+"vieux": 1
 },
 {
 "id": "levertere",
@@ -59,7 +62,8 @@
 "Apollo 8",
 "Apollo 11",
 "Apollo 13"
-]
+],
+"vieux": 1
 },
 {
 "id": "rosette",
@@ -74,7 +78,8 @@
 "Au British Museum",
 "Au Louvre",
 "Au musée du Caire"
-]
+],
+"vieux": 1
 },
 {
 "id": "turing",
@@ -89,7 +94,8 @@
 "Dans les années 1970",
 "Dès 1945",
 "En 2001"
-]
+],
+"vieux": 1
 },
 {
 "id": "berlin",
@@ -104,7 +110,8 @@
 "De fil barbelé",
 "De béton armé",
 "De briques"
-]
+],
+"vieux": 1
 },
 {
 "id": "concorde",
@@ -119,7 +126,8 @@
 "Environ Mach 2",
 "Environ Mach 1",
 "Environ Mach 3"
-]
+],
+"vieux": 1
 },
 {
 "id": "voyager",
@@ -134,7 +142,8 @@
 "Elle a quitté l’héliosphère",
 "Elle s’est posée sur Titan",
 "Elle a cessé d’émettre"
-]
+],
+"vieux": 1
 },
 {
 "id": "suez",
@@ -149,7 +158,8 @@
 "La Méditerranée et la mer Rouge",
 "La mer Noire et la Méditerranée",
 "La mer Rouge et la Caspienne"
-]
+],
+"vieux": 1
 },
 {
 "id": "lovelace",
@@ -164,7 +174,8 @@
 "Du poète Lord Byron",
 "De Charles Babbage",
 "De Charles Darwin"
-]
+],
+"vieux": 1
 },
 {
 "id": "titanic",
@@ -179,7 +190,8 @@
 "Southampton",
 "Liverpool",
 "Le Havre"
-]
+],
+"vieux": 1
 },
 {
 "id": "picchu",
@@ -194,7 +206,8 @@
 "Vieille montagne",
 "Cité perdue",
 "Temple du Soleil"
-]
+],
+"vieux": 1
 },
 {
 "id": "anticythere",
@@ -209,7 +222,8 @@
 "À calculer la position des astres",
 "À moudre le grain",
 "À mesurer la profondeur de l’eau"
-]
+],
+"vieux": 1
 },
 {
 "id": "lamarr",
@@ -224,7 +238,8 @@
 "Un compositeur",
 "Un général",
 "Un ingénieur de la NASA"
-]
+],
+"vieux": 1
 },
 {
 "id": "endurance",
@@ -239,7 +254,8 @@
 "Tous",
 "La moitié",
 "Trois"
-]
+],
+"vieux": 1
 },
 {
 "id": "eiffel",
@@ -254,7 +270,8 @@
 "L’Exposition universelle de 1889",
 "Les Jeux olympiques de 1900",
 "Le sacre de Napoléon III"
-]
+],
+"vieux": 1
 },
 {
 "id": "pompei",
@@ -269,7 +286,8 @@
 "En 79",
 "En 410",
 "En 1631"
-]
+],
+"vieux": 1
 },
 {
 "id": "curie",
@@ -284,7 +302,8 @@
 "Deux prix dans deux sciences",
 "Trois prix de physique",
 "Le prix reçu à 20 ans"
-]
+],
+"vieux": 1
 },
 {
 "id": "johnson",
@@ -299,7 +318,8 @@
 "Mathématicienne à la NASA",
 "Astronaute",
 "Pilote d’essai"
-]
+],
+"vieux": 1
 },
 {
 "id": "iss",
@@ -314,7 +334,8 @@
 "2000",
 "1984",
 "2011"
-]
+],
+"vieux": 1
 },
 {
 "id": "postit",
@@ -329,7 +350,8 @@
 "3M",
 "Bic",
 "IBM"
-]
+],
+"vieux": 1
 },
 {
 "id": "pieuvre",
@@ -344,7 +366,8 @@
 "Son bec",
 "Son crâne",
 "Ses ventouses"
-]
+],
+"vieux": 1
 },
 {
 "id": "baleine",
@@ -359,7 +382,8 @@
 "130 tonnes",
 "30 tonnes",
 "500 tonnes"
-]
+],
+"vieux": 1
 },
 {
 "id": "everest",
@@ -374,7 +398,8 @@
 "Un arpenteur",
 "Le premier alpiniste au sommet",
 "Un roi"
-]
+],
+"vieux": 1
 },
 {
 "id": "tardigrade",
@@ -389,7 +414,8 @@
 "Il met son corps en pause",
 "Il change d’espèce",
 "Il migre"
-]
+],
+"vieux": 1
 },
 {
 "id": "mariannes",
@@ -404,7 +430,8 @@
 "Le Pacifique",
 "L’Atlantique",
 "L’océan Indien"
-]
+],
+"vieux": 1
 },
 {
 "id": "webb",
@@ -419,7 +446,8 @@
 "L’infrarouge",
 "Les ultraviolets",
 "Les rayons X"
-]
+],
+"vieux": 1
 },
 {
 "id": "impression",
@@ -434,7 +462,8 @@
 "Le prototypage rapide",
 "La cuisine",
 "La production de masse"
-]
+],
+"vieux": 1
 },
 {
 "id": "natron",
@@ -449,7 +478,8 @@
 "Le flamant nain",
 "Le pélican",
 "L’ibis"
-]
+],
+"vieux": 1
 },
 {
 "id": "philae",
@@ -464,7 +494,8 @@
 "Il a rebondi deux fois",
 "Il a explosé",
 "Il s’est enfoncé"
-]
+],
+"vieux": 1
 },
 {
 "id": "petra",
@@ -479,7 +510,8 @@
 "Les Nabatéens",
 "Les Phéniciens",
 "Les Ottomans"
-]
+],
+"vieux": 1
 },
 {
 "id": "joconde",
@@ -494,7 +526,8 @@
 "Un panneau de peuplier",
 "Une toile de lin",
 "Un mur"
-]
+],
+"vieux": 1
 },
 {
 "id": "taj",
@@ -509,7 +542,8 @@
 "En mémoire d’une épouse",
 "Pour fêter une victoire",
 "Comme palais d’été"
-]
+],
+"vieux": 1
 },
 {
 "id": "bayeux",
@@ -524,7 +558,8 @@
 "Une broderie",
 "Une peinture",
 "Une mosaïque"
-]
+],
+"vieux": 1
 },
 {
 "id": "appert",
@@ -539,7 +574,8 @@
 "La bouteille en verre",
 "La boîte en fer-blanc",
 "Le pot en grès"
-]
+],
+"vieux": 1
 },
 {
 "id": "sagrada",
@@ -554,7 +590,8 @@
 "Antoni Gaudí",
 "Le Corbusier",
 "Santiago Calatrava"
-]
+],
+"vieux": 1
 },
 {
 "id": "angkor",
@@ -569,7 +606,8 @@
 "Le Cambodge",
 "La Thaïlande",
 "L’Inde"
-]
+],
+"vieux": 1
 },
 {
 "id": "armee",
@@ -584,7 +622,8 @@
 "Qin Shi Huang",
 "Gengis Khan",
 "Kubilai Khan"
-]
+],
+"vieux": 1
 },
 {
 "id": "guernica",
@@ -599,7 +638,8 @@
 "Paris",
 "Madrid",
 "Barcelone"
-]
+],
+"vieux": 1
 },
 {
 "id": "vague",
@@ -614,7 +654,8 @@
 "Trente-six vues du mont Fuji",
 "Cent vues d’Edo",
 "Les quatre saisons"
-]
+],
+"vieux": 1
 },
 {
 "id": "lascaux",
@@ -629,7 +670,8 @@
 "Ses peintures se dégradaient",
 "Elle risquait de s’effondrer",
 "Elle a été vendue"
-]
+],
+"vieux": 1
 },
 {
 "id": "havre",
@@ -644,7 +686,8 @@
 "François Ier",
 "Louis XIV",
 "Napoléon Ier"
-]
+],
+"vieux": 1
 },
 {
 "id": "notredame",
@@ -659,7 +702,8 @@
 "Eugène Viollet-le-Duc",
 "Gustave Eiffel",
 "Georges Haussmann"
-]
+],
+"vieux": 1
 },
 {
 "id": "manche",
@@ -674,7 +718,8 @@
 "Au service",
 "Aux voitures",
 "À l’eau de mer"
-]
+],
+"vieux": 1
 },
 {
 "id": "apollo8",
@@ -689,7 +734,8 @@
 "Saturn V",
 "Ariane 1",
 "Titan II"
-]
+],
+"vieux": 1
 },
 {
 "id": "hachiko",
@@ -704,7 +750,8 @@
 "À la gare de Shibuya",
 "Devant un temple de Kyoto",
 "Au port d’Osaka"
-]
+],
+"vieux": 1
 },
 {
 "id": "millau",
@@ -719,7 +766,8 @@
 "Celle du Tarn",
 "Celle du Rhône",
 "Celle du Lot"
-]
+],
+"vieux": 1
 },
 {
 "id": "nintendo",
@@ -734,7 +782,8 @@
 "Des cartes à jouer",
 "Des montres",
 "Des radios"
-]
+],
+"vieux": 1
 },
 {
 "id": "chaplin",
@@ -749,7 +798,8 @@
 "En Suisse",
 "Aux États-Unis",
 "Au Royaume-Uni"
-]
+],
+"vieux": 1
 },
 {
 "id": "gobekli",
@@ -764,7 +814,8 @@
 "En Turquie",
 "En Égypte",
 "En Grèce"
-]
+],
+"vieux": 1
 },
 {
 "id": "versailles",
@@ -779,7 +830,8 @@
 "En 1789",
 "En 1715",
 "En 1815"
-]
+],
+"vieux": 1
 },
 {
 "id": "victoria",
@@ -794,7 +846,8 @@
 "Le Zambèze",
 "Le Nil",
 "Le Congo"
-]
+],
+"vieux": 1
 },
 {
 "id": "gard",
@@ -809,7 +862,8 @@
 "Nîmes",
 "Marseille",
 "Lyon"
-]
+],
+"vieux": 1
 },
 {
 "id": "lunefilm",
@@ -824,7 +878,8 @@
 "Georges Méliès",
 "Louis Lumière",
 "Fritz Lang"
-]
+],
+"vieux": 1
 },
 {
 "id": "saturne",
@@ -839,7 +894,8 @@
 "De glace",
 "De gaz",
 "De lave"
-]
+],
+"vieux": 1
 },
 {
 "id": "superlune",
@@ -856,7 +912,8 @@
 "La face cachée de la Lune"
 ],
 "s": "https://www.lejma.fr/2026/12/18/sciences-les-rendez-vous-a-suivre-du-21-au-27-decembre-entre-solstice-dhiver-espace-et-nouvelles-decouvertes/",
-"fin": "2026-12-29"
+"fin": "2026-12-29",
+"vieux": 1
 },
 {
 "id": "gaia",
@@ -873,7 +930,8 @@
 "Les séismes lunaires"
 ],
 "s": "https://www.cosmos.esa.int/en/web/gaia/dr4",
-"fin": "2027-01-20"
+"fin": "2027-01-20",
+"vieux": 1
 },
 {
 "id": "artemis",
@@ -890,7 +948,392 @@
 "Apollo 13"
 ],
 "s": "https://starlust.org/space-weekly-recap-december-12-december-18-2026-key-stories-you-may-have-missed/",
-"fin": "2027-01-20"
+"fin": "2027-01-20",
+"vieux": 1
+},
+{
+"id": "concorde2",
+"t": "Innovation",
+"h": "L’avion qui grandissait en vol",
+"d": "Concorde, Mach 2",
+"x": "À chaque vol, le Concorde prenait jusqu’à 23 centimètres. Pas une façon de parler : le fuselage s’allongeait pour de vrai.",
+"l": "À deux fois la vitesse du son, l’air est comprimé si violemment qu’il chauffe l’avion : 127 °C sur le nez, environ 100 °C au bord des ailes. Or un métal chauffé se dilate.\nGros souci pour les ingénieurs : sur un avion classique de l’époque, des câbles relient le manche aux gouvernes. Difficile quand la distance entre les deux change en cours de route.\nLeur solution : des commandes électriques. Un fil transmet un signal, et il se fiche pas mal que l’avion soit plus long. Le Concorde est ainsi le premier avion civil à commandes de vol entièrement électriques. Même le métal a été choisi pour ça : un alliage d’aluminium mis au point pour rester solide à chaud.",
+"w": "Concorde (avion)",
+"q": "Pourquoi les ingénieurs du Concorde ont-ils abandonné les câbles de commande ?",
+"r": [
+"Le fuselage changeait de longueur en vol",
+"Les câbles fondaient à Mach 2",
+"Les câbles pesaient plus lourd que les passagers"
+],
+"i": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/11/Concorde_1_94-9-5_kix_%28cropped%29.jpg/960px-Concorde_1_94-9-5_kix_%28cropped%29.jpg"
+},
+{
+"id": "tacoma",
+"t": "Innovation",
+"h": "Le pont que la résonance n’a pas tué",
+"d": "États-Unis, 1940",
+"x": "Un pont suspendu tout neuf se tord comme un ruban, puis casse. Ton prof t’a peut-être parlé de résonance. Raté : c’est plus vicieux que ça.",
+"l": "La résonance, c’est pousser une balançoire pile au bon rythme. Sauf qu’ici les rythmes ne collent pas : les tourbillons du vent battaient à environ 1 Hz, le pont se tordait à 0,2 Hz.\nLe vrai coupable s’appelle le flottement. Le tablier se tord un peu, donc il prend le vent sous un autre angle. Le vent pousse alors autrement, ce qui le tord davantage, et ainsi de suite. Le pont pompe lui-même l’énergie du vent à chaque oscillation, même si le vent reste parfaitement régulier.\nIl a suffi de 65 km/h. Les calculs avaient bien prévu le vent, mais comme une simple poussée immobile. Le pont avait ouvert quatre mois plus tôt, et on le surnommait déjà « Gertie la galopeuse ».",
+"w": "Pont du détroit de Tacoma (1940)",
+"q": "Pourquoi le pont de Tacoma s’est-il tordu de plus en plus fort ?",
+"r": [
+"Chaque torsion lui faisait capter plus d’énergie du vent",
+"Le vent soufflait par rafales au rythme du pont",
+"Les voitures le faisaient vibrer en cadence"
+],
+"i": "https://upload.wikimedia.org/wikipedia/commons/4/4e/Opening_day_of_the_Tacoma_Narrows_Bridge%2C_Tacoma%2C_Washington.jpg"
+},
+{
+"id": "citicorp",
+"t": "Innovation",
+"h": "Le gratte-ciel réparé en cachette",
+"d": "New York, 1978",
+"x": "La tour est finie, habitée, et une étudiante pose une question gênante. L’ingénieur refait ses calculs : une bonne tempête peut la faire tomber.",
+"l": "Le Citicorp Center a 59 étages posés sur des piliers placés au milieu des côtés, pas aux coins, pour laisser la place à une église. Culotté, mais l’ingénieur William LeMessurier avait prévu des joints soudés, très solides.\nPour faire des économies, ils ont été remplacés par des joints boulonnés. Et ces boulons ne tenaient pas certaines rafales au-delà de 115 km/h.\nLeMessurier prévient la banque, au risque de sa carrière. Pendant trois mois, des soudeurs renforcent 200 joints avec des plaques d’acier de 5 cm, la nuit, sans rien dire au public. À mi-chantier, l’ouragan Ella fonce vers New York… puis tourne vers le large. L’histoire est restée secrète près de vingt ans.",
+"w": "Citigroup Center",
+"q": "Quel changement a rendu la tour fragile ?",
+"r": [
+"Des joints soudés remplacés par des boulons",
+"Des piliers déplacés vers les coins",
+"Dix étages ajoutés après coup"
+],
+"i": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4f/53rd_St_Lex_Av_td_08_-_Citigroup_Center.jpg/960px-53rd_St_Lex_Av_td_08_-_Citigroup_Center.jpg"
+},
+{
+"id": "gimli",
+"t": "Innovation",
+"h": "Panne sèche à 12 000 mètres",
+"d": "Canada, 23 juillet 1983",
+"x": "Un Boeing 767 presque neuf tombe en panne d’essence en plein ciel. La raison tient en deux mots : livres et kilos.",
+"l": "Le Canada passait au système métrique. Il fallait 22 300 kg de carburant, mais les équipes ont converti les litres avec le chiffre des livres. L’avion est parti avec la moitié du plein, et les jauges étaient en panne.\nMoteurs coupés, plus d’hydraulique pour bouger les gouvernes. Une petite hélice sort alors du fuselage : le vent la fait tourner et elle donne juste assez de pression pour piloter.\nLe commandant Pearson plane jusqu’à Gimli, une ancienne base militaire. Trop haut, il met l’avion en travers pour freiner, une manœuvre de petit avion. Surprise : la piste sert aux courses de dragsters, et c’est la fête des familles. Bilan : 10 blessés légers sur 69 personnes.",
+"w": "Vol Air Canada 143",
+"q": "Moteurs éteints, comment les pilotes pouvaient-ils encore diriger l’avion ?",
+"r": [
+"Une petite hélice, tournée par le vent, alimentait les gouvernes",
+"Des câbles de secours reliés au manche",
+"Une batterie remplaçait un des moteurs"
+],
+"i": "https://upload.wikimedia.org/wikipedia/commons/9/98/Air_Canada_Flight_143_after_emergency_landing_2.jpg"
+},
+{
+"id": "betonromain",
+"t": "Innovation",
+"h": "Le béton qui se soigne tout seul",
+"d": "Rome antique",
+"x": "Des ponts et des aqueducs romains tiennent encore debout. Leur secret ressemblait à un travail bâclé : des grumeaux blancs dans le béton.",
+"l": "Pendant longtemps, on a pris ces grumeaux de chaux pour un mélange mal fait. En 2023, des chercheurs ont montré que c’est justement ce qui sauve le mur.\nQuand une fissure apparaît, elle passe de préférence par ces grumeaux, plus fragiles. L’eau de pluie s’y infiltre, dissout un peu de calcium, et ce calcium recristallise en route. Résultat : la fissure se rebouche avec du calcaire tout neuf.\nLa recette passe sans doute par de la chaux vive, mélangée à chaud au lieu d’être éteinte dans l’eau avant. En 2025, un chantier figé à Pompéi par l’éruption de l’an 79 est venu confirmer l’idée : les matériaux y étaient encore, prêts à être mélangés.",
+"w": "Opus caementicium",
+"q": "Que se passe-t-il quand l’eau entre dans une fissure du béton romain ?",
+"r": [
+"Le calcium des grumeaux recristallise et la rebouche",
+"Les cendres gonflent et repoussent l’eau",
+"Le sel de l’eau colle les deux bords"
+],
+"i": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ab/Int%C3%A9rieur_Panth%C3%A9on_-_Rome_%28IT62%29_-_2021-08-30_-_1.jpg/960px-Int%C3%A9rieur_Panth%C3%A9on_-_Rome_%28IT62%29_-_2021-08-30_-_1.jpg"
+},
+{
+"id": "fresnel",
+"t": "Innovation",
+"h": "La loupe à qui on a retiré le gras",
+"d": "Augustin Fresnel, 1822",
+"x": "Pour qu’un phare porte loin, il fallait une lentille énorme, donc très épaisse. Fresnel a une idée : jeter tout le verre qui ne sert à rien.",
+"l": "Dans une lentille, la lumière est déviée à la surface, là où elle entre et où elle sort du verre. Au milieu, elle file tout droit : cette épaisseur ne fait qu’alourdir l’ensemble et absorber de la lumière.\nFresnel découpe donc la lentille en anneaux. Chacun garde la bonne courbure en surface, mais le verre inutile derrière disparaît. On obtient une lentille presque plate qui concentre la lumière comme une grosse.\nAvant, on utilisait des miroirs qui avalaient jusqu’à la moitié de la lumière. Le nouveau système, testé sur l’Arc de triomphe, fait trois fois mieux. Il équipe le phare de Cordouan dès 1823.",
+"w": "Lentille de Fresnel",
+"q": "Pourquoi peut-on enlever le milieu d’une lentille sans la gâcher ?",
+"r": [
+"La lumière n’est déviée qu’en surface",
+"Le milieu est toujours dans l’ombre",
+"Le verre fin est plus transparent à la chaleur"
+],
+"i": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4e/Fresnel_Lens_in_the_Lighthouse_in_Akraberg_Suduroy.JPG/960px-Fresnel_Lens_in_the_Lighthouse_in_Akraberg_Suduroy.JPG"
+},
+{
+"id": "harrison",
+"t": "Innovation",
+"h": "Le menuisier qui a battu les astronomes",
+"d": "Angleterre, 1761",
+"x": "Au XVIIIe siècle, un marin ne sait pas où il est d’est en ouest. Un ébéniste sans diplôme règle le problème avec… une grosse montre.",
+"l": "La Terre fait un tour en 24 heures, donc une heure d’écart vaut 15 degrés de longitude. Si tu connais l’heure de ton port de départ et l’heure locale, donnée par le Soleil, tu sais où tu es. Encore faut-il une horloge qui reste juste sur un bateau qui tangue.\nL’État promet 20 000 livres. Les astronomes misent sur la Lune ; John Harrison construit des horloges. Sa quatrième, le H4, une montre de 13 cm, ne perd que 5 secondes jusqu’à la Jamaïque : environ un mille marin d’erreur.\nLe jury parle de coup de chance et refuse de payer. Harrison finit par faire tester sa montre suivante par le roi George III en personne. Il touche une grosse prime à 80 ans.",
+"w": "John Harrison (horloger)",
+"q": "Pourquoi fallait-il une montre très précise pour trouver sa longitude ?",
+"r": [
+"L’écart d’heure avec le port donne la distance est-ouest",
+"Elle servait à mesurer la vitesse du bateau",
+"Elle indiquait l’heure des marées à l’arrivée"
+],
+"i": "https://upload.wikimedia.org/wikipedia/commons/5/56/John_Harrison.jpg"
+},
+{
+"id": "emeu",
+"t": "Histoire",
+"h": "La guerre perdue contre des oiseaux",
+"d": "Australie, 1932",
+"x": "Face à une invasion d’émeus, l’armée australienne sort deux mitrailleuses et 10 000 cartouches. Devine qui s’est ridiculisé.",
+"l": "Les émeus ravagent les champs de blé. Les fermiers, anciens de la Première Guerre mondiale, réclament les armes qu’ils connaissent.\nMais une mitrailleuse est redoutable contre une foule serrée, pas contre des oiseaux qui s’éparpillent en courant dès le premier tir. Un jour, un millier d’émeus arrive droit sur les soldats : douze tombent, puis l’arme s’enraye. On en monte une sur un camion : trop lent, et ça secoue trop pour viser. Un observateur note même que chaque groupe semble avoir son guetteur.\nBilan officiel de la seconde campagne : 986 oiseaux pour 9 860 cartouches, soit dix balles chacun. Les fermiers redemanderont l’armée deux ans plus tard.",
+"w": "Guerre des émeus",
+"q": "Pourquoi les mitrailleuses marchaient-elles si mal contre les émeus ?",
+"r": [
+"Ils se dispersaient en courant dès les premiers tirs",
+"Leurs plumes arrêtaient les balles",
+"Ils n’attaquaient que la nuit"
+],
+"i": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9d/Emu_1_-_Tidbinbilla.jpg/960px-Emu_1_-_Tidbinbilla.jpg"
+},
+{
+"id": "chappe",
+"t": "Histoire",
+"h": "Les hackers de 1834",
+"d": "Bordeaux, 1834-1836",
+"x": "Deux frères piratent le réseau télécom de l’État pour gagner en Bourse. Sans ordinateur ni électricité : avec des gants et des chaussettes.",
+"l": "Le télégraphe Chappe, ce sont des tours qui se recopient des signaux à vue. Paris-Bordeaux prend quelques heures, contre trois jours pour la poste. Mais il est réservé à l’État.\nLa faille : les erreurs sont fréquentes, et chaque tour doit tout recopier, même un signal absurde. Les frères Blanc paient donc le directeur de la station de Tours. Un complice à Paris lui envoie un colis : des gants si la rente monte, des chaussettes si elle baisse. Tours glisse alors l’info parmi les corrections du message officiel, et un ancien du métier la lit en regardant la tour de Bordeaux.\nÇa marche deux ans. Au procès, ils sont acquittés : aucune loi n’interdisait ça. Elle sera votée en 1837.",
+"w": "Piratage du télégraphe Chappe",
+"q": "Quelle faille du réseau les frères Blanc exploitaient-ils ?",
+"r": [
+"Les tours recopiaient tout, même les signaux absurdes",
+"Les messages voyageaient la nuit sans surveillance",
+"Le code secret était imprimé dans les journaux"
+],
+"i": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b4/Lithographie_de_l%27%C3%A9glise_Saint-Michel_de_Bordeaux%2C_en_1834.jpg/960px-Lithographie_de_l%27%C3%A9glise_Saint-Michel_de_Bordeaux%2C_en_1834.jpg"
+},
+{
+"id": "vasa",
+"t": "Histoire",
+"h": "Le fleuron coulé en quelques minutes",
+"d": "Stockholm, 1628",
+"x": "Le plus beau navire du roi de Suède tire sa salve d’honneur, prend un petit coup de vent… et coule devant la foule.",
+"l": "Le Vasa est couvert de sculptures et chargé de canons sur deux ponts. Tout ce poids est trop haut, la coque est trop étroite, et il n’y a pas assez de lest au fond pour compenser. Un bateau comme ça ressemble à une bouteille debout : il se penche et ne revient pas.\nLe pire, c’est qu’on le savait. Avant le départ, trente marins courent d’un bord à l’autre pour tester. Au bout de trois passages, l’amiral arrête tout : le navire allait se retourner à quai. Mais le roi était pressé, et personne n’a osé lui dire.\nLe jour J, une rafale le couche, l’eau entre par les ouvertures des canons restées ouvertes, et c’est fini. Remonté en 1961, il est aujourd’hui dans un musée.",
+"w": "Vasa",
+"q": "Pourquoi le Vasa ne s’est-il pas redressé après la rafale ?",
+"r": [
+"Trop de poids en haut, pas assez de lest en bas",
+"Ses voiles étaient trempées",
+"Un canon avait percé la coque"
+],
+"i": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/14/Vasa_from_port1.jpg/960px-Vasa_from_port1.jpg"
+},
+{
+"id": "azorian",
+"t": "Histoire",
+"h": "Le hold-up au fond du Pacifique",
+"d": "CIA, 1974",
+"x": "Comment voler un sous-marin soviétique coulé à 5 000 mètres sans que personne le remarque ? En faisant croire que tu cherches des cailloux.",
+"l": "En 1968, le K-129 coule avec ses missiles nucléaires. Les Soviétiques le cherchent deux mois, sans succès. Les Américains, eux, le retrouvent, et décident de le remonter en douce.\nLa couverture : le milliardaire Howard Hughes se lancerait dans les mines sous-marines. On construit donc un navire de 63 000 tonnes, le Glomar Explorer, avec une pince géante et un bassin caché au milieu de la coque. L’épave peut ainsi entrer par-dessous, invisible depuis la surface.\nLe 8 août 1974, en pleine remontée, une partie de la pince casse. Le sous-marin se rompt et le plus gros retombe. La CIA ne récupère qu’un morceau de l’avant, sans les missiles ni les livres de codes.",
+"w": "Projet Azorian",
+"q": "À quoi servait le bassin caché au milieu du navire ?",
+"r": [
+"À faire entrer l’épave par-dessous, sans être vu",
+"À refroidir les moteurs de la pince",
+"À stocker les minerais remontés"
+],
+"i": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1e/USNS_Glomar_Explorer_%28T-AG-193%29.jpg/960px-USNS_Glomar_Explorer_%28T-AG-193%29.jpg"
+},
+{
+"id": "lineaireb",
+"t": "Histoire",
+"h": "L’architecte qui a lu l’illisible",
+"d": "Michael Ventris, 1952",
+"x": "Des tablettes de 3 000 ans que personne ne sait lire, dans une langue inconnue. Celui qui trouve n’est même pas du métier.",
+"l": "Tout le monde pense que le linéaire B cache la langue perdue des Crétois. La chercheuse Alice Kober ouvre la voie : certains mots reviennent avec une fin différente, comme « petit » et « petite ». Elle range donc les signes dans une grille, selon le son qu’ils semblent partager, sans savoir lequel.\nL’architecte Michael Ventris agrandit la grille, puis tente un pari : des mots présents seulement en Crète seraient des noms de villes. Il essaie Cnossos, « ko-no-so ». Ça colle. Chaque son trouvé en débloque d’autres, comme un sudoku.\nEt là, surprise : c’est du grec, une forme très ancienne. Personne ne s’y attendait.",
+"w": "Linéaire B",
+"q": "Quel pari a permis à Ventris de débloquer l’écriture ?",
+"r": [
+"Certains mots étaient des noms de villes crétoises",
+"Les tablettes traduisaient un texte égyptien",
+"Chaque signe dessinait un objet"
+],
+"i": "https://upload.wikimedia.org/wikipedia/commons/6/69/NAMA_Tablette_7703.jpg"
+},
+{
+"id": "apollo12",
+"t": "Espace",
+"h": "Foudroyés 36 secondes après le départ",
+"d": "Apollo 12, 1969",
+"x": "La fusée vers la Lune prend la foudre. Deux fois. Dans la cabine, tout clignote, et un seul gars au sol comprend quoi faire.",
+"l": "Les alarmes s’allument, les données envoyées au sol n’ont plus aucun sens. La fusée, elle, continue de monter.\nÀ Houston, John Aaron a déjà vu ces chiffres bizarres : un an plus tôt, pendant un test. Il en déduit que le vaisseau n’est pas mort. C’est le SCE qui a sauté, le boîtier qui traduit les mesures des capteurs en données lisibles. En clair, le malade va bien, c’est le thermomètre qui est cassé.\nIl demande de basculer le SCE sur l’alimentation de secours. Ni le directeur de vol ni le relais radio ne voient de quoi il parle. Mais à bord, Alan Bean connaît l’interrupteur. Clic : tout revient. Quelques jours plus tard, ils marchent sur la Lune.",
+"w": "Apollo 12",
+"q": "Qu’est-ce qui était vraiment en panne après la foudre ?",
+"r": [
+"Le boîtier qui traduit les mesures des capteurs",
+"Les moteurs du premier étage",
+"La radio entre la fusée et Houston"
+],
+"i": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9e/Apollo_4_Saturn_V%2C_s67-50531.jpg/960px-Apollo_4_Saturn_V%2C_s67-50531.jpg"
+},
+{
+"id": "leonov",
+"t": "Espace",
+"h": "Trop gonflé pour rentrer",
+"d": "Alexeï Leonov, 1965",
+"x": "Premier homme à flotter dans l’espace, Leonov veut rentrer au vaisseau. Problème : sa combinaison a gonflé, et il ne passe plus comme prévu.",
+"l": "Dehors, c’est le vide. Dedans, il y a de l’air sous pression. La combinaison se comporte donc comme un ballon : elle s’est tellement dilatée que ses mains et ses pieds ne sont plus dans les gants et les bottes.\nIl prend un risque : baisser la pression de son scaphandre pour retrouver un peu de souplesse. Il entre la tête la première, au lieu des pieds, et doit se retourner dans un sas bien trop étroit. Pouls : 143.\nLe retour n’est pas mieux : la capsule atterrit à 387 km de l’endroit prévu, dans une forêt enneigée où l’équipage passe deux nuits. L’URSS a longtemps caché ces galères.",
+"w": "Voskhod 2",
+"q": "Pourquoi la combinaison de Leonov s’est-elle dilatée ?",
+"r": [
+"De l’air sous pression dedans, le vide dehors",
+"La chaleur du Soleil a fait fondre une couche",
+"Il respirait trop vite à cause du stress"
+],
+"i": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/60/USSR_miniature_sheet_of_1965%2C_The_Triumph_of_the_Soviet_Union._Voskhod-2_spacecraft.jpg/960px-USSR_miniature_sheet_of_1965%2C_The_Triumph_of_the_Soviet_Union._Voskhod-2_spacecraft.jpg"
+},
+{
+"id": "gps",
+"t": "Espace",
+"h": "Sans Einstein, ton GPS se perd",
+"d": "38 microsecondes par jour",
+"x": "Les horloges des satellites GPS n’avancent pas à la même vitesse que ta montre. Si on l’ignorait, l’erreur grimperait de 11 km par jour.",
+"l": "Ton téléphone mesure le temps que met le signal de plusieurs satellites à lui parvenir, puis en déduit sa position. À la vitesse de la lumière, un millionième de seconde de travers, c’est 300 mètres d’erreur.\nOr Einstein joue deux tours aux satellites. Ils vont vite, donc leur temps ralentit : 7 microsecondes perdues par jour. Mais ils sont haut, là où la gravité est plus faible, donc leur temps accélère : 45 microsecondes gagnées.\nTotal : 38 microsecondes d’avance chaque jour, soit environ 11 km de dérive. Le système corrige ça en permanence. La relativité n’est donc pas qu’un truc de tableau noir : elle t’évite de rater la sortie d’autoroute.",
+"w": "Global Positioning System",
+"q": "Pourquoi le temps passe-t-il plus vite pour un satellite GPS ?",
+"r": [
+"L’effet de la gravité plus faible l’emporte sur celui de la vitesse",
+"Il n’y a pas d’air pour freiner l’horloge",
+"Il fait plus de tours que la Terre en un jour"
+],
+"i": "https://upload.wikimedia.org/wikipedia/commons/1/17/Navstar.jpg"
+},
+{
+"id": "pistolet",
+"t": "Nature",
+"h": "La crevette qui tire des bulles",
+"d": "Crevette-pistolet",
+"x": "Elle claque la pince sans toucher sa proie, et l’assomme quand même. L’arme, c’est une bulle, presque aussi chaude que la surface du Soleil.",
+"l": "La pince se referme à environ 72 km/h et chasse un jet d’eau si rapide que la pression chute derrière lui. L’eau se transforme alors en vapeur : une bulle apparaît. C’est la cavitation, le phénomène qui abîme aussi les hélices de bateau.\nUne fraction de seconde plus tard, l’eau autour écrase la bulle. Tout son contenu est comprimé d’un coup : au moins 4 700 °C, un éclair trop bref pour être vu à l’œil nu et une détonation qui peut atteindre 220 décibels. L’onde de choc étourdit ou tue la proie.\nPour frapper si vite, certaines espèces arment leur pince comme un piège : elle reste bloquée ouverte pendant que le muscle se tend, puis tout lâche.",
+"w": "Alpheidae",
+"q": "Qu’est-ce qui assomme la proie de la crevette-pistolet ?",
+"r": [
+"L’onde de choc d’une bulle qui implose",
+"Le choc direct de la pince",
+"Une décharge électrique dans l’eau"
+],
+"i": "https://upload.wikimedia.org/wikipedia/commons/5/51/Synalpheus_fritzmuelleri_from_Caribbean_Panama_with_unidentified_bopyrid_-_journal.pone.0035350.g001-A.png"
+},
+{
+"id": "girafe",
+"t": "Nature",
+"h": "Pourquoi la girafe ne s’évanouit pas",
+"d": "2 mètres entre le cœur et le cerveau",
+"x": "Quand elle baisse la tête pour boire, tout le sang de son cou devrait lui retomber sur le cerveau. Sauf qu’elle a des clapets anti-retour.",
+"l": "Pour hisser le sang deux mètres plus haut, son cœur de 11 kg pousse fort : sa pression est au moins deux fois la nôtre. Chez toi, ce serait une urgence médicale. Elle, elle porte des mutations qui semblent la protéger des dégâts de l’hypertension.\nTête en bas, le danger s’inverse. Des valvules dans la veine du cou, de petits clapets, empêchent alors le sang de redescendre vers le cerveau.\nReste le bas des pattes, où la pression est énorme. Un réseau de petits vaisseaux très résistants évite qu’elles gonflent. La NASA s’est même inspirée de ce système pour les combinaisons anti-G.",
+"w": "Girafe",
+"q": "Que font les valvules du cou quand la girafe baisse la tête ?",
+"r": [
+"Elles empêchent le sang de refluer vers le cerveau",
+"Elles arrêtent le cœur quelques secondes",
+"Elles stockent l’eau qu’elle boit"
+],
+"i": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e0/Giraffa_camelopardalis_angolensis.jpg/960px-Giraffa_camelopardalis_angolensis.jpg"
+},
+{
+"id": "rattaupe",
+"t": "Nature",
+"h": "18 minutes sans oxygène, tranquille",
+"d": "Rat-taupe nu",
+"x": "Moche, presque aveugle, et quasiment increvable. Ce rongeur vit 30 ans, a rarement le cancer et peut se passer d’air.",
+"l": "Privé d’oxygène, ton cerveau lâche en quelques minutes. Le rat-taupe nu, lui, s’éteint à moitié : il perd connaissance et son cœur passe de 200 à 50 battements par minute. Surtout, il change de carburant : il brûle du fructose, une réaction qui se passe d’oxygène. Après 18 minutes, il se réveille sans séquelles.\nPour le cancer, une piste est sa peau très élastique, pratique dans les tunnels. Elle est pleine d’un acide hyaluronique cinq fois plus gros que le nôtre. Quand des chercheurs ont bloqué sa production, des tumeurs sont apparues.\nIl n’est pas invincible : deux cas de cancer ont été vus en 2016. Et il vit en colonie, avec une reine, comme les fourmis.",
+"w": "Rat-taupe nu",
+"q": "Comment le rat-taupe nu tient-il sans oxygène ?",
+"r": [
+"Il brûle du fructose, sans avoir besoin d’oxygène",
+"Il stocke de l’air sous sa peau",
+"Il respire par ses pattes"
+],
+"i": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/02/Nacktmull.jpg/960px-Nacktmull.jpg"
+},
+{
+"id": "leidenfrost",
+"t": "Nature",
+"h": "La goutte qui refuse de cuire",
+"d": "Effet Leidenfrost",
+"x": "Jette de l’eau sur une poêle à 120 °C : elle disparaît vite. Sur une poêle bien plus chaude, elle dure plus longtemps. Oui, c’est illogique. Enfin, presque.",
+"l": "Au-dessus d’environ 160 °C, le dessous de la goutte devient vapeur à l’instant où il touche le métal. Cette vapeur forme un coussin d’un dixième de millimètre, et la goutte flotte dessus comme un palet de air hockey.\nOr la vapeur conduit la chaleur environ 27 fois moins bien que l’eau. La goutte est donc isolée de la poêle par sa propre vapeur, et elle glisse au lieu de s’évaporer d’un coup.\nEn cuisine, c’est un bon test : si l’eau roule en billes, la poêle est chaude. Dans une centrale nucléaire, c’est moins drôle : ce coussin empêche l’eau de bien refroidir le métal.",
+"w": "Effet Leidenfrost",
+"q": "Pourquoi la goutte dure-t-elle plus longtemps sur une poêle très chaude ?",
+"r": [
+"Un coussin de vapeur l’isole du métal",
+"Le métal très chaud repousse l’eau comme un aimant",
+"La goutte devient plus froide en roulant"
+],
+"i": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0c/Effet_leidenfrost.ogv/500px-Effet_leidenfrost.ogv.jpg"
+},
+{
+"id": "poix",
+"t": "Nature",
+"h": "Le liquide qu’un marteau casserait",
+"d": "Australie, depuis 1927",
+"x": "Une goutte tous les dix ans environ. C’est l’expérience la plus lente du monde, et son gardien n’a jamais eu de chance avec elle.",
+"l": "La poix a l’air solide, mais c’est un liquide, juste 230 milliards de fois plus visqueux que l’eau. Pour le prouver à ses étudiants, Thomas Parnell en verse dans un entonnoir en 1927, attend trois ans qu’elle se tasse, puis coupe le bout.\nEn 2000, la huitième goutte tombe enfin sous l’œil d’une webcam… en panne. John Mainstone, qui veille sur l’expérience depuis 52 ans, meurt en août 2013, huit mois avant la neuvième.\nÀ Dublin, une expérience cousine a filmé sa première goutte en juillet 2013. L’idée à retenir : solide ou liquide, c’est parfois juste une question de patience.",
+"w": "Expérience de la goutte de poix",
+"q": "Que prouve cette expérience ?",
+"r": [
+"Une matière d’apparence solide peut couler très lentement",
+"La poix fond quand la pièce se réchauffe",
+"La gravité varie au fil des années"
+],
+"i": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/99/University_of_Queensland_Pitch_drop_experiment-white_bg.jpg/960px-University_of_Queensland_Pitch_drop_experiment-white_bg.jpg"
+},
+{
+"id": "strad",
+"t": "Culture",
+"h": "Le Stradivarius battu les yeux bandés",
+"d": "Test à l’aveugle, 2012",
+"x": "Des violons à plusieurs millions, une sonorité soi-disant impossible à égaler. Puis on a empêché les musiciens de voir ce qu’ils jouaient.",
+"l": "En 2012, 21 violonistes professionnels testent six violons sans pouvoir les reconnaître, ni à la vue ni à l’odeur : trois modernes et trois anciens, signés Stradivarius ou Guarnerius. Au classement final, les modernes sont plus souvent choisis. Et l’instrument le moins aimé est un Stradivarius de 1700.\nCoup de chance ? L’équipe recommence avec dix solistes renommés et douze violons. Même tendance.\nÇa ne veut pas dire que ce sont de mauvais violons. Mais quand tu sais que tu tiens une légende, ton cerveau l’entend. C’est pour ça que la science insiste autant sur les tests à l’aveugle, pour les violons comme pour les médicaments.",
+"w": "Instruments de Stradivarius",
+"q": "Pourquoi fallait-il cacher aux musiciens l’identité des violons ?",
+"r": [
+"Savoir qu’on joue une légende influence le jugement",
+"Pour éviter qu’ils abîment les plus chers",
+"Pour les obliger à jouer plus doucement"
+],
+"i": "https://upload.wikimedia.org/wikipedia/commons/1/1b/Violin_VL100.png"
+},
+{
+"id": "meegeren",
+"t": "Culture",
+"h": "L’escroc sauvé par ses propres faux",
+"d": "Pays-Bas, 1945",
+"x": "Accusé d’avoir vendu un Vermeer au nazi Göring, il risque la mort. Sa défense : « Ce n’est pas un Vermeer, c’est moi qui l’ai peint. »",
+"l": "Humilié par les critiques, le peintre Han van Meegeren veut les ridiculiser. Il lui faut tromper l’œil et les tests. Il prend donc une vraie toile du XVIIe siècle, gratte la peinture et n’utilise que des pigments de l’époque.\nReste le plus dur : une peinture à l’huile met des décennies à durcir. Il la passe au four, à 100-120 °C, puis enroule la toile sur un bâton pour la craqueler, et met de l’encre dans les fissures pour imiter la vieille poussière. Le grand expert de l’époque tombe dans le panneau.\nEn 1945, personne ne croit à ses aveux. Il doit peindre un nouveau « Vermeer » pour convaincre. Le traître devient alors l’escroc qui a roulé Göring, et l’un des hommes les plus populaires du pays.",
+"w": "Han van Meegeren",
+"q": "Pourquoi passait-il ses tableaux au four ?",
+"r": [
+"Pour durcir la peinture comme si elle avait des siècles",
+"Pour effacer l’odeur des pigments",
+"Pour coller la toile sur du bois ancien"
+],
+"i": "https://upload.wikimedia.org/wikipedia/commons/6/6a/VanMeegeren1945_%28cropped%29.jpg"
+},
+{
+"id": "wilhelm",
+"t": "Culture",
+"h": "Tu as déjà entendu ce cri cent fois",
+"d": "Cinéma, depuis 1951",
+"x": "Star Wars, Indiana Jones… C’est toujours le même homme qui hurle. À l’origine, il se faisait manger par un alligator.",
+"l": "Le cri est enregistré pour un film de 1951, sans doute par l’acteur et chanteur Sheb Wooley. Il dort ensuite dans la sonothèque de la Warner, qui le ressort de temps en temps : une banque de sons, ça évite de réenregistrer.\nDans les années 1970, Ben Burtt prépare les sons de Star Wars. Il tombe sur la bande, étiquetée « homme se faisant dévorer par un alligator », et la baptise du nom d’un soldat de western, Wilhelm. Il la glisse partout où il peut.\nSes collègues s’y mettent, et c’est devenu un clin d’œil entre monteurs. Maintenant que tu le sais, tu vas l’entendre dans tous les films d’action. Désolé.",
+"w": "Cri Wilhelm",
+"q": "Pourquoi entend-on ce cri dans autant de films ?",
+"r": [
+"Des monteurs se le passent comme un clin d’œil",
+"Une loi oblige à utiliser des cris enregistrés",
+"Un même acteur double toutes les cascades"
+],
+"i": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fb/Ben_Burtt_Celebration_Europe_II.jpg/960px-Ben_Burtt_Celebration_Europe_II.jpg"
+},
+{
+"id": "pise",
+"t": "Culture",
+"h": "La tour de travers que les séismes ratent",
+"d": "Pise, depuis 1173",
+"x": "Le sol mou qui fait pencher la tour de Pise est aussi ce qui la sauve : elle a encaissé quatre gros tremblements de terre.",
+"l": "La tour penche parce qu’elle est posée sur une plaine d’argile qui se tasse plus d’un côté. Les bâtisseurs s’en aperçoivent au troisième étage, s’arrêtent 90 ans, puis montent la suite de biais pour compenser. Regarde bien : elle est un peu tordue, comme une banane.\nEn cas de séisme, un bâtiment souffre surtout s’il vibre au même rythme que le sol. Ici, une tour haute et rigide sur un sol très mou : les deux ne s’accordent pas, et la secousse passe mal.\nEn 1990, elle penche trop, on ferme. En 1995, on refroidit le sol pour le durcir : elle penche encore plus. La bonne idée sera de retirer de l’argile sous la tour. Elle se redresse de 40 cm, et on s’arrête là. Une tour de Pise droite, qui irait la voir ?",
+"w": "Tour de Pise",
+"q": "Pourquoi le sol mou protège-t-il la tour des séismes ?",
+"r": [
+"La tour et le sol ne vibrent pas au même rythme",
+"L’argile absorbe l’eau des secousses",
+"La tour glisse et revient à sa place"
+],
+"i": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2a/Exterior_of_the_Leaning_Tower_%28Pisa%29_in_April_2024.jpg/960px-Exterior_of_the_Leaning_Tower_%28Pisa%29_in_April_2024.jpg"
 }
 ]
 }

@@ -30,14 +30,18 @@ function poids() {
 const trie = l => { const p = poids(); return l.map(c => [Math.random() ** (1 / (p(c.t) * (c.p ? p(c.p) : 1))), c]).sort((a, b) => b[0] - a[0]).map(x => x[1]); };
 const pioche = (l, p) => { let x = Math.random() * l.reduce((n, k) => n + p(k), 0); return l.find(k => (x -= p(k)) < 0) || l[0]; };
 const trieStock = l => { const tot = poids()('Actu') >= 1 ? l.filter(c => c.fin) : []; return [...tot, ...trie(l.filter(c => !tot.includes(c)))]; };
-// Remet en jeu les cartes pas encore vues, sous celle qui vient d'être notée
-function rejoue(e) {
-  if (e.parentNode === fil) while (e.nextSibling) {
-    const x = e.nextSibling, c = x.carte; x.remove();
+// Retire des cartes du fil et remet en jeu celles qui n'ont pas été lues
+function retire(l) {
+  for (const x of l) {
+    const c = x.carte; x.remove();
     if (!c) continue;
     oeil.unobserve(x);
     if (!M.lu[c.id]) { montrees.delete(c.id); (parId[c.id] ? stock : wiki).push(c); }
   }
+}
+// Applique les goûts à la suite du fil, sous la carte qui vient d'être notée
+function rejoue(e) {
+  if (e.parentNode === fil) retire([...fil.children].slice([...fil.children].indexOf(e) + 1));
   stock = trieStock(stock); wiki = trie(wiki); remplit();
 }
 
@@ -90,11 +94,35 @@ function dessine(c) {
   const e = document.createElement('article');
   e.className = 'c'; e.dataset.id = c.id;
   const b = (attr, ic, nom, aide) => `<button ${attr} aria-label="${aide}">${ICONES[ic]}<span>${nom}</span></button>`;
-  e.innerHTML = `<img alt="" loading="lazy" class="${/\.svg|\.gif/i.test(c.i) ? 's' : ''}" src="${esc(c.i)}"><div class="t"><p class="k">${esc(c.t)} · ${esc(c.d)}</p><h2>${esc(c.h)}</h2><p>${esc(c.x)}</p><p class="o">Texte d’après ${c.s ? 'la source liée' : 'Wikipédia, CC BY-SA'} · <a target="_blank" rel="noopener" href="${esc(lienPhoto(c.i))}">Crédit photo</a></p></div><div class="cote">${b('data-g="1"', 'plus', 'Plus', 'Plus comme ça')}${b('data-g="-1"', 'moins', 'Moins', 'Moins comme ça')}${b(`data-k aria-pressed="${!!M.lu[c.id]?.k}"`, 'garde', 'Garder', 'Garder')}<a target="_blank" rel="noopener" href="${esc(lien(c))}" aria-label="En savoir plus">${ICONES.lire}<span>Lire</span></a></div>`;
+  e.innerHTML = `<img alt="" loading="lazy" class="${/\.svg|\.gif/i.test(c.i) ? 's' : ''}" src="${esc(c.i)}"><div class="t"><p class="k">${esc(c.t)} · ${esc(c.d)}</p><h2>${esc(c.h)}</h2><p>${esc(c.x)} <b class="su">La suite</b></p></div><div class="cote">${b('data-g="1"', 'plus', 'Plus', 'Plus comme ça')}${b('data-g="-1"', 'moins', 'Moins', 'Moins comme ça')}${b(`data-k aria-pressed="${!!M.lu[c.id]?.k}"`, 'garde', 'Garder', 'Garder')}${b('data-l', 'lire', 'Lire', 'Lire la suite')}</div>`;
+  e.querySelector('.t').onclick = e.querySelector('[data-l]').onclick = () => montre(e, c);
   e.querySelector('[data-k]').onclick = ev => { marque(c); const l = M.lu[c.id]; l.k = l.k ? 0 : 1; ev.currentTarget.setAttribute('aria-pressed', !!l.k); range(); };
   const gs = [...e.querySelectorAll('[data-g]')], etat = () => gs.forEach(b => b.setAttribute('aria-pressed', M.lu[c.id]?.g === +b.dataset.g));
   gs.forEach(b => b.onclick = () => { marque(c); const l = M.lu[c.id]; l.g = l.g === +b.dataset.g ? 0 : +b.dataset.g; etat(); range(); rejoue(e); }); etat();
   return e;
+}
+// L'explication monte par-dessus l'image, sans quitter l'appli. Un toucher la referme.
+function montre(e, c) {
+  if (e.classList.contains('ouvert')) return;
+  marque(c);
+  const f = document.createElement('div'), corps = x => x.split(/\n+/).filter(Boolean).map(p => `<p>${esc(p)}</p>`).join('');
+  f.className = 'suite'; f.tabIndex = -1;
+  f.innerHTML = `<div class="tx"><p class="k">${esc(c.t)} · ${esc(c.d)}</p><h2>${esc(c.h)}</h2><div class="co">${corps(c.l || c.x)}</div><p class="o">Texte d’après <a target="_blank" rel="noopener" href="${esc(lien(c))}">${c.s ? 'cette source' : 'Wikipédia'}</a>${c.s ? '' : ', CC BY-SA'} · <a target="_blank" rel="noopener" href="${esc(lienPhoto(c.i))}">Crédit photo</a></p></div><button class="fe">Fermer</button>`;
+  f.onclick = ev => { if (!ev.target.closest('a')) replie(e); };
+  e.append(f); f.offsetWidth; e.classList.add('ouvert'); f.focus({ preventScroll: true });
+  if (!c.l && !c.s) intro(c).then(x => { if (x) f.querySelector('.co').innerHTML = corps(x); });
+}
+function replie(e) {
+  const f = e.querySelector('.suite'); if (!f) return;
+  e.classList.remove('ouvert'); f.classList.add('part'); setTimeout(() => f.remove(), 300);
+}
+// Cartes sans explication écrite : l'introduction complète de l'article
+async function intro(c) {
+  try {
+    const u = new URLSearchParams({ action: 'query', format: 'json', formatversion: 2, origin: '*', redirects: 1, titles: c.w, prop: 'extracts', exintro: 1, explaintext: 1 });
+    const x = (await (await fetch('https://fr.wikipedia.org/w/api.php?' + u)).json()).query.pages[0].extract || '';
+    return x.length > 1800 ? x.slice(0, x.lastIndexOf('. ', 1800) + 1) || x : x;
+  } catch { return ''; }
 }
 // Image refusée : on retente en plus petit, puis on laisse le fond noir
 document.addEventListener('error', e => {
@@ -111,6 +139,7 @@ let minuterie;
 const oeil = new IntersectionObserver(es => {
   for (const e of es) if (e.isIntersecting) {
     clearTimeout(minuterie);
+    fil.querySelectorAll('.ouvert').forEach(o => o !== e.target && replie(o));
     const c = e.target.carte; if (!c) continue;
     minuterie = setTimeout(() => vue === 'fil' && dessus.hidden && !document.hidden && marque(c), LU_MS);
     if (fil.scrollHeight - e.target.offsetTop < fil.clientHeight * 6) remplit();
@@ -120,20 +149,20 @@ function ajoute(c) { montrees.add(c.id); const e = dessine(c); e.carte = c; fil.
 async function remplit() {
   if (occupe) return; occupe = true;
   try {
-    if (wiki.length < 8) { const p = chercheWiki(); if (!stock.length) await p; }
+    if (stock.length < 6 && wiki.length < 8) { const p = chercheWiki(); if (!stock.length) await p; }
     for (let n = 0; n < 6; n++) {
-      const c = (n % 3 === 2 && wiki.length) || !stock.length ? wiki.shift() : stock.shift();
+      const c = stock.shift() || wiki.shift();
       if (c) ajoute(c);
     }
     $('fin')?.remove();
     if (!stock.length && !wiki.length) {
       const e = document.createElement('article'); e.className = 'c page'; e.id = 'fin';
-      e.innerHTML = '<div class="mi"><h2>Pas de réseau pour l’instant</h2><p>Tu as vu toutes les cartes de la semaine et Wikipédia ne répond pas.</p><div class="col"><button class="p">Réessayer</button></div></div>';
+      e.innerHTML = '<div class="mi"><h2>Pas de réseau pour l’instant</h2><p>Tu as lu toutes les cartes de la semaine et Wikipédia ne répond pas.</p><div class="col"><button class="p">Réessayer</button></div></div>';
       e.querySelector('button').onclick = () => { attente = 0; remplit(); }; fil.append(e);
     }
   } finally { occupe = false; }
 }
-function relance() { oeil.disconnect(); fil.replaceChildren(); fil.scrollTop = 0; remplit(); }
+function relance() { retire([...fil.children]); fil.scrollTop = 0; stock = trieStock(stock); remplit(); }
 
 /* ---------- Temps et pause ---------- */
 const minutes = s => s < 60 ? 'moins d’une minute' : `${Math.round(s / 60)} min`;
@@ -295,7 +324,7 @@ document.addEventListener('visibilitychange', () => document.hidden && range());
   va('fil'); avance();
   try { cartes = (await (await fetch('cards.json', { cache: 'no-cache' })).json()).cartes; } catch {}
   for (const c of cartes) parId[c.id] = c;
-  const neuves = cartes.filter(c => !M.lu[c.id] && !(c.fin && c.fin < jour()));
+  const neuves = cartes.filter(c => !c.vieux && !M.lu[c.id] && !(c.fin && c.fin < jour()));
   stock = trieStock(neuves);
   remplit();
   if ('serviceWorker' in navigator) navigator.serviceWorker.register('sw.js').catch(() => {});
