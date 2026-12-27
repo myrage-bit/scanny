@@ -1,5 +1,5 @@
 {
-"maj": "2026-12-25",
+"maj": "2026-12-27",
 "cartes": [
 {
 "id": "parker",
@@ -1334,6 +1334,1056 @@
 "La tour glisse et revient à sa place"
 ],
 "i": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2a/Exterior_of_the_Leaning_Tower_%28Pisa%29_in_April_2024.jpg/960px-Exterior_of_the_Leaning_Tower_%28Pisa%29_in_April_2024.jpg"
+},
+{
+"id": "cochon",
+"t": "Histoire",
+"h": "Un cochon a failli lancer une guerre",
+"d": "Îles San Juan, 1859",
+"x": "Un Américain abat le cochon d’un Britannique qui mangeait ses patates. Résultat : deux puissances se retrouvent face à face, arme au pied.",
+"l": "À la base, il y a un traité bâclé. En 1846, on trace la frontière « au milieu du chenal » entre l’île de Vancouver et le continent. Problème : il y a deux détroits, et les cartes de l’époque sont vagues. Au milieu, l’archipel de San Juan est donc revendiqué par les deux camps.\nLe 15 juin 1859, Lyman Cutlar trouve un cochon dans ses pommes de terre et tire. Il propose 10 dollars au propriétaire, qui travaille pour la Compagnie de la Baie d’Hudson. L’autre en réclame 100. Le ton monte, chaque pays s’en mêle et envoie du renfort.\nHeureusement, personne n’a voulu mourir pour un porc. L’affaire s’est réglée autour d’une table, et la frontière a suivi le souhait américain. Seule victime du conflit : le cochon.",
+"w": "Guerre du cochon",
+"q": "Pourquoi les deux pays revendiquaient-ils les mêmes îles ?",
+"r": [
+"Le traité parlait d’un chenal alors qu’il y en avait deux",
+"Les Britanniques avaient vendu les îles deux fois",
+"Un tremblement de terre avait déplacé la côte"
+],
+"i": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0e/Pigs_in_the_Altai_Mountains._Village_Ortolyk.jpg/960px-Pigs_in_the_Altai_Mountains._Village_Ortolyk.jpg"
+},
+{
+"id": "gruinard",
+"t": "Histoire",
+"h": "L’île interdite pendant 48 ans",
+"d": "Écosse, 1942-1990",
+"x": "En 1942, l’armée britannique teste une arme sur quelques animaux d’une île écossaise. Il faudra 48 ans avant de pouvoir y remettre les pieds sans crainte.",
+"l": "L’arme, c’est l’anthrax, la maladie du charbon. Les animaux exposés meurent tous. Mais la bactérie a un talent agaçant : elle se transforme en spore, une sorte de graine blindée qui dort dans le sol en attendant des jours meilleurs.\nOn essaie de brûler la végétation : raté, les spores s’en moquent. L’île est donc placée en quarantaine, et le reste pendant des décennies.\nEn 1986, on sort les grands moyens : 280 tonnes de formol diluées dans deux millions de litres d’eau de mer, répandues sur l’île, et la terre la plus contaminée est retirée. Pour vérifier, on y remet un troupeau de moutons. Ils restent en pleine forme, et l’interdiction est levée le 24 avril 1990.",
+"w": "Île Gruinard",
+"q": "Pourquoi l’île est-elle restée dangereuse si longtemps ?",
+"r": [
+"La bactérie dormait dans le sol sous forme de spores",
+"Les bombes n’avaient pas encore explosé",
+"Les moutons se transmettaient la maladie"
+],
+"i": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/69/Gruinard_Island.jpg/960px-Gruinard_Island.jpg"
+},
+{
+"id": "fevrier30",
+"t": "Histoire",
+"h": "Le jour où il y a eu un 30 février",
+"d": "Suède, 1712",
+"x": "En Suède, en 1712, on a vraiment vécu un 30 février. Ce n’était pas une blague, mais le rattrapage d’une très mauvaise idée.",
+"l": "Vers 1700, la Suède veut passer du calendrier julien au grégorien, le nôtre. Dix jours d’écart à combler. Au lieu de sauter dix jours d’un coup, elle choisit la douceur : supprimer les années bissextiles pendant 40 ans, un jour à la fois.\nEn 1700, on saute bien le 29 février. Et puis on oublie : 1704 et 1708 sont bissextiles comme si de rien n’était. Le pays se retrouve avec un calendrier à lui tout seul, un jour d’avance sur les uns, dix de retard sur les autres.\nPour sortir de ce bazar, on décide de revenir au calendrier julien. Comme il manque un jour, on ajoute à février 1712 deux jours d’un coup, et voilà le 30. La Suède passera au grégorien en 1753, cette fois en sautant franchement le pas.",
+"w": "30 février",
+"q": "Pourquoi la Suède a-t-elle ajouté un 30 février ?",
+"r": [
+"Pour rattraper un jour supprimé et revenir à l’ancien calendrier",
+"Pour fêter l’anniversaire du roi",
+"Pour prolonger une trêve avec la Russie"
+],
+"i": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fc/Pope_Gregory_XIII.jpg/960px-Pope_Gregory_XIII.jpg"
+},
+{
+"id": "habakkuk",
+"t": "Histoire",
+"h": "Le porte-avions en glace",
+"d": "Royaume-Uni et Canada, 1943",
+"x": "Un navire de 610 mètres, taillé dans la glace, pour accueillir 150 avions au milieu de l’Atlantique. Le projet est arrivé jusqu’au bureau de Churchill.",
+"l": "La glace flotte et ne coûte presque rien, mais elle casse. L’astuce s’appelle le pykrete : de la glace mélangée à de la pâte de bois. Les fibres retiennent les fissures, et le bloc devient étonnamment solide.\nPour convaincre les amiraux, à Québec en août 1943, Lord Mountbatten sort son pistolet en pleine réunion. Il tire sur de la glace : elle éclate. Il tire sur le pykrete : la balle rebondit et frôle la jambe de l’amiral King. Démonstration réussie, ambiance moins.\nUn prototype de 18 mètres est construit sur un lac canadien. Il mettra trois étés à fondre. Mais le vrai navire coûtait trop cher, et les avions volaient désormais assez loin pour s’en passer. Projet abandonné en décembre 1943.",
+"w": "Projet Habakkuk",
+"q": "Pourquoi mélanger de la pâte de bois à la glace ?",
+"r": [
+"Les fibres empêchent les fissures de se propager",
+"Le bois rend la glace invisible au radar",
+"Le bois permet de chauffer les cabines"
+],
+"i": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ea/Habakukk_aircraft_01.jpg/960px-Habakukk_aircraft_01.jpg"
+},
+{
+"id": "barret",
+"t": "Histoire",
+"h": "Le valet du botaniste était une femme",
+"d": "Tour du monde, 1767",
+"x": "Pour embarquer sur un navire du roi, Jeanne se coupe les cheveux, se bande la poitrine et devient Jean. Elle sera la première femme à faire le tour du monde.",
+"l": "Au XVIIIe siècle, un ordre du roi interdit les femmes à bord. Jeanne Barret se fait donc passer pour le valet du botaniste Commerson, dans l’expédition de Bougainville. Coup de chance : le savant a tellement de matériel que le capitaine leur laisse sa propre cabine, avec toilettes privées. Un détail qui sauve une couverture.\nSur le terrain, Commerson souffre de la jambe. C’est souvent elle qui grimpe, porte et récolte les plantes. Bougainville la dira experte en botanique.\nQuand on la soupçonne, elle affirme être un eunuque. Elle finit démasquée, mais les récits ne s’accordent pas sur le lieu. Débarquée avec Commerson en chemin, elle se marie à l’île Maurice et ne boucle son tour que vers 1775. Louis XVI lui accordera une pension.",
+"w": "Jeanne Barret",
+"q": "Qu’est-ce qui l’a aidée à garder son secret à bord ?",
+"r": [
+"Une cabine à part, avec des toilettes privées",
+"Un masque imposé contre le scorbut",
+"Un équipage composé de ses cousins"
+],
+"i": "https://upload.wikimedia.org/wikipedia/commons/7/78/Jeanne_Barret_Madlla_Bare.jpg"
+},
+{
+"id": "mechain",
+"t": "Histoire",
+"h": "Le savant qui a caché son erreur",
+"d": "France et Espagne, 1792-1804",
+"x": "Il devait mesurer la Terre pour créer le mètre. Il a trouvé une petite anomalie dans ses calculs, l’a cachée à tout le monde, et elle l’a rongé jusqu’à la mort.",
+"l": "Le mètre devait venir de la nature, pas du pied d’un roi. Pour le définir, deux astronomes mesurent la ligne qui va de Dunkerque à Barcelone : Delambre au nord, Méchain au sud.\nMéchain trouve un écart de 3 secondes d’arc entre des mesures qui devraient coïncider. C’est minuscule : une seconde d’arc, c’est un degré coupé en 3 600. Mais pour un perfectionniste, c’est une honte. Il n’en dit rien, et ça l’obsède.\nIl finit par repartir en Espagne pour refaire ses mesures, y attrape la fièvre jaune et meurt en 1804. C’est Delambre, en reprenant ses carnets, qui découvre le secret en 1806. L’écart du mètre de l’époque avec le vrai : environ 0,2 millimètre. Pas de quoi en mourir.",
+"w": "Pierre Méchain",
+"q": "Pourquoi Méchain est-il reparti en Espagne ?",
+"r": [
+"Pour corriger une anomalie qu’il avait cachée",
+"Pour vendre le brevet du mètre",
+"Pour fuir la Révolution avec ses carnets"
+],
+"i": "https://upload.wikimedia.org/wikipedia/commons/9/9a/Pierre_mechain.jpg"
+},
+{
+"id": "tambora",
+"t": "Histoire",
+"h": "L’été disparu qui a inspiré le vélo",
+"d": "Europe, 1816",
+"x": "En 1816, il neige à Québec en juin et il gèle en France en plein été. Le coupable est un volcan indonésien, et il a laissé des cadeaux inattendus.",
+"l": "En avril 1815, le Tambora explose. Il envoie très haut des gaz soufrés qui forment des aérosols, de fines gouttelettes qui renvoient une partie de la lumière du Soleil. Le voile fait le tour de la planète et la refroidit.\nL’année suivante, les récoltes pourrissent. En Hongrie et en Italie, il tombe même de la neige rouge, teintée par les cendres. L’avoine manque, et beaucoup de chevaux finissent abattus.\nC’est ce qui aurait poussé l’Allemand Karl von Drais à chercher un moyen de se déplacer sans cheval : sa draisienne, l’ancêtre du vélo. Pendant ce temps, coincée par la pluie dans une villa en Suisse, Mary Shelley commençait Frankenstein. Sacré bilan pour un été pourri.",
+"w": "Année sans été",
+"q": "Comment un volcan a-t-il pu refroidir l’Europe ?",
+"r": [
+"Ses aérosols renvoyaient une partie de la lumière du Soleil",
+"Ses cendres ont recouvert le sol européen",
+"Sa lave a refroidi les courants marins"
+],
+"i": "https://upload.wikimedia.org/wikipedia/commons/b/bd/Caldera_Mt_Tambora_Sumbawa_Indonesia.jpg"
+},
+{
+"id": "tulipes",
+"t": "Histoire",
+"h": "La folie des tulipes, vraiment ?",
+"d": "Pays-Bas, 1637",
+"x": "On raconte que la première bulle de l’histoire a ruiné les Pays-Bas à cause de simples fleurs. Une historienne a cherché les ruinés. Elle en a trouvé une poignée.",
+"l": "Oui, les prix ont déliré : jusqu’à 6 700 florins pour un bulbe. Les plus chères étaient les tulipes flammées, dont les rayures viennent en fait d’un virus. Impossible donc de les reproduire à volonté, d’où leur rareté.\nMais on vendait surtout des promesses, car le bulbe restait en terre jusqu’à l’été. Les Hollandais appelaient ça le « commerce du vent ». Quand les prix chutent, l’argent n’a souvent pas encore changé de main. Les juges refusent de faire appliquer les contrats, et on peut s’en sortir en payant une petite fraction du prix.\nLa légende de la ruine générale vient surtout d’un livre de 1841. En 2007, Anne Goldgar a fouillé les archives : à peine une demi-douzaine de personnes en vraie difficulté.",
+"w": "Tulipomanie",
+"q": "Pourquoi l’éclatement de la bulle a-t-il ruiné si peu de monde ?",
+"r": [
+"On échangeait surtout des promesses, pas encore payées",
+"L’État a racheté tous les bulbes",
+"Les tulipes ont repris leur valeur l’année suivante"
+],
+"i": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0e/Tulip_Tulipa_clusiana_%27Lady_Jane%27_Rock_Ledge_Plant_1730px.jpg/960px-Tulip_Tulipa_clusiana_%27Lady_Jane%27_Rock_Ledge_Plant_1730px.jpg"
+},
+{
+"id": "melasse",
+"t": "Histoire",
+"h": "La vague de sucre qui a tué 21 personnes",
+"d": "Boston, 15 janvier 1919",
+"x": "Une vague de mélasse, haute de plus de deux mètres et lancée à 56 km/h. Ça sonne comme un dessin animé. C’était une vraie catastrophe.",
+"l": "Une cuve de 15 mètres de haut, pleine de ce sirop destiné à faire de l’alcool, cède d’un coup. Les rivets sautent avec un bruit de mitrailleuse. La vague arrache des bâtiments et soulève un train de ses rails. Ensuite, le piège : plus on se débat, plus on s’enfonce.\nLa cuve était mal construite et jamais testée à l’eau. Elle fuyait tellement qu’on l’avait repeinte en brun pour que ça ne se voie pas. Les voisins venaient même y remplir leurs bocaux. Un redoux brutal et la fermentation ont sans doute fait monter la pression.\nL’entreprise accuse des anarchistes, sans succès : elle paiera 600 000 dollars. Il a fallu 87 000 heures de travail pour nettoyer, et l’eau du port est restée brune jusqu’à l’été.",
+"w": "Grande inondation de mélasse de Boston",
+"q": "Quel signe aurait dû alerter avant l’accident ?",
+"r": [
+"La cuve fuyait tellement qu’on l’avait repeinte en brun",
+"Les ouvriers entendaient des explosions chaque nuit",
+"La mélasse avait gelé dans la cuve"
+],
+"i": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/70/BostonMolassesDisaster.jpg/960px-BostonMolassesDisaster.jpg"
+},
+{
+"id": "fugo",
+"t": "Histoire",
+"h": "Les ballons trahis par leur sable",
+"d": "Japon et États-Unis, 1944-1945",
+"x": "Des bombes tombent en Amérique, sans avion ni sous-marin en vue. Pour savoir d’où elles viennent, l’armée va interroger des grains de sable.",
+"l": "Le Japon lâche environ 9 300 ballons en papier de mûrier, collés avec une pâte comestible. Ils montent dans le courant-jet, un vent très rapide à haute altitude, et traversent le Pacifique en trois jours. La nuit, le gaz se refroidit et le ballon descend : un altimètre largue alors un sac de sable pour le faire remonter. Malin.\nLes Américains imaginent des saboteurs débarqués sur les plages. Puis des géologues analysent le sable des sacs. Les minuscules algues qu’il contient ne peuvent venir que de la région de Honshu.\nLa presse accepte de se taire, pour que le Japon croie à un échec. Revers tragique : en mai 1945, une femme et cinq enfants, sans avoir été prévenus, touchent un ballon trouvé en forêt. Ce seront les seules victimes.",
+"w": "Projet Fugo",
+"q": "Comment a-t-on su que les ballons venaient du Japon ?",
+"r": [
+"Grâce aux algues microscopiques du sable servant de lest",
+"Grâce à un message caché dans le papier",
+"En suivant un ballon au radar depuis Tokyo"
+],
+"i": "https://upload.wikimedia.org/wikipedia/commons/3/3f/Japanische_Ballonbombe-reworked.jpg"
+},
+{
+"id": "chauvesouris",
+"t": "Histoire",
+"h": "La bombe à chauves-souris",
+"d": "États-Unis, 1942-1944",
+"x": "Un dentiste propose à la Maison-Blanche d’attaquer le Japon avec des chauves-souris équipées de mini-bombes. On lui répond oui.",
+"l": "L’idée est moins idiote qu’elle en a l’air. Une chauve-souris peut porter plus que son propre poids, elle hiberne, donc se transporte sans la nourrir, et à l’aube elle va se cacher dans les greniers. On lui accroche une charge incendiaire de 17 grammes à retardement, et on largue 1 040 animaux par conteneur.\nLes essais marchent. Un peu trop : en mai 1943, des bestioles équipées s’échappent et mettent le feu à la base d’essai, au Nouveau-Mexique. Certaines s’étaient perchées sous un réservoir d’essence.\nUn rapport juge pourtant l’arme plus efficace, à poids égal, que les bombes incendiaires classiques. Mais le projet traîne, et l’amiral King l’arrête en 1944. Il avait déjà coûté environ 2 millions de dollars.",
+"w": "Bombe à chauves-souris",
+"q": "Pourquoi avoir pensé à des chauves-souris ?",
+"r": [
+"Elles se cachent d’elles-mêmes dans les greniers à l’aube",
+"Elles retrouvent toujours leur grotte d’origine",
+"Leur cri brouillait les radars japonais"
+],
+"i": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a7/Bat_Bomb_Canister.jpg/960px-Bat_Bomb_Canister.jpg"
+},
+{
+"id": "quipu",
+"t": "Histoire",
+"h": "Une comptabilité tout en nœuds",
+"d": "Empire inca",
+"x": "Les Incas géraient un empire sans écriture. Leur tableur, c’était une corde avec des nœuds. Et il savait déjà noter le zéro.",
+"l": "Un quipu, c’est une corde principale d’où pendent des cordelettes de couleur. La position du nœud donne sa valeur : tout en bas les unités, plus haut les dizaines, puis les centaines. Exactement notre système en base 10, mais en ficelle.\nPour lire sans se tromper, les unités ont un nœud à part, plus long, avec un tour par unité. Et pour le zéro ? On laisse un espace vide au bon endroit. Simple et redoutable.\nLe mystère, c’est qu’une partie des quipus ne colle pas avec cette règle. Des chercheurs comme Gary Urton, qui en a étudié plus de 900, pensent qu’ils pourraient porter autre chose que des nombres : des mots, peut-être des récits. Personne n’a encore trouvé la clé.",
+"w": "Quipu",
+"q": "Comment un quipu indique-t-il un zéro ?",
+"r": [
+"Par une absence de nœud à l’endroit prévu",
+"Par un nœud double de couleur noire",
+"Par une cordelette coupée en deux"
+],
+"i": "https://upload.wikimedia.org/wikipedia/commons/f/f0/Quipu_MKL_Bd._13_1890_%28128905524%29.jpg"
+},
+{
+"id": "legentil",
+"t": "Espace",
+"h": "L’astronome le plus malchanceux du monde",
+"d": "Océan Indien, 1760-1771",
+"x": "Il traverse le monde pour voir Vénus passer devant le Soleil. Il la rate. Il attend huit ans la suivante. Et là, un nuage.",
+"l": "Le passage de Vénus devant le Soleil servait à calculer la distance entre la Terre et le Soleil. Il fallait des observateurs aux quatre coins du globe. Ces passages vont par deux, à huit ans d’écart, puis plus rien pendant plus d’un siècle.\nEn 1761, Le Gentil est encore en mer le jour J. Il voit tout, mais sur un bateau qui tangue, impossible de faire une mesure précise. Il décide de rester sur place jusqu’en 1769. À Pondichéry, il prépare son observatoire, et le matin fatidique, le ciel se couvre.\nIl rentre après onze ans et demi. On l’avait déclaré mort : sa femme s’est remariée, ses héritiers se partagent ses biens et son siège à l’Académie est pris. Il faudra l’aide du roi pour le récupérer.",
+"w": "Guillaume Le Gentil",
+"q": "Pourquoi son observation de 1761 était-elle inutilisable ?",
+"r": [
+"Il était sur un bateau, trop instable pour mesurer",
+"Un nuage a caché le Soleil toute la journée",
+"Il s’était trompé de date d’un jour"
+],
+"i": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4d/2012_Transit_of_Venus_from_SF.jpg/960px-2012_Transit_of_Venus_from_SF.jpg"
+},
+{
+"id": "lunokhod",
+"t": "Espace",
+"h": "Le robot lunaire retrouvé après 39 ans",
+"d": "Lune, 1971-2010",
+"x": "Un robot soviétique se tait sur la Lune en 1971, et on ne sait plus exactement où il est. En 2010, on lui envoie un laser. Il répond.",
+"l": "Lunokhod 1, c’est le premier véhicule à rouler sur un autre monde. Prévu pour trois jours lunaires, il en tient onze et parcourt plus de dix kilomètres, piloté depuis la Terre.\nIl porte un réflecteur fabriqué en France : quatorze prismes qui renvoient la lumière exactement d’où elle vient, un peu comme un catadioptre de vélo. On tire un laser, on chronomètre l’aller-retour, et on obtient la distance de la Lune. Encore faut-il savoir où viser.\nEn mars 2010, une sonde américaine repère enfin le robot sur ses photos. En avril, des chercheurs californiens tirent : 2 000 photons, des grains de lumière, reviennent. C’est le meilleur retour jamais obtenu, après presque 40 ans dans la poussière.",
+"w": "Lunokhod 1",
+"q": "Pourquoi le robot peut-il encore servir aujourd’hui ?",
+"r": [
+"Son réflecteur renvoie la lumière sans avoir besoin d’énergie",
+"Ses batteries se rechargent au soleil lunaire",
+"Il émet toujours un faible signal radio"
+],
+"i": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ec/%D0%9B%D1%83%D0%BD%D0%BE%D1%85%D0%BE%D0%B4.JPG/960px-%D0%9B%D1%83%D0%BD%D0%BE%D1%85%D0%BE%D0%B4.JPG"
+},
+{
+"id": "skylab",
+"t": "Espace",
+"h": "Le parasol qui a sauvé une station",
+"d": "Orbite terrestre, 1973",
+"x": "Trente minutes après son lancement, la première station américaine est déjà une étuve. La NASA la sauve avec un parasol.",
+"l": "Au décollage, le bouclier qui protège Skylab est arraché. Il emporte un panneau solaire et en coince un autre. Sans cette protection, le Soleil tape directement sur la coque : il fait 38 °C à l’intérieur, et on craint pire. Tourner la station pour la mettre à l’ombre ? Alors les panneaux restants ne produisent plus assez.\nEn une dizaine de jours, les ingénieurs inventent une solution. Les astronautes glissent un parasol replié dans un petit sas prévu pour les expériences, et l’ouvrent de l’autre côté. La température retombe vers 26 °C.\nRestait le panneau coincé. L’équipage le libère avec un coupe-câble trouvé dans un catalogue pour électriciens, monté sur un manche de trois mètres. La station servira encore des mois.",
+"w": "Skylab",
+"q": "Pourquoi ne pas simplement tourner la station à l’ombre ?",
+"r": [
+"Les panneaux solaires n’auraient plus fourni assez de courant",
+"Elle serait retombée sur Terre",
+"Ses moteurs avaient été arrachés au décollage"
+],
+"i": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/07/Skylab_%28SL-4%29.jpg/960px-Skylab_%28SL-4%29.jpg"
+},
+{
+"id": "soyouz13",
+"t": "Espace",
+"h": "Ils ont ranimé une station morte",
+"d": "Orbite terrestre, juin 1985",
+"x": "Saliout 7 ne répond plus. Plus de courant, plus de chauffage, plus de guidage. Deux hommes partent l’aborder à la main.",
+"l": "D’habitude, la station aide le vaisseau à s’approcher. Là, c’est un bloc de métal muet. Djanibekov et Savinykh s’entraînent donc à l’aborder à l’œil, avec un télémètre laser, un appareil qui mesure les distances, et des jumelles de vision nocturne. On enlève même un siège pour emporter plus de réserves.\nLe 8 juin 1985, ils s’amarrent. À l’intérieur : du givre partout, l’eau gelée, à peine quelques degrés. Ils travaillent emmitouflés, avec des réserves d’eau comptées en jours.\nL’idée qui sauve tout : relier les batteries aux panneaux solaires, puis orienter la station vers le Soleil grâce au vaisseau. Six batteries sur huit repartent. En une douzaine de jours, la station revit. À l’origine de la panne : un émetteur en défaut, qu’on avait réenclenché depuis le sol.",
+"w": "Soyouz T-13",
+"q": "Pourquoi l’amarrage était-il si difficile ?",
+"r": [
+"La station, sans courant, ne pouvait pas aider au guidage",
+"La station avait changé d’orbite et fuyait",
+"Le vaisseau n’avait plus de carburant"
+],
+"i": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f2/USSR_stamp_Soyuz-27_1978_4k.jpg/960px-USSR_stamp_Soyuz-27_1978_4k.jpg"
+},
+{
+"id": "huygens",
+"t": "Espace",
+"h": "L’ingénieur têtu qui a sauvé Titan",
+"d": "Vers Saturne, 2000",
+"x": "La sonde Huygens file vers Saturne depuis plus de deux ans quand un ingénieur insiste pour un dernier test radio. Résultat : elle allait parler dans le vide.",
+"l": "Huygens doit se poser sur Titan et envoyer ses données à Cassini, qui les relaie vers la Terre. Boris Smeds trouve qu’on n’a pas assez testé cette liaison. Il finit par convaincre ses chefs, et envoie de faux signaux depuis la Terre. Cassini n’y comprend rien.\nLa cause : l’effet Doppler, celui qui change le son d’une ambulance qui passe. Le récepteur corrigeait bien la fréquence du signal, mais pas le rythme des bits, qui changeait aussi. Et ce programme ne pouvait pas être modifié à distance.\nAlors on a changé la trajectoire, pour que Huygens émette de côté et non dans l’axe : vu comme ça, l’effet Doppler devient tout petit. En janvier 2005, Huygens se pose et ses données arrivent. Merci au monsieur pénible de la réunion.",
+"w": "Huygens (sonde spatiale)",
+"q": "Pourquoi a-t-on modifié la trajectoire de la mission ?",
+"r": [
+"Pour réduire l’effet Doppler que le récepteur gérait mal",
+"Pour éviter une tempête sur Titan",
+"Pour économiser du carburant avant Saturne"
+],
+"i": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0f/Titansurface-2-hi-1-.jpg/960px-Titansurface-2-hi-1-.jpg"
+},
+{
+"id": "perytons",
+"t": "Espace",
+"h": "Le signal cosmique venait du micro-ondes",
+"d": "Parkes, Australie",
+"x": "Un grand radiotélescope australien capte des éclairs radio inexpliqués. Après enquête, le coupable était dans la cuisine.",
+"l": "En 2007, l’équipe de Duncan Lorimer publie un signal étrange : moins de 5 millièmes de seconde, très puissant, venu de très loin. On appelle ça un sursaut radio rapide. Mais dans les données de Parkes, on trouve aussi des signaux qui lui ressemblent et qui viennent de la Terre. Du coup, tout le monde doute.\nL’enquête finit par remonter jusqu’à un four à micro-ondes de l’observatoire. Pas très glorieux.\nLa bonne nouvelle : le signal de 2007, lui, n’avait rien à voir avec les plats réchauffés. En 2012, le télescope d’Arecibo en capte un à son tour, à l’autre bout du monde. Le phénomène est bien réel, et on soupçonne aujourd’hui les magnétars, des étoiles mortes au champ magnétique monstrueux.",
+"w": "Sursaut radio rapide",
+"q": "Qu’est-ce qui a levé le doute sur ces signaux ?",
+"r": [
+"Un autre télescope, très loin de là, en a capté un",
+"Le micro-ondes a été débranché pendant dix ans",
+"Une fusée est allée vérifier sur place"
+],
+"i": "https://upload.wikimedia.org/wikipedia/commons/4/4b/Parkes.arp.750pix.jpg"
+},
+{
+"id": "kepler",
+"t": "Espace",
+"h": "Le télescope qui s’appuie sur la lumière",
+"d": "En orbite autour du Soleil, 2013",
+"x": "Pour viser juste, Kepler avait quatre roues. Deux tombent en panne. Les ingénieurs lui trouvent une béquille : la lumière du Soleil.",
+"l": "Un télescope spatial s’oriente avec des roues qu’il fait tourner : quand la roue part dans un sens, l’engin part dans l’autre. Il en faut trois pour tenir la visée. En mai 2013, il n’en reste que deux, et Kepler ne peut plus chercher de planètes comme avant.\nOr la lumière pousse. Très peu, mais elle pousse. Les ingénieurs placent le télescope pile dans la bonne position pour que cette pression s’équilibre de chaque côté, comme un crayon qu’on fait tenir debout. Les deux roues restantes font le reste.\nSeul défaut : la Terre et Kepler tournent autour du Soleil, donc il faut changer de cible tous les 83 jours environ. La mission rafistolée a duré jusqu’en 2018, quand le carburant s’est épuisé.",
+"w": "Kepler (télescope spatial)",
+"q": "Qu’est-ce qui a remplacé la roue manquante ?",
+"r": [
+"La légère poussée de la lumière du Soleil",
+"L’attraction de la Lune",
+"Un moteur envoyé depuis la Terre"
+],
+"i": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4b/Kepler_Space_Telescope_spacecraft_model_1.png/500px-Kepler_Space_Telescope_spacecraft_model_1.png"
+},
+{
+"id": "galileo",
+"t": "Espace",
+"h": "Le parapluie coincé à des millions de km",
+"d": "Vers Jupiter, 1991",
+"x": "La grande antenne de la sonde Galileo s’ouvre comme un parapluie. Le jour venu, trois baleines restent collées. Et Jupiter attend.",
+"l": "En avril 1991, la commande part, l’antenne de 4,8 mètres reste bloquée. L’explication probable : la soudure à froid. Dans le vide, deux métaux à nu qui se touchent peuvent se souder tout seuls. Le lubrifiant qui les séparait s’était usé, en partie pendant les trajets en camion de la sonde.\nIl ne reste que la petite antenne, prévue pour bavarder à 10 ou 40 bits par seconde. La grande en promettait 134 000. C’est comme vider une piscine à la paille.\nAlors on ruse : nouveau logiciel de compression, jusqu’à 80 fois, tri des images, et antennes terrestres reliées entre elles pour mieux entendre. Au bout du compte, environ 70 % des objectifs sont remplis. Pas mal, pour un parapluie cassé.",
+"w": "Galileo (sonde spatiale)",
+"q": "Comment l’équipe a-t-elle compensé l’antenne bloquée ?",
+"r": [
+"En compressant les données et en reliant des antennes au sol",
+"En envoyant une seconde sonde la réparer",
+"En rapprochant la sonde de la Terre"
+],
+"i": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1d/Galileo_Preparations_-_GPN-2000-000672.jpg/960px-Galileo_Preparations_-_GPN-2000-000672.jpg"
+},
+{
+"id": "olbers",
+"t": "Espace",
+"h": "Au fait, pourquoi la nuit est noire ?",
+"d": "Une énigme de plusieurs siècles",
+"x": "Tu réponds « parce que le Soleil est couché » ? Perdu. Dans un univers infini et éternel, la nuit devrait être aveuglante.",
+"l": "Imagine une forêt sans fin : où que tu regardes, ton regard tombe sur un tronc. Pareil avec un ciel infini rempli d’étoiles : chaque direction devrait finir sur l’une d’elles. Les étoiles lointaines brillent moins, mais elles sont plus nombreuses, et ça compense. Le ciel entier devrait briller comme la surface du Soleil.\nSi la nuit est noire, c’est donc qu’une hypothèse est fausse. La principale : l’univers n’est pas éternel, il a un âge. La lumière voyage vite, mais pas instantanément. Celle des coins les plus lointains n’a tout simplement pas eu le temps d’arriver.\nLe plus beau, c’est que l’un des premiers à le suggérer n’était pas astronome. C’était Edgar Allan Poe, l’écrivain des histoires qui font peur la nuit.",
+"w": "Paradoxe d'Olbers",
+"q": "Quelle est la raison principale du noir de la nuit ?",
+"r": [
+"L’univers a un âge, une partie de la lumière n’est pas arrivée",
+"Les étoiles lointaines sont toutes éteintes",
+"L’atmosphère absorbe la lumière des étoiles"
+],
+"i": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/43/ESO-VLT-Laser-phot-33a-07.jpg/960px-ESO-VLT-Laser-phot-33a-07.jpg"
+},
+{
+"id": "mascons",
+"t": "Espace",
+"h": "La Lune fait tomber ses satellites",
+"d": "Lune, 1968",
+"x": "Mets un satellite en orbite basse autour de la Lune, et laisse-le tranquille. En quelques mois, il risque de s’écraser. Sans aucun air pour le freiner.",
+"l": "Autour de la Terre, c’est l’atmosphère qui freine les satellites trop bas. La Lune n’en a pas, donc on pourrait croire qu’une orbite y dure toujours. Sauf que la Lune est mal répartie : sous ses grands bassins ronds se cachent des zones plus denses, les réplétions, « mascons » en anglais.\nChaque fois qu’un satellite passe au-dessus, il est tiré un peu plus fort. À force, son orbite se déforme, et il finit par toucher le sol. Entre un mois et un an, selon les cas.\nOn l’a compris en 1968, en épluchant la navigation des sondes qui préparaient Apollo. Depuis, les sondes GRAIL ont cartographié ces bosses invisibles, et en orbite basse, on corrige régulièrement la trajectoire.",
+"w": "Réplétion (astronomie)",
+"q": "Pourquoi les orbites basses sont-elles instables là-haut ?",
+"r": [
+"Des zones plus denses tirent le satellite de façon inégale",
+"La fine atmosphère lunaire le freine",
+"La Terre l’attire à chaque passage"
+],
+"i": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e1/FullMoon2010.jpg/960px-FullMoon2010.jpg"
+},
+{
+"id": "mercure",
+"t": "Espace",
+"h": "Là où le Soleil se lève deux fois",
+"d": "Mercure",
+"x": "Sur Mercure, à certains endroits, le Soleil se lève, hésite, se recouche, puis se lève pour de bon. Et ce n’est pas un mirage.",
+"l": "Mercure tourne très lentement sur elle-même : 59 jours terrestres environ, alors que son année en fait 88. Exactement trois tours pour deux années. Longtemps, on a cru qu’elle montrait toujours la même face au Soleil. Le radar a prouvé le contraire dans les années 1960.\nAjoute une orbite très ovale. Plus Mercure s’approche du Soleil, plus elle file. Pendant quelques jours, elle avance si vite sur son orbite que ce mouvement dépasse sa rotation. Vu du sol, le Soleil s’arrête alors, puis recule.\nQuatre jours environ après le point le plus proche, il repart dans le bon sens. Si tu es au bon endroit à ce moment-là, tu as droit à deux levers de Soleil le même jour. Prévois de la crème : il peut faire 427 °C.",
+"w": "Mercure (planète)",
+"q": "Pourquoi le Soleil semble-t-il reculer vu de Mercure ?",
+"r": [
+"Mercure file si vite sur son orbite que ça dépasse sa rotation",
+"Mercure change de sens de rotation chaque année",
+"L’atmosphère de Mercure dévie la lumière"
+],
+"i": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/30/Mercury_in_color_-_Prockter07_centered.jpg/960px-Mercury_in_color_-_Prockter07_centered.jpg"
+},
+{
+"id": "fallen",
+"t": "Espace",
+"h": "La statuette clandestine de la Lune",
+"d": "Apollo 15, 2 août 1971",
+"x": "Il y a une œuvre d’art sur la Lune : un petit bonhomme en aluminium de 8,5 cm. L’équipage l’a posé là, et en a parlé seulement au retour.",
+"l": "David Scott, d’Apollo 15, la commande à l’artiste belge Paul Van Hoeydonck. Consignes : solide, légère, capable d’encaisser les températures lunaires, et impossible de dire si c’est un homme ou une femme. L’équipage la couche près du rover, à côté d’une plaque avec 14 noms d’astronautes et de cosmonautes disparus.\nIl en manque, et ce n’est pas un oubli. Les Soviétiques gardaient leurs accidents secrets. Valentin Bondarenko, mort dans un incendie à l’entraînement en 1961, n’est donc pas sur la liste : l’équipage ne savait même pas qu’il était mort.\nL’artiste, lui, l’a mal pris. Il voulait une figure debout, pas un mort allongé, et n’aimait pas le nom « astronaute tombé ». Difficile d’aller la redresser.",
+"w": "Fallen Astronaut",
+"q": "Pourquoi manque-t-il des noms sur la plaque ?",
+"r": [
+"L’URSS avait caché la mort de certains cosmonautes",
+"La plaque était trop petite pour tous",
+"Les familles avaient refusé"
+],
+"i": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/84/Fallen_Astronaut.jpg/960px-Fallen_Astronaut.jpg"
+},
+{
+"id": "eupalinos",
+"t": "Innovation",
+"h": "Creuser des deux côtés et se rejoindre",
+"d": "Samos, VIe siècle av. J.-C.",
+"x": "Deux équipes creusent une montagne, chacune d’un côté, à la main et sans boussole. Elles se rejoignent au milieu, à moins d’un mètre près.",
+"l": "L’île de Samos veut un aqueduc caché, qu’un ennemi ne puisse pas couper. Il faut percer 1 036 mètres de calcaire. En partant des deux bouts, on va deux fois plus vite, mais si les galeries sont décalées et parallèles, elles ne se croiseront jamais.\nL’ingénieur Eupalinos le sait. Alors, à l’approche du point de rencontre, il fait volontairement dévier les deux tunnels l’un vers l’autre, et augmente leur hauteur pour ne pas se rater non plus en vertical. Deux droites qui se tournent l’une vers l’autre, ça finit forcément par se couper.\nAu final, la précaution était presque inutile, tant ses mesures étaient bonnes : 4 centimètres d’écart en hauteur. L’aqueduc a servi environ mille ans.",
+"w": "Tunnel d'Eupalinos",
+"q": "Pourquoi a-t-il fait dévier les galeries près du milieu ?",
+"r": [
+"Deux galeries parallèles auraient pu ne jamais se croiser",
+"Il voulait contourner une roche trop dure",
+"Il fallait ralentir l’eau dans un virage"
+],
+"i": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fc/%CE%95%CF%85%CF%80%CE%B1%CE%BB%CE%AF%CE%BD%CE%B5%CE%B9%CE%BF_%CF%8C%CF%81%CF%85%CE%B3%CE%BC%CE%B1_10.jpg/960px-%CE%95%CF%85%CF%80%CE%B1%CE%BB%CE%AF%CE%BD%CE%B5%CE%B9%CE%BF_%CF%8C%CF%81%CF%85%CE%B3%CE%BC%CE%B1_10.jpg"
+},
+{
+"id": "therac",
+"t": "Innovation",
+"h": "Le bug qui attendait un clavier rapide",
+"d": "Amérique du Nord, 1985-1987",
+"x": "Un appareil de radiothérapie blesse gravement des patients. Le bug n’apparaît que si l’opérateur tape trop vite au clavier.",
+"l": "Sur les anciens modèles, un verrou physique empêchait d’envoyer un faisceau trop puissant. Sur le Therac-25, on l’a supprimé : le logiciel s’en charge. On a aussi repris du vieux code, sans voir que les verrous d’avant masquaient ses défauts.\nOr deux tâches du programme travaillaient en même temps, l’une pour l’écran, l’autre pour la machine. Si l’opérateur corrigeait un réglage trop vite, elles se désynchronisaient. Les informaticiens appellent ça une situation de compétition. Aux tests, rien : les testeurs n’étaient pas encore assez rapides au clavier.\nBilan : au moins six accidents et cinq morts. Le cas est devenu une leçon classique pour les ingénieurs : une sécurité vitale ne doit jamais reposer sur le seul logiciel.",
+"w": "Therac-25",
+"q": "Pourquoi les tests n’ont-ils rien vu ?",
+"r": [
+"Les testeurs tapaient trop lentement pour déclencher le bug",
+"La machine n’a jamais été testée",
+"Le bug n’apparaissait que la nuit"
+],
+"i": "https://upload.wikimedia.org/wikipedia/commons/9/90/Therac25_Interface.png"
+},
+{
+"id": "larme",
+"t": "Innovation",
+"h": "La goutte de verre qui défie le marteau",
+"d": "Larme du prince Rupert",
+"x": "Tu peux taper dessus au marteau, elle tient. Pince le bout de sa queue, et elle explose en poussière.",
+"l": "Recette : une goutte de verre fondu qui tombe dans l’eau froide. L’extérieur durcit d’un coup. Le cœur, encore chaud, refroidit après et voudrait rétrécir, mais la coque est déjà figée. Il tire donc dessus de l’intérieur, et la surface se retrouve comprimée en permanence.\nPour casser du verre, il faut écarter une fissure. Dans une surface comprimée, les fissures sont tenues fermées : d’où cette tête incroyablement solide. Mais si tu casses la queue, trop fine, la fissure atteint le cœur sous tension et tout se libère. Elle file à des milliers de mètres par seconde.\nLe verre trempé marche pareil, en plus doux. C’est pour ça qu’une vitre latérale de voiture part en petits morceaux au lieu de longs éclats.",
+"w": "Larme de verre",
+"q": "D’où vient la solidité de la tête de la goutte ?",
+"r": [
+"Sa surface comprimée garde les fissures fermées",
+"Elle contient des bulles d’air qui amortissent",
+"Son verre est mélangé à du plomb"
+],
+"i": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/76/Prince_Ruperts_drops.jpg/960px-Prince_Ruperts_drops.jpg"
+},
+{
+"id": "taipei",
+"t": "Innovation",
+"h": "Une boule de 660 tonnes dans une tour",
+"d": "Taipei 101, Taïwan",
+"x": "Au sommet d’une tour de 500 mètres, on a suspendu une boule d’acier de 660 tonnes. Pas pour décorer : pour que les gens n’aient pas le mal de mer.",
+"l": "Une tour, ça plie dans le vent, et c’est voulu. Mais elle a son rythme à elle, comme une balançoire. Si les rafales tombent sur ce rythme, l’oscillation grossit, et les bureaux du haut deviennent très désagréables.\nLa boule pend à des câbles entre les 92e et 87e étages, réglée sur ce même rythme. Quand la tour part à droite, la boule, lourde et paresseuse, prend du retard et tire à gauche. Huit vérins, de gros amortisseurs, transforment ce mouvement en chaleur. L’oscillation baisse de 30 à 40 %.\nEn 2015, pendant le typhon Soudelor, elle s’est balancée d’un mètre. Le tout pour environ 0,2 % du prix de la tour.",
+"w": "Amortisseur harmonique",
+"q": "Comment la boule calme-t-elle la tour ?",
+"r": [
+"Elle bouge à contretemps et freine l’oscillation",
+"Elle alourdit le sommet pour l’empêcher de plier",
+"Elle tourne sur elle-même comme une toupie"
+],
+"i": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/02/Taipei_101_in_2019.jpg/960px-Taipei_101_in_2019.jpg"
+},
+{
+"id": "millennium",
+"t": "Innovation",
+"h": "Le pont qui faisait marcher au pas",
+"d": "Londres, juin 2000",
+"x": "Londres inaugure un superbe pont piéton. Il ferme trois jours plus tard : les passants le faisaient tanguer sans le vouloir.",
+"l": "Tout le monde sait que des soldats au pas peuvent secouer un pont de haut en bas. Là, personne ne marchait au pas. Mais en marchant, tu pousses aussi un tout petit peu sur les côtés, à gauche puis à droite.\nLe pont bouge à peine, au début. Seulement, sur un sol qui tangue, tu écartes les pieds et tu cales tes pas sur le balancement pour garder l’équilibre. Tout le monde fait pareil, donc tout le monde pousse en même temps, et le pont bouge encore plus. Avec 90 000 visiteurs le premier jour, c’était réglé.\nLes calculs n’avaient pas prévu ce réflexe humain. On a ajouté des amortisseurs, et le pont a rouvert en 2002. Il a gardé un surnom : Wobbly Bridge, le pont bancal.",
+"w": "Millennium Bridge (Londres)",
+"q": "Pourquoi le balancement s’amplifiait-il ?",
+"r": [
+"Les passants calaient leurs pas sur le mouvement du pont",
+"Le vent de la Tamise soufflait en rafales",
+"Des soldats défilaient au pas cadencé"
+],
+"i": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/57/Mill.bridge.from.tate.modern.arp.jpg/960px-Mill.bridge.from.tate.modern.arp.jpg"
+},
+{
+"id": "falkirk",
+"t": "Innovation",
+"h": "L’ascenseur à bateaux qui boit du thé",
+"d": "Falkirk, Écosse, 2002",
+"x": "Cette roue géante soulève des bateaux à la hauteur d’un immeuble. À chaque tour, elle consomme à peu près de quoi faire bouillir huit bouilloires.",
+"l": "Deux canaux écossais sont séparés par un dénivelé qu’il fallait franchir autrefois par 11 écluses. À la place, une roue de 35 mètres porte deux bassins pleins d’eau, un de chaque côté. L’un monte pendant que l’autre descend.\nEt si un seul bassin contient un bateau, ça penche ? Non. Un bateau qui flotte chasse exactement son propre poids en eau : c’est Archimède. Le bassin pèse donc pareil avec ou sans péniche. Les 600 tonnes restent équilibrées, et les moteurs n’ont plus qu’à vaincre les frottements : 1,5 kWh par bascule.\nPour mettre au point certaines pièces, l’architecte a emprunté les Lego de sa fille de huit ans. Il s’appelle Kettle. En anglais, ça veut dire bouilloire.",
+"w": "Roue de Falkirk",
+"q": "Pourquoi la roue reste-t-elle équilibrée avec un seul bateau ?",
+"r": [
+"Le bateau chasse autant d’eau que son propre poids",
+"Un contrepoids glisse sous le bassin vide",
+"Les bateaux passent toujours par deux"
+],
+"i": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cd/FalkirkWheelSide_2004_SeanMcClean.jpg/960px-FalkirkWheelSide_2004_SeanMcClean.jpg"
+},
+{
+"id": "emily",
+"t": "Innovation",
+"h": "L’ingénieure de l’ombre de Brooklyn",
+"d": "New York, 1869-1883",
+"x": "Le concepteur du pont de Brooklyn meurt au début du chantier. Son fils tombe malade à son tour. C’est sa belle-fille qui va faire le lien pendant des années.",
+"l": "Pour bâtir les piles sous l’eau, on descend un caisson, une énorme boîte sans fond, et on y souffle de l’air comprimé pour chasser l’eau. Mais en remontant trop vite, l’azote dissous dans le sang fait des bulles, comme un soda qu’on ouvre. C’est l’accident de décompression, encore mal compris à l’époque.\nWashington Roebling en reste handicapé. Il suit le chantier à la jumelle depuis sa chambre, et sa femme Emily transmet ses consignes aux équipes. Elle sera la première à traverser le pont, en 1883.\nAutre sauvetage : un fournisseur livre des câbles moins solides que prévu. Heureusement, la structure avait été calculée six fois plus résistante que nécessaire. Elle tient toujours.",
+"w": "Pont de Brooklyn",
+"q": "Pourquoi les ouvriers des caissons tombaient-ils malades ?",
+"r": [
+"Des bulles se formaient dans leur sang à la remontée",
+"L’eau du fleuve était empoisonnée",
+"Ils manquaient d’air dans le caisson"
+],
+"i": "https://upload.wikimedia.org/wikipedia/commons/8/80/Brooklyn_Museum_-_Portrait_of_Emily_Warren_Roebling_-_Charles-%C3%89mile-Auguste_Carolus-Duran.jpg"
+},
+{
+"id": "boitenoire",
+"t": "Innovation",
+"h": "Pourquoi la boîte noire est orange",
+"d": "France, années 1930",
+"x": "La boîte noire des avions est orange vif, pour qu’on la retrouve. Alors pourquoi « noire » ? À cause d’un Français et de ses photos.",
+"l": "Dans les années 1930, l’ingénieur François Hussenot veut enregistrer ce que fait un avion en vol. Pas d’électronique : il utilise de petits miroirs, qui bougent avec les instruments et projettent un point lumineux sur une pellicule photo qui se déroule. À l’arrivée, on lit la courbe.\nUne pellicule, ça déteste la lumière. On l’enferme donc dans une chambre noire, une boîte bien étanche. Le nom est resté, même quand la pellicule a disparu.\nAujourd’hui, la mémoire est rangée comme une poupée russe, sous trois couches de protection. Elle doit survivre à une heure de feu à 1 100 °C et à une immersion profonde. Et on la place à l’arrière, la partie de l’avion qui s’en sort le mieux.",
+"w": "Enregistreur de vol",
+"q": "D’où vient le mot « noire » ?",
+"r": [
+"De la chambre étanche à la lumière qui protégeait la pellicule",
+"De la couleur des premiers modèles brûlés",
+"Du deuil des familles après un accident"
+],
+"i": "https://upload.wikimedia.org/wikipedia/commons/6/6a/Fdr_sidefront.jpg"
+},
+{
+"id": "codebarres",
+"t": "Innovation",
+"h": "Du morse étiré sur un paquet de gomme",
+"d": "États-Unis, 1949-1974",
+"x": "Le code-barres que tu passes à la caisse, c’est l’enfant du morse et du cinéma parlant. Et il a attendu 25 ans avant de servir.",
+"l": "En 1949, deux étudiants, Woodland et Silver, cherchent à identifier un produit automatiquement. L’idée : prendre les points et les traits du morse et les étirer vers le bas. Ça donne des barres fines et des barres épaisses. Pour les lire, ils empruntent la technique du son au cinéma, où une lumière traverse la pellicule et un capteur traduit les variations.\nIls imaginent aussi une version ronde, en forme de cible, lisible dans tous les sens. Mais à l’impression, l’encre bave et la rend illisible. Avec des barres verticales, si ça bave, le trait est juste un peu plus haut.\nLe premier article scanné en caisse sera un paquet de chewing-gums, dans l’Ohio, le 26 juin 1974.",
+"w": "Code-barres",
+"q": "Pourquoi les barres ont-elles gagné contre les cercles ?",
+"r": [
+"Elles restent lisibles même si l’encre bave un peu",
+"Les cercles étaient déjà brevetés par une marque",
+"Elles coûtaient moins cher à lire au laser"
+],
+"i": "https://upload.wikimedia.org/wikipedia/commons/b/ba/Code_barres.png"
+},
+{
+"id": "sr71",
+"t": "Innovation",
+"h": "L’avion qui fuyait exprès",
+"d": "États-Unis, années 1960",
+"x": "Au sol, l’avion espion le plus rapide du monde perdait son carburant sur le tarmac. Et c’était normal.",
+"l": "À plus de trois fois la vitesse du son, l’air frotte tellement que le fuselage dépasse 220 °C. Le métal gonfle. Les moteurs, eux, s’allongent de 15 centimètres. Si tout était bien serré à froid, l’avion se déchirerait en chauffant.\nOn a donc laissé du jeu entre les panneaux. Au sol, les réservoirs fuient. En vol, la peau se dilate, les panneaux se plaquent les uns contre les autres, et tout devient étanche. Souvent, l’avion faisait une pointe de vitesse pour se réchauffer, puis le plein en l’air.\nIl fallait aussi du titane, qui résiste à la chaleur. Le meilleur fournisseur ? L’URSS. La CIA a monté une société-écran pour l’acheter. Les Soviétiques ont donc aidé à construire l’avion qui devait les espionner.",
+"w": "Lockheed SR-71 Blackbird",
+"q": "Pourquoi les réservoirs fuyaient-ils au sol ?",
+"r": [
+"Les panneaux ne devenaient étanches qu’une fois chauds",
+"Le carburant rongeait les joints à froid",
+"Les pilotes vidaient l’avion pour l’alléger"
+],
+"i": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/97/Lockheed_SR-71_Blackbird.jpg/960px-Lockheed_SR-71_Blackbird.jpg"
+},
+{
+"id": "bulbe",
+"t": "Innovation",
+"h": "Le gros nez qui efface les vagues",
+"d": "Paquebot Normandie, 1935",
+"x": "Les gros navires ont souvent un nez bombé sous l’eau. Ça a l’air pataud, mais il fait disparaître des vagues.",
+"l": "Quand un bateau avance, son avant pousse l’eau et fabrique une vague. La fabriquer coûte de l’énergie, donc du carburant. Le bulbe, placé devant, crée sa propre vague, un peu décalée. À la bonne vitesse, le creux de l’une tombe sur la bosse de l’autre, et les deux s’annulent. Un casque antibruit fait la même chose avec le son.\nEn 1935, le paquebot français Normandie en profite. Son rival, le Queen Mary, va aussi vite avec 212 000 chevaux. Le Normandie se contente de 160 000, pour une taille comparable.\nLe défaut : ça ne marche que pour une vitesse et un chargement donnés. Voilà pourquoi certains porte-conteneurs récents s’en passent, et pourquoi ton pédalo n’en a pas.",
+"w": "Bulbe d'étrave",
+"q": "Comment le bulbe fait-il économiser du carburant ?",
+"r": [
+"Il crée une vague qui annule celle de l’avant",
+"Il fend l’eau comme une lame très fine",
+"Il remplit d’air le dessous de la coque"
+],
+"i": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/85/Brosen_bow_ship.jpg/960px-Brosen_bow_ship.jpg"
+},
+{
+"id": "ariane501",
+"t": "Innovation",
+"h": "37 secondes et une ligne de trop",
+"d": "Kourou, 4 juin 1996",
+"x": "Le premier vol d’Ariane 5 dure 37 secondes. Le coupable : un petit bout de programme qui ne servait à rien.",
+"l": "Le système qui sait où va la fusée vient d’Ariane 4, où il marchait très bien. Mais Ariane 5 accélère plus fort sur le côté. Une valeur devient trop grande pour la case mémoire prévue, comme un compteur à cinq chiffres à qui on demande un million. Le calculateur plante.\nIl y en a un deuxième en secours. Même logiciel, même erreur, même plantage. Le pilote automatique reçoit alors un message d’erreur, le prend pour de vraies données de vol, et braque à fond. La fusée se déchire.\nLe pire ? Ce calcul servait à un réglage au sol, inutile une fois parti. Et un test au sol avec les données d’Ariane 5 aurait tout montré, mais il avait été écarté pour faire des économies.",
+"w": "Vol 501 d'Ariane 5",
+"q": "Pourquoi le calculateur de secours n’a-t-il rien sauvé ?",
+"r": [
+"Il avait le même logiciel, donc la même panne",
+"Il n’avait pas été allumé avant le départ",
+"Il avait été retiré pour gagner du poids"
+],
+"i": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b1/Webb_Liftoff_on_Ariane_5_%28potm2201a%29_%28cropped%29.png/500px-Webb_Liftoff_on_Ariane_5_%28potm2201a%29_%28cropped%29.png"
+},
+{
+"id": "bombardier",
+"t": "Nature",
+"h": "L’insecte qui tire de l’eau bouillante",
+"d": "Coléoptère bombardier",
+"x": "Quand on l’embête, ce scarabée tire un jet bouillant et corrosif, avec le bruit qui va avec. Même avalé par un crapaud, il a ses chances.",
+"l": "Comment ne pas exploser soi-même ? En gardant les ingrédients séparés. Dans son abdomen, des réservoirs gardent au calme deux produits, dont du peroxyde d’hydrogène, le nom savant de l’eau oxygénée. En cas d’attaque, il envoie le tout dans une chambre spéciale où l’attend une enzyme, une protéine qui accélère la réaction.\nLà, tout s’emballe : le liquide se met à bouillir et jaillit. Le bout de l’abdomen pivote, un peu comme une tourelle, pour viser l’agresseur.\nEt le crapaud trop gourmand ? Plusieurs minutes après l’avoir gobé, il peut finir par le recracher, l’estomac en feu. Le scarabée repart alors, un peu gluant, mais vivant.",
+"w": "Coléoptère bombardier",
+"q": "Comment l’insecte évite-t-il de se brûler avant le tir ?",
+"r": [
+"Il ne mélange ses produits à l’enzyme qu’au dernier moment",
+"Son sang est refroidi par ses ailes",
+"Il avale de l’eau froide avant de tirer"
+],
+"i": "https://upload.wikimedia.org/wikipedia/commons/a/ab/Brachinus_crepitans_Bobmbardierkaefer_Brehms.png"
+},
+{
+"id": "grenouille",
+"t": "Nature",
+"h": "La grenouille qui gèle et repart",
+"d": "Amérique du Nord",
+"x": "L’hiver, cette grenouille devient un glaçon : plus de battements de cœur, plus rien. Au printemps, elle dégèle et s’en va.",
+"l": "Le danger du gel, ce ne sont pas les basses températures, ce sont les cristaux de glace. Ils aspirent l’eau des cellules et les abîment. C’est pour ça qu’une fraise décongelée finit en bouillie.\nLa grenouille des bois, elle, prépare le terrain. Quand le gel arrive, son sang se charge d’urée et de glucose, autrement dit de sucre. Ce mélange fait baisser la température à laquelle ses cellules gèlent, un peu comme le sel sur les routes. Le reste peut se changer en glace, les cellules sont protégées.\nElle peut tenir ainsi jusqu’à sept mois, cœur arrêté. Les chercheurs la regardent de très près : si on savait faire pareil avec un rein ou un foie, on pourrait garder bien plus longtemps les organes à greffer.",
+"w": "Grenouille des bois",
+"q": "À quoi sert le sucre dans le sang de la grenouille ?",
+"r": [
+"Il protège ses cellules en abaissant leur point de gel",
+"Il nourrit son cœur qui bat au ralenti",
+"Il réchauffe son corps en fermentant"
+],
+"i": "https://upload.wikimedia.org/wikipedia/commons/b/bc/Rana_sylvatica.jpg"
+},
+{
+"id": "pando",
+"t": "Nature",
+"h": "Cette forêt est un seul arbre",
+"d": "Utah, États-Unis",
+"x": "47 000 troncs sur 43 hectares. Tu crois te promener dans une forêt. En fait, tu marches sur un seul individu de 6 000 tonnes.",
+"l": "Pando est un peuplier faux-tremble. Au lieu de tout miser sur ses graines, il lance des racines à l’horizontale, d’où sortent de nouveaux troncs. Tous sont donc des copies du même arbre, issu d’une seule graine. Un tronc meurt, un autre pousse : l’ensemble continue.\nSon âge ? On a longtemps parlé de 80 000 ans. Problème, la région était sans doute sous la glace il y a 21 000 ans. Les estimations récentes disent plutôt 14 000 à 16 000 ans. Quand même.\nSa vraie faiblesse, ce sont les cerfs. Sans assez de prédateurs pour les limiter, ils broutent les jeunes pousses, et les vieux troncs ne sont plus remplacés. On a donc grillagé une partie du géant pour le laisser rajeunir.",
+"w": "Pando (arbre)",
+"q": "Pourquoi les cerfs menacent-ils Pando ?",
+"r": [
+"Ils mangent les jeunes pousses qui remplacent les vieux troncs",
+"Ils creusent le sol et coupent les racines",
+"Ils transmettent un champignon aux feuilles"
+],
+"i": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/71/Pando_Land_Mass_Outline.jpg/960px-Pando_Land_Mass_Outline.jpg"
+},
+{
+"id": "nyos",
+"t": "Nature",
+"h": "Le lac qui a soufflé sa bouteille de soda",
+"d": "Cameroun, 21 août 1986",
+"x": "Une nuit d’août 1986, un lac paisible relâche un nuage invisible. 1 746 personnes meurent dans les vallées autour, sans bruit ni flamme.",
+"l": "Au fond du lac Nyos, du gaz carbonique d’origine volcanique se dissout dans l’eau, comme dans une bouteille de soda fermée. Dans un pays froid, l’eau se mélange chaque hiver et le gaz s’échappe peu à peu. Sous les tropiques, les couches restent en place, et il s’accumule.\nUn jour, quelque chose dérange ces couches. L’eau du fond remonte, la pression baisse, les bulles se forment et entraînent tout le reste. Le gaz, plus lourd que l’air, coule ensuite au ras du sol et chasse l’oxygène.\nLa parade est maligne : un tuyau vertical, une pompe pour amorcer, et les bulles font le travail toutes seules. Un jet de 50 mètres a ainsi vidé le lac de son gaz, petit à petit.",
+"w": "Lac Nyos",
+"q": "Pourquoi le gaz s’était-il accumulé au fond ?",
+"r": [
+"Sous les tropiques, les couches d’eau se mélangent peu",
+"Une couche de glace bouchait la surface",
+"Une usine rejetait son gaz dans le lac"
+],
+"i": "https://upload.wikimedia.org/wikipedia/commons/a/ac/Lake_Nyos_from_Landsat%2C_2014.jpg"
+},
+{
+"id": "limule",
+"t": "Nature",
+"h": "Le sang bleu qui vérifie tes vaccins",
+"d": "Limule",
+"x": "Beaucoup de vaccins et de perfusions ont été testés avec le sang d’un animal qui ressemble à un casque à dix yeux. Et ce sang est bleu.",
+"l": "Bleu, parce que la limule transporte l’oxygène avec du cuivre, là où nous utilisons du fer. Malgré son look de crabe, elle est plus proche des araignées.\nSon truc, c’est sa défense. Elle n’a pas d’anticorps comme nous. Dès que son sang touche des endotoxines, des poisons portés par certaines bactéries, il se transforme en gel et emprisonne l’intrus. Depuis les années 1970, on s’en sert comme alarme : si ça gélifie, le produit est contaminé.\nLe prix à payer est lourd. Environ 500 000 limules sont pêchées chaque année, saignées de près d’un tiers de leur sang, puis relâchées. Au moins 30 % n’y survivent pas, alors on cherche à s’en passer.",
+"w": "Limulidae",
+"q": "Que se passe-t-il si le produit testé est contaminé ?",
+"r": [
+"Le sang de limule se transforme en gel",
+"Le sang de limule devient rouge",
+"Le sang de limule se met à briller"
+],
+"i": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f4/Limules.jpg/960px-Limules.jpg"
+},
+{
+"id": "indicateur",
+"t": "Nature",
+"h": "L’oiseau qui te montre le miel",
+"d": "Afrique",
+"x": "Tu siffles, un oiseau sauvage arrive, et il te guide jusqu’à une ruche. Personne ne l’a dressé. Il veut juste sa part.",
+"l": "Le grand indicateur adore la cire d’abeille, qu’il est l’un des rares oiseaux à digérer. Mais ouvrir une ruche, avec les abeilles dedans, c’est au-dessus de ses moyens. L’humain, lui, a de la fumée et une machette, mais il cherche les nids à l’aveugle.\nAlors ils s’associent. L’oiseau crie et volette jusqu’à l’essaim, l’humain prend le miel et laisse la cire. Chez les Boranas et les Yaos, ça réduit de deux tiers le temps de recherche. Mieux : l’oiseau répond surtout au sifflement de ses voisins, pas à celui de chasseurs d’une autre région.\nNe le crois pas gentil pour autant. Il pond dans le nid des autres, et son poussin naît avec un crochet au bec pour tuer ses frères d’adoption.",
+"w": "Grand Indicateur",
+"q": "Pourquoi l’oiseau a-t-il besoin de l’humain ?",
+"r": [
+"Pour ouvrir la ruche et accéder à la cire",
+"Pour le protéger des rapaces",
+"Pour retrouver son nid au crépuscule"
+],
+"i": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3b/Greater_Honeyguide%2C_Gambia.jpg/960px-Greater_Honeyguide%2C_Gambia.jpg"
+},
+{
+"id": "cameleon",
+"t": "Nature",
+"h": "Le caméléon ne cherche pas à se cacher",
+"d": "Caméléon",
+"x": "Non, un caméléon posé sur un tissu écossais ne devient pas écossais. S’il change de couleur, c’est surtout pour parler.",
+"l": "Les couleurs sombres disent la colère. Les mâles sortent leurs teintes claires et variées pour séduire. Dans une bagarre, les motifs changent en direct sur la face et les flancs. C’est moins une cape d’invisibilité qu’un visage très expressif. Certaines espèces se camouflent quand même très bien, mais ce serait venu après.\nLe mécanisme est superbe. Sa peau contient deux couches de nanocristaux, des cristaux minuscules rangés comme des œufs dans une boîte. En modifiant leur espacement, il change la couleur que sa peau renvoie, sans avoir à fabriquer de peinture. La seconde couche renvoie une partie de la chaleur du Soleil.\nLe philosophe Théophraste, lui, pensait que tout venait de l’air dans ses poumons. Bien essayé.",
+"w": "Chamaeleonidae",
+"q": "À quoi sert surtout le changement de couleur ?",
+"r": [
+"À communiquer avec les autres caméléons",
+"À imiter n’importe quel décor",
+"À attirer les insectes dont il se nourrit"
+],
+"i": "https://upload.wikimedia.org/wikipedia/commons/d/d9/Chameleon02.jpg"
+},
+{
+"id": "catatumbo",
+"t": "Nature",
+"h": "L’orage qui a son adresse fixe",
+"d": "Lac Maracaibo, Venezuela",
+"x": "Un orage au même endroit, 140 à 160 nuits par an, une dizaine d’heures d’affilée. Les marins s’en servaient comme d’un phare.",
+"l": "D’habitude, un orage passe. Celui-là revient, parce que le décor le fabrique. Autour du lac Maracaibo, des montagnes ferment la plaine sur trois côtés. Le vent entre par le seul côté ouvert, chargé d’air chaud et humide, et se retrouve coincé contre les pentes. Il n’a qu’une sortie : vers le haut.\nEn altitude, il rencontre l’air frais descendu des sommets. Le mélange est explosif, et ça recommence dès que la nuit tombe, avec jusqu’à 280 éclairs par heure. Le tonnerre, lui, est souvent trop loin pour s’entendre.\nOn le voit parfois à des centaines de kilomètres. En 1595, ses éclairs auraient trahi la flotte du corsaire Drake, venue attaquer de nuit. L’éclair est même sur le drapeau de la région.",
+"w": "Foudre de Catatumbo",
+"q": "Pourquoi l’orage revient-il toujours au même endroit ?",
+"r": [
+"Les montagnes forcent l’air chaud et humide à monter",
+"Le lac contient un métal qui attire la foudre",
+"Une ligne électrique traverse la région"
+],
+"i": "https://upload.wikimedia.org/wikipedia/commons/b/b6/Catatumbolightning.jpg"
+},
+{
+"id": "oklo",
+"t": "Nature",
+"h": "Un réacteur nucléaire sans ingénieur",
+"d": "Gabon, il y a 2 milliards d’années",
+"x": "En 1972, il manque un tout petit peu d’uranium dans un minerai du Gabon. Explication : la nature l’avait déjà brûlé, dans son propre réacteur.",
+"l": "À l’usine, l’uranium 235, celui qui sert de combustible, est toujours à 0,7202 %. Là, on lit 0,7171 %. Une misère, mais avec l’uranium, on ne laisse rien passer.\nIl y a deux milliards d’années, cet uranium était bien plus concentré, presque 4 %, comme dans nos centrales. Il manquait un déclencheur : l’eau. En s’infiltrant dans la roche, elle ralentit les neutrons, les particules qui cassent les atomes, et la réaction en chaîne démarre.\nLe plus fort, c’est qu’elle se régulait seule. Au bout d’une demi-heure, la chaleur faisait bouillir l’eau, et tout s’arrêtait. Deux heures et demie plus tard, l’eau revenait et ça repartait. Aujourd’hui, on y étudie comment les déchets nucléaires bougent dans la roche.",
+"w": "Réacteur nucléaire naturel d'Oklo",
+"q": "Pourquoi le réacteur s’arrêtait-il tout seul ?",
+"r": [
+"Sa chaleur faisait partir l’eau dont il avait besoin",
+"La roche fondue étouffait la réaction",
+"L’uranium était épuisé à chaque cycle"
+],
+"i": "https://upload.wikimedia.org/wikipedia/commons/0/0b/Pichblende.jpg"
+},
+{
+"id": "pierres",
+"t": "Nature",
+"h": "Les pierres qui se promènent",
+"d": "Vallée de la Mort, États-Unis",
+"x": "Dans un désert plat, des pierres laissent de longues traces derrière elles, comme si elles avaient marché. Pendant des décennies, personne ne les a vues bouger.",
+"l": "Dans les années 1970, deux géologues donnent un prénom à trente cailloux et les suivent pendant sept ans. Nancy, 6 centimètres de large, parcourt 201 mètres en un seul hiver. Karen, 320 kilos, ne bouge pas d’un poil, puis disparaît un beau jour. On la retrouvera en 1996.\nLa réponse arrive en 2014, filmée image par image. Les nuits d’hiver, une fine couche d’eau gèle autour des pierres. Au soleil, la glace se brise en grandes plaques de quelques millimètres. Un vent léger suffit alors à les pousser, et elles entraînent les pierres sur la boue glissante, à quelques mètres par minute.\nIl faut de l’eau, du gel, du soleil et du vent, dans cet ordre. Dans un désert, autant dire que le spectacle est rare.",
+"w": "Pierres mouvantes",
+"q": "Qu’est-ce qui fait avancer les pierres ?",
+"r": [
+"De fines plaques de glace poussées par le vent",
+"Des crues soudaines qui les font rouler",
+"De petits séismes répétés"
+],
+"i": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/20/Racetrack_Playa_in_Death_Valley_National_Park.jpg/960px-Racetrack_Playa_in_Death_Valley_National_Park.jpg"
+},
+{
+"id": "hoazin",
+"t": "Nature",
+"h": "La vache volante à griffes",
+"d": "Amazonie",
+"x": "Un oiseau qui digère comme une vache, sent mauvais comme une étable et dont les petits ont des griffes sur les ailes. Il existe vraiment.",
+"l": "L’hoazin se nourrit surtout de feuilles. C’est dur à digérer, alors il fait fermenter le tout dans son jabot, une poche avant l’estomac, bourrée de bactéries. Exactement la méthode des ruminants. Ce système pèse un tiers de son poids, donc il vole assez mal, et l’odeur lui vaut le surnom d’oiseau puant.\nSes petits ont une autre astuce. Leur nid surplombe l’eau. Si un prédateur approche, le poussin se laisse tomber, attend que ça passe, puis regrimpe à l’arbre grâce à deux griffes sur chaque aile.\nCes griffes disparaissent en quelques semaines. Elles rappellent l’archéoptéryx et les dinosaures : peut-être un vieux gène endormi chez les oiseaux, qui se serait réveillé chez lui.",
+"w": "Hoazin huppé",
+"q": "À quoi servent les griffes du poussin ?",
+"r": [
+"À remonter dans l’arbre après avoir plongé",
+"À déchirer les feuilles trop dures",
+"À se battre avec ses frères au nid"
+],
+"i": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/54/Hoatzin_%28Opisthocomus_hoazin%29_Rio_Napo.jpg/960px-Hoatzin_%28Opisthocomus_hoazin%29_Rio_Napo.jpg"
+},
+{
+"id": "dionee",
+"t": "Nature",
+"h": "La plante qui sait compter",
+"d": "Dionée attrape-mouche",
+"x": "Une goutte de pluie tombe dans le piège : rien. Une mouche s’y promène : clac. La plante a compté jusqu’à deux.",
+"l": "Refermer un piège coûte cher à une plante. Alors elle vérifie. À l’intérieur, de petits poils sensibles. Un premier contact envoie un signal électrique, un peu comme dans nos nerfs, mais elle ne bouge pas. Si un second arrive dans les vingt secondes, c’est sûrement une bête qui marche. Elle ferme.\nSans muscles, comment va-t-elle si vite ? Chaque lobe est bombé, comme un couvercle de bocal ou une barrette clic-clac. Une paroi se ramollit, la courbure change, et d’un coup la forme bascule de l’autre côté.\nEnsuite, elle prend son temps : deux à trois semaines pour digérer. Il ne reste que la carcasse de l’insecte. Tout ça parce que son sol est trop pauvre pour la nourrir.",
+"w": "Dionée attrape-mouche",
+"q": "Pourquoi attend-elle un second contact ?",
+"r": [
+"Pour ne pas se fermer à cause d’une goutte ou d’une poussière",
+"Pour laisser entrer un second insecte",
+"Pour avoir le temps de fabriquer son nectar"
+],
+"i": "https://upload.wikimedia.org/wikipedia/commons/e/e2/Dionaea_muscipula_1.jpg"
+},
+{
+"id": "vomitoire",
+"t": "Culture",
+"h": "Non, les Romains ne vomissaient pas là",
+"d": "Rome antique",
+"x": "On t’a peut-être raconté que les Romains avaient une salle pour vomir entre deux plats, le vomitorium. Le mot existe. La salle, non.",
+"l": "Un vomitoire, c’est un couloir. Dans les amphithéâtres, ces passages voûtés débouchaient au milieu des gradins et « vomissaient » la foule vers ses places. Vomere veut dire cracher, expulser. L’image est parlante, et elle ne concerne que des spectateurs.\nC’était de la très bonne ingénierie. Des simulations sur ordinateur montrent que le Colisée pouvait se vider de ses 50 000 spectateurs en huit minutes environ, comme un stade moderne. Beaucoup d’issues, de la largeur, peu de croisements.\nLa légende de la salle d’orgie, elle, a été popularisée au XXe siècle, notamment par l’écrivain Aldous Huxley en 1923. Et nos stades utilisent toujours des vomitoires, sans que personne ne soit malade. En principe.",
+"w": "Vomitoire",
+"q": "Que « vomissait » vraiment un vomitoire ?",
+"r": [
+"La foule des spectateurs vers les gradins",
+"Les restes des banquets vers les égouts",
+"L’eau de pluie hors de l’arène"
+],
+"i": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/de/Colosseo_2020.jpg/960px-Colosseo_2020.jpg"
+},
+{
+"id": "amen",
+"t": "Culture",
+"h": "Six secondes de batterie, zéro centime",
+"d": "États-Unis, 1969",
+"x": "Tu as forcément déjà entendu ce solo de batterie. Il dure 5,2 secondes, il est dans des milliers de morceaux, et le batteur n’a rien touché.",
+"l": "En 1969, The Winstons enregistrent une face B, « Amen, Brother ». Au milieu, le groupe s’arrête et le batteur, G.C. Coleman, joue seul quatre mesures. Puis tout le monde oublie.\nDans les années 1980 arrive l’échantillonneur, une machine qui copie un bout de disque et le rejoue en boucle. Un batteur seul, sans autre instrument, c’est de l’or : on peut poser ce qu’on veut dessus. Le hip-hop s’en empare. Au Royaume-Uni, on l’accélère, on le découpe, et des genres entiers naissent autour, la jungle et la drum and bass.\nColeman, lui, est mort dans la pauvreté en 2006, sans avoir touché de droits. L’un des batteurs les plus écoutés de la planète, et presque personne ne connaît son nom.",
+"w": "Amen break",
+"q": "Pourquoi ce passage était-il parfait pour être copié ?",
+"r": [
+"La batterie y joue seule, on peut tout poser dessus",
+"C’était le refrain d’un tube mondial",
+"Il était vendu sans droits d’auteur"
+],
+"i": "https://upload.wikimedia.org/wikipedia/commons/6/60/Amen_Brother_7_inch_single.jpg"
+},
+{
+"id": "magie",
+"t": "Culture",
+"h": "Le Monopoly était contre les monopoles",
+"d": "États-Unis, 1903",
+"x": "Le Monopoly a été inventé pour te dégoûter des propriétaires. Son inventrice avait un message. On n’a gardé que les loyers.",
+"l": "En 1903, Elizabeth Magie dépose le brevet du « jeu du propriétaire foncier ». Elle veut montrer, en y jouant, comment un monopole enrichit une seule personne et ruine toutes les autres. Si tu as déjà fini une partie fâché avec ta famille, sa démonstration est réussie.\nLe jeu circule sur les campus et chez les quakers, une communauté religieuse. En 1931, un chômeur, Charles Darrow, le découvre chez des voisins, s’en inspire et en fait le Monopoly, sans le message.\nLa vérité ressort dans les années 1970 grâce à un procès. Un professeur d’économie vend un « Anti-Monopoly », l’éditeur l’attaque, et en cherchant à se défendre, il tombe sur le vieux brevet d’Elizabeth.",
+"w": "Elizabeth Magie",
+"q": "Que voulait démontrer le jeu d’origine ?",
+"r": [
+"Qu’un monopole enrichit un seul joueur et ruine les autres",
+"Que tout le monde peut devenir riche",
+"Que le hasard gouverne l’économie"
+],
+"i": "https://upload.wikimedia.org/wikipedia/commons/3/3d/Lizzie_Magie_-_My_Betrothed%2C_and_Other_Poems.jpg"
+},
+{
+"id": "boronali",
+"t": "Culture",
+"h": "Le peintre était un âne",
+"d": "Paris, 1910",
+"x": "Au Salon des indépendants de 1910, les critiques commentent la toile d’un jeune Italien inconnu. L’artiste s’appelle Lolo, et il a quatre pattes.",
+"l": "L’écrivain Roland Dorgelès veut se moquer de la peinture moderne. Il emprunte l’âne d’un cabaret de Montmartre et attache un pinceau à sa queue. À chaque carotte, l’animal remue la queue de joie, et la toile se remplit. Un huissier assiste à la scène et note tout, très sérieusement.\nLe tableau est exposé sous le nom de Boronali. Personne ne remarque que c’est l’anagramme d’Aliboron, le nom classique de l’âne dans la littérature. Dorgelès révèle ensuite la blague dans la presse, constat d’huissier à l’appui.\nLa toile s’est quand même vendue 400 francs-or, reversés à un orphelinat. Elle est toujours exposée, à Milly-la-Forêt. Peu d’ânes peuvent en dire autant.",
+"w": "Et le soleil s'endormit sur l'Adriatique",
+"q": "Pourquoi avoir fait venir un huissier ?",
+"r": [
+"Pour prouver que l’âne avait bien peint la toile",
+"Pour fixer le prix de vente du tableau",
+"Pour protéger l’âne des critiques"
+],
+"i": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/12/Boronali_Impression.jpg/960px-Boronali_Impression.jpg"
+},
+{
+"id": "momie",
+"t": "Culture",
+"h": "La peinture à la vraie momie",
+"d": "Europe, XVIIIe et XIXe siècles",
+"x": "Pendant des décennies, des peintres ont étalé sur leurs toiles un joli brun chaud. L’ingrédient était écrit sur le tube : momie.",
+"l": "Tout part d’un malentendu. Le mot « mummia » désignait d’abord un bitume, une sorte de goudron naturel utilisé comme remède. On a cru que les momies en étaient pleines, et on s’est mis à les broyer, pour les pharmaciens d’abord, puis pour les peintres.\nLe résultat plaisait, mais c’était un pigment médiocre : selon la momie, la couleur changeait. Dès 1809, un chimiste le déconseille. Et comme la demande dépassait l’offre, il y avait pas mal de contrefaçons.\nBeaucoup d’artistes croyaient à un nom poétique. Quand le peintre anglais Burne-Jones a appris la vérité, il a pris son tube et l’a enterré dans son verger, avec une petite cérémonie. On en trouvait encore en boutique vers 1925.",
+"w": "Brun momie",
+"q": "Pourquoi le chimiste déconseillait-il ce pigment ?",
+"r": [
+"Sa couleur changeait trop d’une momie à l’autre",
+"Il dégageait un gaz mortel",
+"Il disparaissait à la lumière en quelques jours"
+],
+"i": "https://upload.wikimedia.org/wikipedia/commons/1/1e/Martin_Drolling_-_Interior_of_a_Kitchen_%28detail%29_-_WGA6679.jpg"
+},
+{
+"id": "koulechov",
+"t": "Culture",
+"h": "Le même visage, trois émotions",
+"d": "Russie, vers 1921",
+"x": "On montre trois fois le même visage, totalement neutre. Le public applaudit le jeu bouleversant de l’acteur. Il n’a pas bougé un sourcil.",
+"l": "Le cinéaste Lev Koulechov prend un gros plan inexpressif de l’acteur Mosjoukine. Il le colle avant une assiette de soupe, puis un cercueil, puis un enfant. Les spectateurs jurent y voir la faim, la tristesse, la tendresse.\nCe qui joue, ce n’est pas l’acteur, c’est toi. Ton cerveau déteste les images isolées, alors il invente un lien entre deux plans qui se suivent. C’est la force du montage : l’émotion naît entre les images, pas dedans. Les films, les pubs et les bandes-annonces s’en servent sans arrêt.\nPetit bémol amusant : il ne reste aucune trace de l’expérience, pas même une photo, et les témoins ne racontent pas tous la même version. Le cinéma a donc bâti une de ses grandes leçons sur un film que personne ne peut revoir.",
+"w": "Effet Koulechov",
+"q": "D’où venait l’émotion vue par le public ?",
+"r": [
+"Du lien inventé avec l’image d’à côté",
+"D’un sourire discret de l’acteur",
+"De la musique jouée dans la salle"
+],
+"i": "https://upload.wikimedia.org/wikipedia/commons/9/92/Za_schastem_1917_kuleshov_2.jpg"
+},
+{
+"id": "silbo",
+"t": "Culture",
+"h": "L’île où l’on parle en sifflant",
+"d": "La Gomera, Canaries",
+"x": "Comment discuter avec quelqu’un sur la montagne d’en face, sans téléphone et sans marcher deux heures ? À La Gomera, on siffle. Des vraies phrases.",
+"l": "L’île est coupée de ravins profonds. La voix s’y perd, un sifflement puissant non : il porte à plusieurs kilomètres. Les habitants ont donc transposé l’espagnol en sifflets.\nCe n’est pas un code avec un air par message. On siffle les sons de la langue eux-mêmes. La hauteur de la note remplace les voyelles, la façon de couper ou de faire glisser le son remplace les consonnes. On perd en précision, puisque plusieurs sons se confondent. Alors le contexte fait le reste, comme quand tu lis un SMS sans voyelles.\nAvec le téléphone, le silbo aurait pu disparaître. Depuis 1999, il est enseigné à l’école, et l’UNESCO l’a classé en 2009. Il existe une soixantaine de langues sifflées dans le monde.",
+"w": "Silbo",
+"q": "Pourquoi siffler plutôt que crier ?",
+"r": [
+"Le sifflement porte bien plus loin dans les ravins",
+"Crier était interdit pendant la prière",
+"Le sifflement est plus précis que la parole"
+],
+"i": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ac/%28Isla_de_la_Gomera%29_La_Palma_%26_La_Gomera_Islands%2C_Canary_Islands_%28cropped%29.jpg/960px-%28Isla_de_la_Gomera%29_La_Palma_%26_La_Gomera_Islands%2C_Canary_Islands_%28cropped%29.jpg"
+},
+{
+"id": "autotune",
+"t": "Culture",
+"h": "L’Auto-Tune vient du pétrole",
+"d": "États-Unis, 1996",
+"x": "L’outil qui corrige la voix des chanteurs a d’abord servi à chercher du pétrole. Et tout s’est joué sur une blague, lors d’un repas.",
+"l": "Pour trouver du pétrole, on envoie des ondes dans le sol et on analyse ce qui revient. L’ingénieur Andy Hildebrand utilise pour ça l’autocorrélation : on compare un signal à lui-même, décalé dans le temps, pour repérer ce qui se répète. Il fait fortune, prend sa retraite à 40 ans et se met à la musique.\nÀ table, une amie lui lance : fabrique-moi une boîte pour chanter juste. Tout le monde rit. Lui réalise qu’une note, c’est justement un signal qui se répète. La même méthode trouve la note chantée, il reste à la glisser vers la bonne.\nL’outil devait être discret. En 1998, Cher pousse le réglage à fond dans « Believe », et la correction instantanée donne cette voix de robot. Hildebrand pensait que personne de sensé ne ferait ça.",
+"w": "Auto-Tune",
+"q": "Pourquoi la méthode du pétrole marche-t-elle sur la voix ?",
+"r": [
+"Une note est un signal qui se répète, donc repérable",
+"La voix rebondit sur les murs comme dans la roche",
+"Les micros sont faits avec du pétrole"
+],
+"i": "https://upload.wikimedia.org/wikipedia/commons/0/07/Adio._Le_Mot_S.V.P_BANQ_P48S1P23118.jpg"
+},
+{
+"id": "invaders",
+"t": "Culture",
+"h": "Le bug qui fait battre ton cœur",
+"d": "Japon, 1978",
+"x": "Dans Space Invaders, moins il reste d’ennemis, plus ils foncent. Ce coup de génie n’était pas prévu : l’ordinateur était juste trop lent.",
+"l": "Tomohiro Nishikado programme le jeu presque seul, en un an, et fabrique même le matériel. Mais son processeur est à la peine. Déplacer et afficher toute une armée d’aliens lui demande beaucoup de calculs, donc elle avance lentement.\nÀ chaque alien détruit, il y a moins de travail. La machine respire, et les survivants accélèrent tout seuls. Nishikado s’en aperçoit après coup et décide de ne rien corriger : la tension monte exactement au bon moment.\nAutre choix étonnant : pourquoi des poulpes et des crabes ? Parce qu’il refusait qu’on tire sur des humains, par principe. Il s’est inspiré des créatures de La Guerre des mondes. Le jeu a tellement marché que le Japon aurait manqué de pièces de 100 yens.",
+"w": "Space Invaders",
+"q": "Pourquoi les derniers aliens vont-ils plus vite ?",
+"r": [
+"La machine a moins d’ennemis à calculer",
+"Le jeu mesure le niveau du joueur",
+"Une minuterie accélère chaque minute"
+],
+"i": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bb/Space_Invaders_-_Midway%27s.JPG/960px-Space_Invaders_-_Midway%27s.JPG"
+},
+{
+"id": "theremin",
+"t": "Culture",
+"h": "Le musicien qui espionnait l’ambassade",
+"d": "Moscou, 1945-1952",
+"x": "Il a inventé un instrument dont on joue sans le toucher. Puis un micro sans pile, resté des années chez l’ambassadeur américain sans être repéré.",
+"l": "Léon Thérémine crée en 1919 un instrument à deux antennes. Tes mains perturbent le champ autour d’elles, et le son change. Il le joue devant Lénine, triomphe à New York, puis disparaît en 1938. Rentré en URSS, il est envoyé au goulag, puis dans un laboratoire-prison.\nLà, il conçoit « la Chose », un micro sans pile ni fil. Une petite cavité de métal, muette tant qu’on ne l’éclaire pas avec une onde radio envoyée de l’extérieur. Elle renvoie alors l’onde, modifiée par les voix de la pièce. Au repos, elle n’émet rien, donc il n’y a rien à détecter.\nCachée dans un sceau en bois sculpté, elle a servi six ans, avant qu’un opérateur radio britannique tombe dessus par hasard. L’Occident, lui, croyait Thérémine mort.",
+"w": "Léon Thérémine",
+"q": "Pourquoi ce micro était-il si dur à repérer ?",
+"r": [
+"Il n’émettait rien tant qu’on ne l’éclairait pas par radio",
+"Il changeait de cachette chaque semaine",
+"Il enregistrait sur une bande ultra-fine"
+],
+"i": "https://upload.wikimedia.org/wikipedia/commons/7/74/Lev_Termen_playing_-_cropped.jpg"
+},
+{
+"id": "organ",
+"t": "Culture",
+"h": "Le concert qui finira en 2640",
+"d": "Halberstadt, Allemagne",
+"x": "Dans une église allemande, un orgue joue un morceau commencé en 2001. Pour la fin, repasse en 2640.",
+"l": "Le compositeur John Cage a donné une seule consigne de tempo : « aussi lentement que possible ». Au piano, une note finit par s’éteindre, donc le morceau a une limite. Mais un orgue tient sa note tant qu’on lui envoie de l’air. En théorie, il n’y a plus de limite du tout.\nDes musiciens et des philosophes se sont demandé jusqu’où aller. Réponse : 639 ans, l’âge du premier orgue de cette église en l’an 2000. L’exécution a commencé par un silence, qui a duré 17 mois. Ça donne le ton.\nUne machine souffle en continu, et on ajoute les tuyaux au fur et à mesure des besoins. Comme le son ne s’arrête jamais, l’orgue est enfermé dans une cage transparente pour ménager les oreilles. Changer d’accord attire du monde : c’est rare.",
+"w": "Organ²/ASLSP",
+"q": "Pourquoi avoir choisi un orgue ?",
+"r": [
+"Il peut tenir une note tant qu’il reçoit de l’air",
+"C’était l’instrument préféré de John Cage",
+"Il s’accorde tout seul avec le temps"
+],
+"i": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/da/Halberstadt_St-Burchardi-Kirche.jpg/960px-Halberstadt_St-Burchardi-Kirche.jpg"
+},
+{
+"id": "marathon",
+"t": "Culture",
+"h": "Le pire marathon de l’histoire",
+"d": "Saint-Louis, 1904",
+"x": "Le vainqueur carburait à la mort-aux-rats, un autre a fait une partie du trajet en voiture, un troisième a été poursuivi par un chien. Bienvenue aux JO de 1904.",
+"l": "Départ à 15 heures, 32 °C, et presque pas d’eau. C’était voulu : l’organisateur voulait étudier les effets de la déshydratation. On croyait alors que boire en courant était mauvais. Sur 32 partants, 14 arrivent.\nFred Lorz abandonne, monte dans une voiture, puis finit à pied et se laisse prendre pour le vainqueur. Le vrai, Thomas Hicks, titube. Ses soigneurs lui avaient refusé de l’eau, mais donné du blanc d’œuf, du brandy et de la strychnine. À petite dose, ce poison était considéré comme un stimulant.\nLen Taunyane finit neuvième, après un gros détour à cause d’un chien. Et le Cubain Carvajal, quatrième, se serait arrêté pour une sieste après des pommes pas mûres.",
+"w": "Marathon aux Jeux olympiques de 1904",
+"q": "Pourquoi y avait-il si peu d’eau sur le parcours ?",
+"r": [
+"L’organisateur voulait étudier la déshydratation",
+"La ville subissait une coupure d’eau",
+"Les coureurs avaient refusé d’en porter"
+],
+"i": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/66/Marathon_Hicks1904.jpg/960px-Marathon_Hicks1904.jpg"
+},
+{
+"id": "starship16",
+"t": "Actu",
+"h": "Starship rattrapé en entier",
+"d": "22 décembre 2026",
+"x": "Pour la première fois, SpaceX a récupéré les deux étages d’une même fusée géante, en les attrapant au vol avec les bras de sa tour.",
+"l": "Le 21 décembre, la fusée de 124 mètres décolle du Texas. Six minutes et demie plus tard, le premier étage est déjà revenu, attrapé par les deux bras de la tour, surnommés les baguettes. Un de ses moteurs ne s’est pas rallumé, les autres ont compensé.\nLe deuxième étage, c’est l’exercice difficile : il revient d’orbite. Il fait 14 tours de la Terre, tombe à plat ventre pour se freiner dans l’air, se redresse au dernier moment avec trois moteurs, et se fait attraper à son tour, environ 22 heures après le départ.\nPourquoi des bras plutôt que des pieds ? Des jambes pèsent lourd, et chaque kilo de moins sur la fusée est un kilo de plus à livrer. Reste à prouver que tout ça peut revoler : aucun des deux étages ne l’a encore fait.",
+"w": "Starship (fusée)",
+"q": "Pourquoi l’étage tombe-t-il à plat ventre ?",
+"r": [
+"Pour offrir plus de surface et freiner dans l’air",
+"Pour mieux viser les bras de la tour",
+"Pour vider son carburant restant"
+],
+"s": "https://spaceflightnow.com/2026/12/22/double-catch-historic-milestone-for-spacexs-revolutionary-starship-launcher/",
+"fin": "2027-01-25",
+"i": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4a/SpaceX_Starship_ignition_during_IFT-5.jpg/960px-SpaceX_Starship_ignition_during_IFT-5.jpg"
+},
+{
+"id": "pompeiss",
+"t": "Actu",
+"h": "Un réveillon à cogner sur un tuyau",
+"d": "24 décembre 2026",
+"x": "Le 24 décembre, deux astronautes sont sortis en urgence réparer le refroidissement de la station. Un raccord leur a résisté, même au pied-de-biche.",
+"l": "Dans l’espace, avoir trop chaud est un vrai problème. Sans air autour, la chaleur des appareils ne s’en va pas toute seule. Il faut la transporter : de l’eau à l’intérieur, puis de l’ammoniac à l’extérieur, pompé vers de grands radiateurs qui la rayonnent dans le vide.\nIl y a deux circuits. La pompe de l’un d’eux s’est arrêtée, et il ne reste donc plus de secours. Anil Menon et Joshua Kutryk sont sortis pour la changer, elle pèse environ 350 kilos.\nSur quatre tuyaux d’ammoniac, deux ont cédé. Le plus petit a refusé, malgré des coups de clé et un pied-de-biche. Au bout de quatre heures, le sol a dit stop. Une nouvelle sortie était prévue le 26. Comme quoi, même là-haut, c’est toujours le petit raccord qui embête.",
+"w": "Station spatiale internationale",
+"q": "Pourquoi faut-il de l’ammoniac pour refroidir la station ?",
+"r": [
+"Pour emporter la chaleur vers des radiateurs, faute d’air",
+"Pour garder les réserves de nourriture congelées",
+"Pour alimenter les moteurs en carburant froid"
+],
+"s": "https://spaceflightnow.com/2026/12/24/emergency-spacewalk-begins-to-replace-failed-space-station-coolant-pump/",
+"fin": "2027-01-25",
+"i": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/59/The_station_pictured_from_the_SpaceX_Crew_Dragon_5.jpg/960px-The_station_pictured_from_the_SpaceX_Crew_Dragon_5.jpg"
+},
+{
+"id": "fleurpalmier",
+"t": "Actu",
+"h": "La fleur fantôme de 100 millions d’années",
+"d": "Décembre 2026",
+"x": "Une pierre dormait dans un musée depuis plus d’un siècle. En la scannant pour autre chose, un chercheur a trouvé une fleur de 1,5 millimètre cachée dedans.",
+"l": "La pierre avait été ramassée au Kansas à la fin du XIXe siècle. Steven Manchester l’emprunte pour étudier une autre fleur fossile. Il la passe au micro-scanner, une radio en trois dimensions très fine, et tombe sur une invitée surprise.\nLe plus joli, c’est qu’il n’y a plus de fleur. Elle a pourri il y a 100 millions d’années, en laissant un vide à sa forme dans l’argile. Les chercheurs ont inversé l’image, comme on remplit un moule, et la fleur est réapparue, plus petite qu’un grain de riz.\nTrois sépales, trois pétales, tout va par trois : c’est la signature des monocotylédones, la famille des palmiers, des céréales et des orchidées. Ce serait un très vieux cousin des palmiers. Les tiroirs des musées n’ont pas fini de parler.",
+"w": "Arecaceae",
+"q": "Comment a-t-on reconstitué la fleur ?",
+"r": [
+"En inversant l’image du vide qu’elle a laissé",
+"En faisant germer une graine fossile",
+"En cassant la pierre en fines tranches"
+],
+"s": "https://www.sciencedaily.com/releases/2026/12/261216074035.htm",
+"fin": "2027-01-25",
+"i": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/00/Various_Arecaceae.jpg/960px-Various_Arecaceae.jpg"
+},
+{
+"id": "west",
+"t": "Actu",
+"h": "39 minutes plus chaud que le Soleil",
+"d": "Cadarache, 10 décembre 2026",
+"x": "En Provence, une machine a tenu un gaz à 40 millions de degrés pendant 39 minutes. Le tout sans toucher les murs, sinon c’est raté.",
+"l": "Pour faire de la fusion, l’énergie des étoiles, il faut un plasma : un gaz si chaud que ses atomes se défont. Aucun matériau n’y résiste. On le tient donc en l’air avec des aimants très puissants, dans une chambre en forme de donut, le tokamak.\nLe difficile, c’est la durée. Un plasma s’agite et s’éteint facilement. Le 10 décembre, la machine WEST du CEA l’a tenu 2 322 secondes, contre 1 337 lors de son record de 2025. Son nom vient du tungstène, symbole W, un métal très résistant qui tapisse l’intérieur et qu’on teste pour le grand réacteur ITER.\nAttention à l’enthousiasme : il n’y a pas eu de vraie fusion ce jour-là. C’était un exercice d’endurance, une étape indispensable avant de produire de l’électricité.",
+"w": "WEST (tokamak)",
+"q": "Comment empêche-t-on le plasma de toucher les parois ?",
+"r": [
+"Avec des aimants très puissants",
+"Avec un jet d’eau glacée permanent",
+"Avec une couche de verre épaisse"
+],
+"s": "https://www.futura-sciences.com/sciences/actualites/fusion-nucleaire-10-decembre-2026-france-realise-exploit-scientifique-plasma-plus-chaud-soleil-40-millions-degres-maintenu-pendant-pres-39-minutes-140175/",
+"fin": "2027-01-25",
+"i": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/67/Tokamak_WEST.jpg/960px-Tokamak_WEST.jpg"
+},
+{
+"id": "scorpion",
+"t": "Actu",
+"h": "Le cloporte était un scorpion d’un mètre",
+"d": "Décembre 2026",
+"x": "En 1871, on avait décrit ce fossile britannique comme une sorte de cloporte géant. Erreur sur la personne : c’était un scorpion d’un mètre de long.",
+"l": "L’animal a vécu il y a environ 415 millions d’années, dans l’Angleterre et le pays de Galles d’aujourd’hui, bien avant les premiers arbres. Ses pinces dépassaient 16 centimètres.\nPourquoi une telle confusion ? Il manquait la queue, justement le morceau qui aurait tout dit. Les savants de l’époque avaient fait au mieux avec un puzzle incomplet. En comparant les vieux fossiles à d’autres, mieux conservés et découverts récemment, l’équipe de Richard Howard a reconnu des détails qu’on ne trouve que chez les scorpions.\nSon ventre porte aussi des sortes de volets, comme chez le homard, signe qu’il passait peut-être une partie de sa vie dans l’eau. Et s’il est devenu si grand, c’est peut-être parce qu’il avait peu de gros rivaux.",
+"w": "Praearcturus gigas",
+"q": "Pourquoi l’avait-on pris pour un cloporte ?",
+"r": [
+"La queue et d’autres indices manquaient au fossile",
+"Sa carapace avait été repeinte au musée",
+"Les scorpions étaient encore inconnus en 1871"
+],
+"s": "https://www.sciencedaily.com/releases/2026/12/261214203434.htm",
+"fin": "2027-01-25",
+"i": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cd/Scorpiones-01.jpg/960px-Scorpiones-01.jpg"
 }
 ]
 }
