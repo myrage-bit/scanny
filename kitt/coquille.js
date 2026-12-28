@@ -15,9 +15,16 @@ else { try { a = JSON.parse(lire('kitt-acces')) } catch (e) {} }
 
 async function appel(corps) {
   let r;
-  // text/plain : requête simple, la seule que les scripts Google acceptent depuis un autre site
-  try { r = await fetch(`https://script.google.com/macros/s/${a.s}/exec`, { method: 'POST', body: JSON.stringify({ ...corps, cle: a.k }) }).then(x => x.json()) }
-  catch (e) { throw { code: 'server_unavailable', message: 'pas de réponse' } }
+  // Une lecture ratée est retentée deux fois ; une écriture jamais, pour ne pas noter une tâche en double
+  const essais = corps.outil === 'update_doc' ? 1 : 3;
+  for (let i = 1; !r; i++) {
+    // text/plain : requête simple, la seule que les scripts Google acceptent depuis un autre site
+    try { r = await fetch(`https://script.google.com/macros/s/${a.s}/exec`, { method: 'POST', credentials: 'omit', cache: 'no-store', body: JSON.stringify({ ...corps, cle: a.k }) }).then(x => x.json()) }
+    catch (e) {
+      if (i >= essais) throw { code: 'server_unavailable', message: `réseau : ${e.name} ${e.message}` };
+      await new Promise(ok => setTimeout(ok, i * 1200));
+    }
+  }
   if (r.erreur) throw { code: r.erreur.code, message: r.erreur.message };
   return r.ok;
 }
@@ -54,15 +61,17 @@ function ouvrir(p) {
 }
 
 async function demarrer() {
-  $('encore').hidden = true;
+  $('encore').hidden = true; $('etat').textContent = 'KITT démarre…';
   if (!a) { $('etat').textContent = 'Il me faut ton lien privé, une seule fois.'; $('lien').hidden = false; return }
   let p = null; try { p = JSON.parse(lire('kitt-page')) } catch (e) {}
   const neuf = appel({ action: 'page', version: p && p.version }).then(x => { if (x.page) { garder('kitt-page', JSON.stringify(x)); return x } return p });
   if (p && p.page) { neuf.catch(() => {}); return ouvrir(p) } // affichage immédiat ; une nouvelle version sert à l'ouverture suivante
-  try { ouvrir(await neuf) } catch (e) {
-    $('etat').textContent = e.code === 'cle' ? 'Ce lien n\'est plus valable. Colle le nouveau.' : 'Je n\'arrive pas à joindre ton script Google.';
+  try { p = await neuf } catch (e) {
+    $('etat').textContent = e.code === 'cle' ? 'Ce lien n\'est plus valable. Colle le nouveau.' : `Je n'arrive pas à joindre ton script Google. (${e.message || e})`;
     $('lien').hidden = e.code !== 'cle'; $('encore').hidden = e.code === 'cle';
+    return;
   }
+  try { ouvrir(p) } catch (e) { $('etat').textContent = `La page est arrivée mais ne s'affiche pas. (${e.message || e})`; $('encore').hidden = false }
 }
 $('encore').addEventListener('click', demarrer);
 $('lien').addEventListener('submit', e => {
