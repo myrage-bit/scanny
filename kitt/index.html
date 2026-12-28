@@ -1,0 +1,18 @@
+<!doctype html>
+<html lang="fr"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>KITT</title>
+<meta name="theme-color" content="#050505"><meta name="robots" content="noindex"><meta name="referrer" content="no-referrer">
+<meta name="apple-mobile-web-app-capable" content="yes"><meta name="mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-title" content="KITT"><meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<link rel="apple-touch-icon" href="icone.png"><link rel="icon" href="icone.png">
+<style>
+html{background:#050505;color:#f2f2f2;font:18px/1.5 system-ui,sans-serif}
+body{margin:0;min-height:100vh;display:grid;place-content:center;justify-items:center;gap:18px;padding:24px;text-align:center}
+img{width:96px;border-radius:22px}form{display:grid;gap:12px;width:min(340px,86vw)}
+input,button{font:inherit;min-height:48px;border-radius:12px;padding:0 14px;border:1px solid #444;background:#111;color:inherit}
+button{background:#c40000;border:0;font-weight:600}[hidden]{display:none}
+</style></head>
+<body><img src="icone.png" alt=""><p id="etat" role="status">KITT démarre…</p>
+<form id="lien" hidden><label for="colle">Colle ton lien privé KITT</label><input id="colle" autocomplete="off" autocapitalize="off" spellcheck="false" required><button>Ouvrir</button></form>
+<button id="encore" type="button" hidden>Réessayer</button>
+<script src="coquille.js"></script></body></html>
